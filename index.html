@@ -83,6 +83,19 @@
     <noscript>Activez JavaScript pour explorer les projets. <a href="mailto:tandille.nathan@gmail.com">Contacter Nathan</a></noscript>
   </main>
   <footer class="wrap" id="footer"></footer>
+  <dialog id="detail">
+    <div class="detail-tools">
+      <button type="button" class="button" data-previous><span aria-hidden="true">←</span> <span data-text="back">Retour</span></button>
+      <strong id="detail-title"></strong>
+      <button type="button" class="button" data-copy="url" aria-live="polite">Copier le lien</button>
+      <div class="actions">
+        <button type="button" id="detail-theme"></button>
+        <button type="button" id="detail-lang"></button>
+      </div>
+      <button type="button" class="button primary" data-dismiss autofocus><span data-text="close">Fermer</span> <span aria-hidden="true">×</span></button>
+    </div>
+    <div id="detail-body" tabindex="-1"></div>
+  </dialog>
   <dialog id="gallery">
     <div class="gallery-bar">
       <span id="counter" aria-live="polite"></span>
@@ -121,6 +134,7 @@
       "ClickUp",
       "C#",
       "Unity",
+      "Unreal Engine 5",
       "Playtesting",
       "Narrative games",
       "Exploration games"

@@ -5,12 +5,12 @@
     "en": "PYLA"
   },
   "role": {
-    "fr": "Associate Producer",
-    "en": "Associate Producer"
+    "fr": "Producer puis Associate Producer",
+    "en": "Producer, then Associate Producer"
   },
   "summary": {
-    "fr": "Je suis de retour chez Pepin Kojo depuis septembre 2026. Lors de ma première mission, j’ai organisé le travail de cinq pôles dans ClickUp et préparé les budgets et dossiers de financement.",
-    "en": "I rejoined Pepin Kojo in September 2026. On my first assignment I set up ClickUp across five disciplines and worked on budgets and funding applications."
+    "fr": "J’ai travaillé avec les leads de cinq métiers pour construire le planning, chiffrer les besoins du jeu et préparer les dossiers CNC et MegaGrant. Depuis septembre 2026, je suis de retour chez Pepin Kojo sur PYLA.",
+    "en": "I worked with five discipline leads to plan the schedule, forecast costs and prepare CNC and MegaGrant applications. I returned to Pepin Kojo to work on PYLA in September 2026."
   },
   "tags": {
     "fr": [
@@ -34,7 +34,7 @@
       },
       {
         "label": "Première mission",
-        "value": "Producer freelance, octobre 2025 – mai 2026"
+        "value": "Producer, octobre 2025 – mai 2026"
       }
     ],
     "en": [
@@ -44,7 +44,7 @@
       },
       {
         "label": "First assignment",
-        "value": "Freelance Producer, October 2025 – May 2026"
+        "value": "Producer, October 2025 – May 2026"
       }
     ]
   },
@@ -67,8 +67,8 @@
       "en": "To be announced"
     },
     "role": {
-      "fr": "Associate Producer",
-      "en": "Associate Producer"
+      "fr": "Producer puis Associate Producer",
+      "en": "Producer, then Associate Producer"
     },
     "engine": "Unreal Engine 5",
     "genres": {
@@ -122,7 +122,7 @@
     }
   ],
   "lead": {
-    "fr": "J’ai rejoint l’équipe de PYLA comme Producer freelance d’octobre 2025 à mai 2026. Depuis septembre 2026, je suis de retour chez Pepin Kojo comme Associate Producer. Mon point de départ en production, c’est ce qu’on veut faire ressentir au joueur dans la prochaine version.",
-    "en": "I first worked on PYLA as a freelance Producer from October 2025 to May 2026. In September 2026 I returned to Pepin Kojo as Associate Producer. I start by asking what we want players to feel in the next build."
+    "fr": "J’ai été Producer sur PYLA d’octobre 2025 à mai 2026. Je suis revenu chez Pepin Kojo en septembre 2026 comme Associate Producer. Ce que j’aime dans la production de ce jeu, c’est partir d’une intention aussi précise que le sentiment de vulnérabilité et trouver avec l’équipe comment la tester.",
+    "en": "I worked on PYLA as Producer from October 2025 to May 2026. In September 2026 I returned to Pepin Kojo as Associate Producer. What I enjoy about producing this game is taking a feeling as specific as vulnerability and figuring out how the team can test for it."
   }
 }

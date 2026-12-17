@@ -17,7 +17,6 @@
     },
     "tools": [
       "ClickUp",
-      "Jira",
       "Miro",
       "Excel",
       "Google Workspace",
@@ -111,7 +110,7 @@
       "en": "I prepare builds, coordinate external QA and track fixes through release. I also write C# tools when we keep repeating the same checks."
     },
     "tools": [
-      "Jira",
+      "ClickUp",
       "Unity",
       "C#",
       "Git",
@@ -125,8 +124,8 @@
       ],
       [
         5,
-        "Trier plus de 1 500 retours",
-        "Triage over 1,500 reports"
+        "Trier plus de 1 500 retours dans ClickUp",
+        "Triage over 1,500 reports in ClickUp"
       ],
       [
         8,

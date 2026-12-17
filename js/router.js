@@ -4,7 +4,10 @@ export function route(hash, projects, cases, posts = []) {
   const params = new URLSearchParams(key);
   if (params.has('post')) {
     const post = posts.find(p => p.id === params.get('post'));
-    return post ? {post, anchor:'top'} : {missing:true, anchor:'main'};
+    if (!post) return {missing:true, anchor:'main'};
+    const part = Number(params.get('part'));
+    const valid = Number.isInteger(part) && part > 0 && part <= post.fr.sections.length;
+    return {post, anchor:valid ? 'part-' + part : 'top'};
   }
   const caseId = params.get('case') || params.get('kase');
   const study = cases.find(c => c.id === caseId);
@@ -20,20 +23,40 @@ export function route(hash, projects, cases, posts = []) {
   return {anchor: Object.hasOwn(alias,key) ? alias[key] : key || 'top'};
 }
 
+// Only visits that originate on the home page use a dialog. A shared
+// link is a complete page, with the same chapter and language controls.
 export function startRouter(render) {
   history.scrollRestoration = 'manual';
-  let lastHash;
-  let timer;
-  function save() {
+  const dialog = document.getElementById('detail');
+  const pane = document.getElementById('detail-body');
+  let lastHash, timer;
+  function save(opener) {
     if (lastHash !== location.hash) return;
-    const opened = [...document.querySelectorAll('main details[open]')].map(d => d.id);
-    history.replaceState({...history.state, y:scrollY, opened}, '');
+    const host = dialog.open ? pane : document.getElementById('main');
+    const opened = [...host.querySelectorAll('details[open]')].map(d => d.id);
+    const y = dialog.open ? pane.scrollTop : scrollY;
+    const info = {...history.state, y, opened};
+    if (opener) info.card = opener.id;
+    history.replaceState(info, '');
   }
   function visit(restore, clicked = false) {
     clearTimeout(timer);
     lastHash = location.hash;
     render(lastHash, restore, clicked);
   }
+  function dismiss() {
+    // All the entries skipped here were pushed while this dialog was open.
+    const depth = history.state?.depth;
+    if (!dialog.open || !depth) return;
+    save();
+    history.go(-depth);
+  }
+  dialog.addEventListener('cancel', event => { event.preventDefault(); dismiss(); });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('[data-dismiss]')) dismiss();
+    if (event.target.closest('[data-previous]')) { save(); history.back(); }
+  });
+
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
     if (!link || event.defaultPrevented || event.button || event.metaKey ||
@@ -45,27 +68,37 @@ export function startRouter(render) {
       main.focus({preventScroll:true});
       return;
     }
-    save();
     const hash = link.hash;
-    const card = link.closest('.project, .entry');
-    const from = document.getElementById('hero-banner').hidden ? history.state?.from :
-      (card ? {y:scrollY, card:card.id, list:card.closest('section').id} : null);
-    const back = link.hasAttribute('data-return') && hash === '#' + from?.list;
-    const state = back ? {y:from.y, card:from.card} : {from};
-    if (hash !== lastHash) history.pushState(state, '', hash);
-    else history.replaceState(state, '');
-    visit(back ? state : null, true);
+    const detail = /^#(project|case|kase|post)=/.test(hash);
+    const open = detail && !dialog.open && !document.getElementById('hero-banner').hidden;
+    if (dialog.open && link.hasAttribute('data-return') && hash === history.state?.origin) {
+      dismiss();
+      return;
+    }
+    save(open ? link : null);
+    const next = {};
+    if (open || (dialog.open && detail)) {
+      next.depth = (history.state?.depth || 0) + Number(hash !== lastHash);
+      next.origin = open ? '#' + link.closest('section')?.id : history.state.origin;
+    }
+    if (hash !== lastHash) history.pushState(next, '', hash);
+    else history.replaceState(next, '');
+    visit(null, true);
   });
   addEventListener('popstate', () => visit(history.state));
   addEventListener('hashchange', () => {
     if (location.hash !== lastHash) visit(null);
   });
-  addEventListener('scroll', () => {
+  const schedule = () => {
     clearTimeout(timer);
-    timer = setTimeout(save, 180);
-  }, {passive:true});
-  addEventListener('pagehide', save);
-  document.addEventListener('toggle', e => { if (e.target.closest('main details')) save(); }, true);
+    timer = setTimeout(save, 120);
+  };
+  pane.addEventListener('scroll', schedule, {passive:true});
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('pagehide', () => save());
+  document.addEventListener('toggle', e => {
+    if (e.target.closest('main details, #detail-body details')) save();
+  }, true);
   visit(history.state);
   return () => { save(); visit(history.state); };
 }

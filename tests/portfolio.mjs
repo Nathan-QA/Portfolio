@@ -16,6 +16,16 @@ state.skills = read('skills.json');
 state.posts = read(manifest.posts);
 const parse = hash => route(hash, state.projects, state.cases, state.posts);
 assert.equal(state.projects[0].id, 'pyla');
+for (const p of state.projects) {
+  assert.equal(p.projectInfo.engine, p.id === 'pyla' ? 'Unreal Engine 5' : 'Unity');
+}
+const pyla = state.projects[0];
+assert.equal(pyla.role.fr, 'Producer puis Associate Producer');
+assert.equal(pyla.role.en, 'Producer, then Associate Producer');
+const qa = state.skills.find(s => s.id === 'qa');
+assert.ok(qa.tools.includes('ClickUp'));
+assert.ok(!qa.tools.includes('Jira'));
+assert.doesNotMatch(JSON.stringify(state), /freelance/i);
 assert.equal(parse('#journal').anchor,'journal');
 assert.equal(parse('#skills').anchor,'skills');
 assert.ok(parse('#post=unknown').missing);
@@ -45,6 +55,9 @@ for (const lang of ['fr','en']) {
   const index = home();
   const views = [index, footer()];
   assert.match(index,/Associate Producer/);
+  assert.match(index,/id="recommendations"[\s\S]+Rémi Conejero[\s\S]+Philippe Renouil/);
+  assert.match(index, /href="#recommendations"/);
+  assert.doesNotMatch(index,/freelance/i);
   assert.match(index,lang==='fr' ? /Depuis septembre 2026/ : /Since September 2026/);
   assert.doesNotMatch(index,/Voir mes choix de design|Explore my design decisions/);
   for (const skill of state.skills) {
@@ -65,6 +78,17 @@ for (const lang of ['fr','en']) {
     assert.ok(page.includes('#project=' + p.id));
     assert.ok(page.includes('#case=' + p.caseStudy + '&amp;chapter=' + note.chapter));
     assert.ok(note[lang].sections.every(s => s.paragraphs.length));
+    const sections = note[lang].sections;
+    assert.ok(sections.flatMap(s=>s.paragraphs).join(' ').split(/\s+/).length > 1200);
+    assert.ok(page.includes('id="reading"') && page.includes('class="example"'));
+    for (const [i,s] of sections.entries()) {
+      const part = i + 1;
+      assert.equal(s.paragraphs.length,note.fr.sections[i].paragraphs.length);
+      assert.equal(parse(hash + '&part=' + part).anchor, 'part-' + part);
+      assert.ok(page.includes(hash + '&amp;part=' + part));
+      assert.ok(page.includes('id="part-' + part + '"'));
+    }
+    assert.equal(parse(hash + '&part=999').anchor,'top');
     views.push(page);
   }
   for (const p of state.projects) {
@@ -73,6 +97,8 @@ for (const lang of ['fr','en']) {
     assert.equal(parse(hash).project,p);
     const html = project(p);
     views.push(html);
+    assert.ok(html.includes(p.projectInfo.engine));
+    if (p.id === 'dordogne') assert.ok(html.includes('ClickUp'));
     assert.ok(html.includes(p.images.gallery[0]));
     if (p.trailer) {
       const url = new URL(videoSource(p.trailer,true).src);

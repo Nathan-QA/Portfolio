@@ -9,20 +9,20 @@
     "en": "QA Producer"
   },
   "summary": {
-    "fr": "Du stage en QA à la sortie du jeu, j’ai suivi plus de 1 500 retours et développé des outils en C# qui nous ont fait gagner environ dix heures par semaine.",
-    "en": "From QA intern to QA Producer, I tracked over 1,500 reports and wrote C# tools that saved us roughly ten hours a week."
+    "fr": "J’ai coordonné six mois de tests avec Huwiz et suivi plus de 1 500 retours dans ClickUp jusqu’à la sortie du jeu, en lien avec Focus Entertainment.",
+    "en": "I coordinated six months of testing with Huwiz and tracked over 1,500 reports in ClickUp, working with Focus Entertainment through release."
   },
   "tags": {
     "fr": [
       "QA Producer",
       "Builds",
-      "Tickets",
+      "ClickUp",
       "Certification"
     ],
     "en": [
       "QA Producer",
       "Builds",
-      "Tickets",
+      "ClickUp",
       "Certification"
     ]
   },
@@ -97,13 +97,13 @@
   "contribution": {
     "fr": [
       "Pendant six mois, j’ai organisé les tests externes avec Huwiz, préparé les versions à tester et défini les priorités avec le studio.",
-      "J’ai suivi plus de 1 500 retours, de la reproduction du problème à la vérification de la correction, avec 23 personnes réparties dans cinq pôles.",
+      "J’ai suivi plus de 1 500 retours dans ClickUp avec 23 personnes réparties dans cinq pôles, de la reproduction du problème à la vérification de la correction.",
       "J’ai développé des outils en C# pour automatiser des contrôles récurrents. J’estime le gain à dix heures par semaine sur la première analyse.",
       "J’ai suivi la certification et les retours des constructeurs avec Focus Entertainment, en tenant compte des contraintes de localisation dans 14 langues."
     ],
     "en": [
       "For six months I coordinated external testing with Huwiz, prepared builds and set test priorities with the studio.",
-      "I tracked over 1,500 reports from reproduction to verification, working with 23 people across five disciplines.",
+      "I tracked over 1,500 reports in ClickUp from reproduction to verification, working with 23 people across five disciplines.",
       "I wrote C# tools to automate recurring checks. I estimate we saved ten hours a week on initial analysis.",
       "I worked with Focus Entertainment on certification and platform feedback, factoring in localisation across 14 languages."
     ]

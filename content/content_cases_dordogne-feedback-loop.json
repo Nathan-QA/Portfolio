@@ -106,9 +106,9 @@
           }
         },
         {
-          "heading": "Donner une priorité à plus de 1 500 retours",
+          "heading": "Trier plus de 1 500 retours dans ClickUp",
           "paragraphs": [
-            "Il y avait des bugs, des remarques sur le confort de jeu, des régressions et des problèmes de traduction. Je reliais chaque retour à une version et à une plateforme avant de l’orienter vers la bonne personne.",
+            "Il y avait des bugs, des remarques sur le confort de jeu, des régressions et des problèmes de traduction. Dans ClickUp, je reliais chaque retour à une version et à une plateforme avant de l’orienter vers la bonne personne.",
             "Je distinguais la gravité du problème et l’ordre dans lequel on allait le traiter. Un défaut d’affichage très localisé pouvait devenir urgent s’il compromettait une certification imminente."
           ],
           "media": {
@@ -187,9 +187,9 @@
           }
         },
         {
-          "heading": "Prioritise over 1,500 reports",
+          "heading": "Triage over 1,500 reports in ClickUp",
           "paragraphs": [
-            "The reports included bugs, usability feedback, regressions and translation issues. I tied each report to a build and platform before routing it to the right person.",
+            "The reports included bugs, usability feedback, regressions and translation issues. In ClickUp, I tied each report to a build and platform before routing it to the right person.",
             "I kept severity and priority separate. A minor display issue in one place could become urgent if it put an upcoming certification at risk."
           ],
           "media": {

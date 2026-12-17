@@ -86,10 +86,7 @@
       "fr": "Level Designer et Assistant Game Designer",
       "en": "Level Designer & Assistant Game Designer"
     },
-    "engine": {
-      "fr": "Selon projet / prototype",
-      "en": "Depending on project / prototype"
-    },
+    "engine": "Unity",
     "genres": {
       "fr": "Prototype, aventure, exploration, séquences de design",
       "en": "Prototype, adventure, exploration, design sequences"

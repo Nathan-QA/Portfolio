@@ -21,7 +21,7 @@ function preview(p, lead) {
   return `<a class="project ${lead ? 'featured' : ''}" href="${href(p)}" id="card-${esc(p.id)}">
     <div class="art" ${trailer(p) ? `data-preview="${esc(trailer(p))}"` : ''}><img src="${esc(image(p))}" alt="" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
     <div class="copy">
-      <span class="eyebrow">${text(p.role)}${lead ? ' · ' + text(p.projectInfo.engine) : ''}</span>
+      <span class="eyebrow">${text(p.role)} <span class="engine">· ${text(p.projectInfo.engine)}</span></span>
       <h3>${text(p.title)}</h3>
       <p>${text(p.summary)}</p>
       <span class="link">${t('view')} <span>→</span></span>
@@ -38,7 +38,7 @@ function timeline() {
     const p = state.projects.find(x => x.id === id);
     const label = t('timeline_' + key + '_title');
     return `<li><span>${t('timeline_' + key + '_time')}</span>
-      <div><strong>${p ? `<a href="${href(p)}">${label} ↗</a>` : label}</strong>
+      <div><strong>${p ? `<a href="${href(p)}" id="timeline-${key}">${label} ↗</a>` : label}</strong>
       <p>${t('timeline_' + key + '_text')}</p></div></li>`;
   }).join('')}</ol>`;
 }
@@ -54,7 +54,7 @@ function skillPanel(s, selected) {
       <ul class="toolkit">${s.tools.map(tool => `<li>${text(tool)}</li>`).join('')}</ul>
     </div>
     ${c ? `<div class="examples"><p class="eyebrow">${t('examples')} ${text(p.title)}</p>
-      ${s.points.map(([n,fr,en]) => `<a href="#case=${esc(c.id)}&amp;chapter=${n}">
+      ${s.points.map(([n,fr,en]) => `<a id="example-${s.id}-${n}" href="#case=${esc(c.id)}&amp;chapter=${n}">
         ${text({fr,en})} <span aria-hidden="true">→</span>
       </a>`).join('')}
     </div>` : ''}
@@ -95,6 +95,36 @@ function entry(item) {
   </a>`;
 }
 
+function example(card) {
+  const jump = `<svg class="roofs" viewBox="0 0 640 174" aria-hidden="true">
+    <g fill="currentColor" opacity=".15">
+      <path d="M0 104H120V174H0ZM255 91H385V174H255ZM520 116H640V174H520Z"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3">
+      <path d="M0 104H120M255 91H385M520 116H640"/>
+      <path d="M92 101Q195 24 288 88M349 88Q477 21 557 113" stroke-dasharray="7 7"/>
+    </g>
+    <path d="M54 102L109 76Q328 -60 576 112" fill="none" stroke="var(--accent)" stroke-width="5"/>
+    <g fill="currentColor" font-size="24" font-weight="bold" text-anchor="middle">
+      <text x="60" y="146">1</text><text x="320" y="146">2</text><text x="580" y="156">3</text>
+    </g>
+  </svg>`;
+  return `<aside class="example">
+    <h3>${text(card.title)}</h3>
+    ${card.diagram ? jump : ''}
+    <dl>${card.rows.map(([label,body])=>`<div><dt>${text(label)}</dt><dd>${text(body)}</dd></div>`).join('')}</dl>
+  </aside>`;
+}
+
+function storySection(s, i) {
+  return `<section id="part-${i + 1}" tabindex="-1">
+    ${s.heading ? `<h2>${text(s.heading)}</h2>` : ''}
+    ${paragraphs(s.paragraphs)}
+    ${s.figure ? photos([s.figure],s.figure.alt,s.figure.caption) : ''}
+    ${s.example ? example(s.example) : ''}
+  </section>`;
+}
+
 export function post(item) {
   const a = local(item);
   const p = state.projects.find(p => p.id === item.project);
@@ -102,6 +132,7 @@ export function post(item) {
   const next = state.posts[(state.posts.indexOf(item)+1) % state.posts.length];
   const chapter = c && local(c.article).sections[item.chapter - 2];
   return `<article id="post">
+    <progress id="reading" max="1" value="0" aria-label="${t('reading')}"></progress>
     <div class="crumbs">
       <a href="#journal" data-return>← ${t('morePosts')}</a>
       <button class="button" data-copy="url" aria-live="polite">${t('share')}</button>
@@ -110,8 +141,12 @@ export function post(item) {
       <p class="eyebrow">${text(a.category)} · ${readTime(a)}</p>
       <h1>${text(a.title)}</h1>
       <p class="byline">${t('by')}${p ? ' · ' + text(p.title) : ''}</p>
+      <details class="contents" id="contents">
+        <summary>${t('contents')}</summary>
+        <ol>${a.sections.map((s,i)=>`<li><a href="${postHref(item)}&amp;part=${i+1}">${text(s.heading || t('intro'))}</a></li>`).join('')}</ol>
+      </details>
       <div class="illustration">${photos([{src:item.image,alt:a.alt}],a.title)}</div>
-      ${a.sections.map(s=>`${s.heading ? `<h2>${text(s.heading)}</h2>` : ''}${paragraphs(s.paragraphs)}`).join('')}
+      ${a.sections.map(storySection).join('')}
       <div class="links">
         ${p ? `<a class="button primary" href="${href(p)}">${text(p.title)} →</a>` : ''}
         ${chapter ? `<a href="#case=${esc(c.id)}&amp;chapter=${item.chapter}">${text(chapter.heading)} →</a>` : ''}
@@ -122,6 +157,23 @@ export function post(item) {
       ${next !== item ? `<a href="${postHref(next)}"><small>${t('nextPost')}</small>${text(local(next).title)} →</a>` : ''}
     </div>
   </article>`;
+}
+
+function recommendations() {
+  const items = [
+    ['Rémi Conejero','Lead Producer',t('rquote')],
+    ['Philippe Renouil',t('philippeJob'),t('fquote')]
+  ];
+  return `<section id="recommendations" class="section" tabindex="-1">
+    <p class="eyebrow">${t('context')}</p>
+    <h2>${t('recommendations')}</h2>
+    <div class="references">
+      ${items.map(([name,job,quote])=>`<figure>
+        <blockquote>${text(quote)}</blockquote>
+        <figcaption><strong>${name}</strong>${job}</figcaption>
+      </figure>`).join('')}
+    </div>
+  </section>`;
 }
 
 export function home() {
@@ -141,9 +193,10 @@ export function home() {
       <p>${t('bio2')}</p>
       <div class="links">${external(CONFIG.SOCIAL.linkedin,'LinkedIn')} ${external(CONFIG.SOCIAL.mobygames,'MobyGames')}</div>
       <small>${t('language')}</small>
-      <blockquote>“${t('quote')}”<cite>${t('quoteAuthor')}</cite></blockquote>
+      <div class="links"><a href="#recommendations">${t('profileLink')} ↓</a></div>
     </div>${timeline()}</div>
   </section>
+  ${recommendations()}
   <section id="contact" class="section contact" tabindex="-1">
     <div><h2>${t('contact')}</h2><p>${t('contactNote')}</p></div>
     <div>
@@ -242,7 +295,7 @@ export function project(p) {
     </div>
     <div class="lead">
       <div>
-        <p class="eyebrow">${text(p.role)}${p.caseStudy ? ' · '+ text(p.projectInfo.engine) : ''}</p>
+        <p class="eyebrow">${text(p.role)} <span class="engine">· ${text(p.projectInfo.engine)}</span></p>
         <h1>${text(p.title)}</h1>
         <p>${text(p.lead || p.summary)}</p>
         <div class="links">${studyLink}${video ? external(video,t('outside')) : ''}</div>

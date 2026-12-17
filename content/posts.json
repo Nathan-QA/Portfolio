@@ -6,62 +6,212 @@
     "image": "assets/projects/pyla-concept-05-bridge-ash.avif",
     "fr": {
       "category": "Production",
-      "title": "À quel moment on peut dire que c’est fini ?",
-      "excerpt": "Une tâche passe au vert dans ClickUp. Est-ce que la personne qui attend derrière peut vraiment commencer à travailler ?",
+      "title": "Le pont est fini. Pourquoi on ne peut pas le tester ?",
+      "excerpt": "La tâche est verte dans ClickUp. Le pont est là, on peut le traverser. Et moi, en tant que Producer, je viens de comprendre ce que j’ai oublié de demander à l’équipe.",
       "alt": "Vue du pont dans le bassin d’Arcachon réinventé de PYLA",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Imaginons que je doive livrer une zone vendredi. Jeudi soir, tout est en place dans le moteur. On peut traverser la zone du début à la fin. Est-ce que je passe ma tâche en « terminé » ?",
-            "Le level designer que je suis a très envie de dire oui. Le type qui a passé des mois à préparer des versions de Dordogne pour les tests aimerait quand même savoir ce qui se passe si on recharge la partie au milieu.",
-            "Les deux ont une bonne raison de poser la question. Et, en tant que producer, j’ai besoin de la réponse avant jeudi soir."
+            "Je vais vous prêter une manette. Profitez-en, je vais devoir vous la reprendre dans quelques minutes.",
+            "Vous arrivez au pied d’un pont. De l’autre côté, il y a une maison avec une seule fenêtre allumée. Il fait sombre, juste à la limite où on commence à tricher dans les réglages de luminosité du jeu.",
+            "La personne que vous accompagnez marche un peu moins vite que vous. Ça s’entend assez bien sur les planches. Vos pas sont réguliers, les siens s’éloignent un peu, se rapprochent quand vous ralentissez. À mi-chemin, vous n’entendez plus que les vôtres.",
+            "Vous faites quoi ?",
+            "Gardez votre réponse. J’ai imaginé cette scène pour vous parler de mon travail sur PYLA, un jeu de survie et d’escorte qui se déroule dans un bassin d’Arcachon réinventé. J’emprunte au jeu son rapport à la lumière et à la vulnérabilité. La maison, les bruits de pas et tout ce qui va arriver à ce pauvre pont sont à moi.",
+            "Et maintenant, au risque de casser un peu l’ambiance, on va ouvrir ClickUp."
           ]
         },
         {
-          "heading": "Ce que j’attends de la zone",
+          "heading": "Le pont est terminé depuis jeudi",
           "paragraphs": [
-            "Si vendredi on veut simplement savoir si le trajet est trop long, je peux faire le test avec des cubes gris. Je peux même le faire bien avant vendredi. Si on veut vérifier qu’on se repère à la lumière, il me faut déjà une partie du travail de l’équipe artistique. Le trajet est exactement le même. Mon planning, lui, vient de changer.",
-            "C’est un exemple fictif, mais c’est très proche des discussions qui m’intéressaient quand j’ai construit l’espace ClickUp de PYLA, pendant ma première mission chez Pepin Kojo."
+            "Dans mon exemple, j’ai demandé au level designer de préparer la traversée pour un test vendredi. On est jeudi soir. La tâche est verte. J’ouvre le niveau dans Unreal Engine 5, je traverse le pont, j’arrive à la maison. Très bien.",
+            "Le level designer a passé du temps à trouver la bonne longueur pour le pont. Il a déplacé l’entrée pour qu’on voie la fenêtre en arrivant. Il a fait l’aller-retour suffisamment de fois pour avoir un avis assez tranché sur la hauteur d’une rambarde. Je comprends très bien pourquoi il a coché la case.",
+            "Je comprends aussi la personne qui va m’appeler demain matin pour me dire qu’elle ne peut pas faire son test.",
+            "Sur Dordogne, je préparais les versions qu’on envoyait à Huwiz pour les tests. J’ai ensuite fait du design chez UMANIMATION, puis repris quatre zones de Distant Shore dans Unity. J’ai donc eu le temps de me faire une opinion sur les gens qui vous livrent un truc impossible à tester, avant de découvrir à quel point il était facile de le faire soi-même."
           ]
         },
         {
-          "heading": "La question que je pose aux deux bouts",
+          "heading": "J’ai oublié de vous dire ce que je voulais voir",
           "paragraphs": [
-            "Avec les responsables du game design, du level design, de l’art, du tech art et de la programmation, on a repris les étapes entre l’idée et sa validation en jeu. Je voulais savoir ce qu’il fallait recevoir pour pouvoir commencer, puis ce que la personne suivante devait pouvoir faire avec le résultat.",
-            "C’est là que les dépendances deviennent intéressantes. Je peux avoir dix tâches en retard et une seule qui empêche trois personnes de travailler demain matin. C’est celle-là que je veux retrouver en premier quand j’ouvre mon tableau.",
-            "Aujourd’hui encore, quand j’écris une tâche un peu vague, je fais un test tout bête. Si je la confie à quelqu’un et qu’il me la rend demain en me disant « c’est bon », est-ce que je sais ce que je vais ouvrir pour le vérifier ?"
+            "Ce qui m’intéresserait, vendredi, c’est de savoir si vous allez vous retourner pour vérifier que l’autre personne vous suit. J’aimerais que vous le fassiez de votre plein gré. Et je serais assez curieux de savoir à quel moment, dans cette traversée, vous avez commencé à vous inquiéter pour elle.",
+            "Relisez ce que j’ai demandé au level designer. Il pouvait faire un travail impeccable, finir en avance et me livrer un pont sur lequel je n’avais strictement aucun moyen de répondre à ma question.",
+            "C’est là que la production commence à me plaire. En changeant une phrase dans la préparation du test, je viens de changer l’ordre dans lequel on a intérêt à fabriquer la scène.",
+            "Si je veux savoir combien de temps prend la traversée, quelques volumes gris et un personnage à la bonne vitesse feront très bien l’affaire. Pour savoir si vous vous inquiétez, il faut déjà que vous ayez pris l’habitude d’entendre quelqu’un derrière vous. Il va peut-être même falloir commencer le test un peu avant le pont.",
+            "Et voilà comment on se retrouve à discuter de la longueur du chemin qui mène à un pont qu’on pensait avoir terminé jeudi."
+          ]
+        },
+        {
+          "heading": "Ce que j’ai mis dans ClickUp sur PYLA",
+          "paragraphs": [
+            "J’ai travaillé une première fois sur PYLA comme Producer chez Pepin Kojo, d’octobre 2025 à mai 2026. J’ai créé l’espace ClickUp du projet et travaillé avec les responsables du game design, du level design, de l’art, du tech art et de la programmation.",
+            "Pour chaque type de contenu, on a repris ensemble les étapes entre la première idée et sa validation en jeu. J’aime bien faire l’exercice en partant de la personne qui va récupérer le travail. En général, elle a un avis assez précis sur ce qui lui manque pour pouvoir commencer.",
+            "J’ai organisé les listes par sujet et les dossiers par métier. Dans la vue d’un lead, je pouvais reprendre avec lui les tâches de son équipe, leurs échéances et ce qui restait à valider. En préparant un point de production, je regardais les mêmes tâches en fonction du prochain jalon, avec une attention particulière pour celles qui en bloquaient d’autres.",
+            "Il y a un cas que j’aime bien chercher dans un tableau de prod. Tout le monde est dans les temps et pourtant, on va être en retard. Il suffit que la date de livraison d’une animation tombe le jour où quelqu’un d’autre a promis de la montrer intégrée dans le jeu. Qui a prévu une demi-journée pour la brancher et la tester ?",
+            "Quand je repère ça, j’ai une petite préférence pour la discussion où on se demande ce qu’on pourrait déjà transmettre à la personne qui attend. Elle est souvent plus intéressante que celle où je demande à tout le monde d’aller plus vite."
+          ],
+          "figure": {
+            "src": "assets/projects/production-task-board.png",
+            "alt": "Tableau anonymisé de suivi avec statuts, responsables et échéances.",
+            "caption": "Exemple anonymisé de suivi de production. Pour préparer un point, je commence par les tâches qui en bloquent d’autres."
+          }
+        },
+        {
+          "heading": "Au fait, qui s’occupe des pas ?",
+          "paragraphs": [
+            "Dans l’histoire que je viens de vous raconter, j’ai pensé à la fenêtre, à la vitesse de marche, à l’entrée du pont. J’ai même pris le temps de vous parler de cette fichue rambarde.",
+            "À qui j’ai demandé de faire le son ?",
+            "À personne.",
+            "C’est assez drôle de voir la place que prend une chose quand on essaie de l’enlever. Coupez le son de cette scène. Vous traversez un pont, vous arrivez devant une maison éclairée et, a priori, vous allez passer une excellente soirée.",
+            "Pour notre test, je commencerais par voir avec l’équipe si on peut récupérer deux sons temporaires suffisamment distincts. Il faut que quelqu’un les intègre, qu’on puisse faire varier l’écart entre les deux personnages et que je puisse relancer la scène sans passer dix minutes à les remettre à la main au bon endroit.",
+            "J’irais ensuite chercher quelqu’un qui ignore ce qu’on est en train de bricoler. Si cette personne me dit à la fin qu’elle n’avait jamais remarqué les pas de l’autre personnage, j’ai déjà de quoi travailler. Je peux passer l’après-midi à régler le moment où le son s’arrête. Si elle n’a jamais entendu les pas, je risque de trouver l’après-midi un peu long."
+          ],
+          "example": {
+            "title": "Le test du vendredi, tel que je le préparerais",
+            "rows": [
+              [
+                "Question",
+                "À quel moment le joueur se retourne-t-il spontanément ?"
+              ],
+              [
+                "Départ",
+                "Avant le pont, assez loin pour reconnaître deux bruits de pas distincts."
+              ],
+              [
+                "Consigne",
+                "« Allez jusqu’à la maison. » Je garde la question pour moi."
+              ],
+              [
+                "À observer",
+                "Un arrêt, un mouvement de caméra, un retour en arrière. Après la traversée, demander au joueur ce qu’il a entendu."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Combien coûte une deuxième tentative ?",
+          "paragraphs": [
+            "Sur PYLA, j’ai aussi travaillé sur les plannings, les budgets prévisionnels, les présentations du jeu et les dossiers de financement CNC et MegaGrant. C’est en passant d’un document à l’autre que je trouve les questions de production les plus intéressantes.",
+            "Dans une présentation, on peut décrire en quelques lignes la relation qu’on aimerait construire entre deux personnages. Sur le planning, il me faut une date où on pourra faire essayer la scène. Dans le budget, j’ai intérêt à avoir prévu le temps d’intégration et celui des retours. Parce qu’au premier essai, il y a de bonnes chances que le joueur traverse tranquillement mon pont sans se préoccuper une seule seconde de l’autre personne.",
+            "Qui sera encore disponible pour reprendre la scène ? Si la personne qui peut modifier le comportement du personnage est déjà sur une autre fonctionnalité, qu’est-ce qu’on décale ? Et si la seule occasion qu’on a de regarder quelqu’un jouer tombe la veille de la présentation, à quoi va nous servir son retour ?",
+            "C’est une des raisons pour lesquelles je tiens à discuter assez tôt avec les leads de ce qu’on peut se permettre de refaire. Dans notre exemple, je serais prêt à défendre une version beaucoup plus courte de la traversée pour qu’on puisse la tester une deuxième fois. Je voudrais aussi expliquer à la direction créative ce qu’on risque de perdre en la raccourcissant. On vient justement de passer une bonne partie de cet article à dire qu’il faut du temps pour s’habituer à une présence."
+          ]
+        },
+        {
+          "heading": "Je vais récupérer la manette",
+          "paragraphs": [
+            "Je suis revenu chez Pepin Kojo en septembre 2026 comme Associate Producer sur PYLA. C’est amusant, parce que je me souviens très bien du plaisir que j’avais à cocher ce genre de case quand je faisais du level design sur Distant Shore. Aujourd’hui, je m’intéresse tout autant à la personne qui va ouvrir la tâche suivante.",
+            "Alors, je la laisse cochée, cette case ?",
+            "Oui. Le level designer a livré la traversée. C’est à moi de distinguer dans le planning le moment où on peut passer sur l’autre rive et celui où on peut faire le test. Pour valider la préparation du test, je veux pouvoir donner à un collègue la version du jeu, le laisser lancer la scène, faire le trajet avec le son et relancer une partie pour la personne suivante. Si je dois être derrière lui à ouvrir l’éditeur pour que ça marche, j’ai encore du boulot.",
+            "Il me reste d’ailleurs un petit souci pour vendredi.",
+            "Depuis le début, je vous ai expliqué dans les moindres détails ce que j’espérais vous voir faire au milieu du pont. Vous êtes probablement la dernière personne à qui je peux maintenant confier ce test à l’aveugle.",
+            "Je vais donc reprendre la manette, la donner à quelqu’un d’autre et faire un effort considérable pour me taire.",
+            "En revanche, j’ai bien envie de savoir ce que vous aviez répondu, vous, avant qu’on ouvre ClickUp."
           ]
         }
       ]
     },
     "en": {
       "category": "Production",
-      "title": "When can we call it done?",
-      "excerpt": "A task turns green in ClickUp. Can the person waiting on it actually get to work?",
+      "title": "The bridge is done. Why can’t we test it?",
+      "excerpt": "The task is green in ClickUp. The bridge is there and we can walk across it. As the Producer, I’ve just realised what I forgot to ask the team.",
       "alt": "Bridge concept art for PYLA’s reimagined Arcachon Bay",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Say I owe the team a level on Friday. It’s Thursday evening, everything’s in the engine and I can walk from one end to the other. Do I mark the task as done?",
-            "The level designer in me is itching to say yes. The guy who spent months preparing Dordogne builds for QA would quite like to know what happens if you load a save halfway through.",
-            "Both have a point. As a producer I’d quite like an answer before Thursday evening."
+            "I’m going to lend you a controller. Make the most of it. I’m going to need it back in a few minutes.",
+            "You’re standing at one end of a bridge. Across the water there’s a house with a light on in a single window. It’s about as dark as you can make a video game before somebody starts cheating with the brightness settings.",
+            "The person you’re travelling with walks a little slower than you do. You can hear it quite distinctly on the wooden boards. Your footsteps keep a steady beat. Theirs fall a little way behind, then catch up when you slow down. Halfway across, the only footsteps you can hear are your own.",
+            "What do you do?",
+            "Hold on to that answer. I made this scene up to tell you about my work on PYLA, a survival escort game set in a reimagined Arcachon Bay. I’ve borrowed the way the game plays with light and vulnerability. The house, the footsteps and everything that’s about to happen to this poor bridge are my doing.",
+            "And now I’m about to ruin the atmosphere completely. Let’s open ClickUp."
           ]
         },
         {
-          "heading": "What do we need to learn?",
+          "heading": "The bridge has been ready since Thursday",
           "paragraphs": [
-            "If all we need on Friday is to find out whether the walk is too long, I can test that with grey cubes. In fact I can probably do it well before Friday. If we want to know whether players can navigate by light, I already need some of the art team’s work. Same walk. Different schedule.",
-            "That’s a made-up example, but it’s close to the conversations I was interested in when I built the ClickUp workspace for PYLA during my first stint at Pepin Kojo."
+            "In our example, I’ve asked the level designer to get the crossing ready for a playtest on Friday. It’s Thursday evening. The task is green. I open the level in Unreal Engine 5, walk across the bridge and get to the house. Lovely.",
+            "The level designer spent a while getting the length of the bridge right, moved the entrance so you could see the window on the way in and walked back and forth enough times to develop some very strong feelings about the height of a handrail. I can see exactly why they ticked that box.",
+            "I can also see why somebody’s going to call me tomorrow morning to say they can’t run the test.",
+            "On Dordogne, I prepared the builds we sent to Huwiz for testing. I went on to work in design at UMANIMATION, then reworked four areas of Distant Shore in Unity. So I had plenty of time to form an opinion of people who hand you something you can’t possibly test before I discovered just how easy it is to do it yourself."
           ]
         },
         {
-          "heading": "The question at either end of a task",
+          "heading": "I forgot to tell you what I wanted to see",
           "paragraphs": [
-            "I worked through the steps from concept to in-game approval with leads in game design, level design, art, tech art and programming. I wanted to know what each person needed to get started and what the next person had to be able to do with the result.",
-            "That’s where dependencies get interesting. I can have ten overdue tasks and just one that will keep three people from getting started tomorrow morning. That’s the one I want to see first when I open my board.",
-            "I still use a very simple test when a task sounds a bit vague. If I hand it over to someone and they come back tomorrow saying it’s done, do I know what I’m going to open to check?"
+            "What I’d love to find out on Friday is whether you’ll turn around to check that the other person is still there. I’d like you to do it of your own accord. And I’m quite curious about the point in that walk when you first started to worry about them.",
+            "Go back and read what I asked the level designer to do. They could have done a beautiful job, finished early and delivered a bridge that gave me absolutely no way of answering my question.",
+            "This is where production starts to get fun for me. By changing one sentence in the brief for the playtest, I’ve just changed the order in which it makes sense to build the scene.",
+            "If I want to time the crossing, a few grey boxes and a character with the right walking speed will do the trick. For me to find out if you’re worried, you need to have grown used to hearing somebody behind you. We might even have to start the test a little way before the bridge.",
+            "And that’s how we end up discussing the length of the path leading up to a bridge we thought we’d finished on Thursday."
+          ]
+        },
+        {
+          "heading": "What actually went into ClickUp on PYLA",
+          "paragraphs": [
+            "My first stint on PYLA was as Producer at Pepin Kojo, from October 2025 to May 2026. I built the project’s ClickUp workspace and worked with the leads in game design, level design, art, tech art and programming.",
+            "A lot of the work involved picking a type of content and working out together what would happen to it all the way through to signing it off in the game. I like to start that conversation with the person on the receiving end. They usually have a pretty clear idea of what they’re missing before they can get to work.",
+            "I organised folders by discipline and lists by subject. In a lead’s view, the two of us could go over their team’s tasks, deadlines and outstanding approvals. When I was getting ready for a production meeting, I’d look at those same tasks grouped by milestone, paying particular attention to the ones holding up other people’s work.",
+            "There’s a situation I like to look out for on a production board. Everybody’s on schedule and somehow we’re going to be late. Say an animator has to deliver an animation the day someone else has promised to show it running in the game. Who booked half a day to hook it up and test it?",
+            "When I spot that, my favourite conversation is the one about how much of the work we could hand over today. It tends to be a good deal more interesting than the one where I ask everybody to go faster."
+          ],
+          "figure": {
+            "src": "assets/projects/production-task-board.png",
+            "alt": "Anonymised task board with statuses, owners and deadlines.",
+            "caption": "An anonymised production board. Before a check-in I start with the tasks that are holding others up."
+          }
+        },
+        {
+          "heading": "By the way, who’s doing the footsteps?",
+          "paragraphs": [
+            "In the story I’ve just told you, I remembered the window, the walking speed and the approach to the bridge. I even took the time to tell you about that bloody handrail.",
+            "Who did I ask to do the sound?",
+            "Nobody.",
+            "It’s funny how much space something takes up once you try taking it out. Mute that scene. You see a house with a light on, walk across a bridge and, by the looks of it, you’re in for a perfectly pleasant evening.",
+            "For our playtest, I’d start by asking the team if we could borrow a couple of temporary sounds that were easy to tell apart. We’d need somebody to put them in the game, a way to vary the distance between the characters and a way to restart the scene without spending ten minutes putting them back in the right place by hand.",
+            "Then I’d find someone who had no idea what we were up to. If they told me afterwards they’d never noticed the second set of footsteps, I’d already have something to work with. I could spend all afternoon fine-tuning the moment the sound stops. If they never heard it start, it’s going to be a very long afternoon."
+          ],
+          "example": {
+            "title": "How I’d set up Friday’s test",
+            "rows": [
+              [
+                "Question",
+                "At what point does the player turn around of their own accord?"
+              ],
+              [
+                "Start",
+                "Far enough before the bridge to distinguish two sets of footsteps."
+              ],
+              [
+                "Prompt",
+                "“Go to the house.” I keep the question to myself."
+              ],
+              [
+                "Watch for",
+                "A pause, a camera turn, a step back. After the crossing, ask what the player heard."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How much does a second attempt cost?",
+          "paragraphs": [
+            "On PYLA I also worked on production schedules, budget forecasts, pitch decks and funding applications for the CNC and MegaGrant programme. Some of my favourite production questions come up when I’m moving between those documents.",
+            "In a pitch, it only takes a few lines to describe the relationship we’d like to build between two characters. In the schedule I need a date when we can put the scene in front of someone. In the budget I’d better have allowed time for integration and revisions. Because there’s every chance that the first person to play it will stroll across my bridge without giving their companion a second thought.",
+            "Who’ll still be available to go back into the scene? If the person who can change the character’s behaviour is already working on another feature, which one do we move? And if our only chance to watch someone play is the day before the presentation, what are we going to do with their feedback?",
+            "That’s one reason I like to talk to the leads early about what we can afford to do twice. In this example I’d be willing to make the case for a much shorter crossing if it meant we could playtest it again. I’d also want to tell the creative director exactly what we stand to lose by cutting it short. We’ve just spent quite a bit of this article talking about how long it takes to get used to having someone around."
+          ]
+        },
+        {
+          "heading": "I’ll need that controller back",
+          "paragraphs": [
+            "I returned to Pepin Kojo as Associate Producer on PYLA in September 2026. I still remember how satisfying it felt to tick a box like that as a Level Designer on Distant Shore. These days, I’m just as interested in the person about to open the next task.",
+            "So am I going to leave that box ticked?",
+            "Yes. The level designer delivered the crossing. It’s my job to give the day we can cross the bridge and the day we can run the test their own places in the schedule. Before I call the test setup ready, I want to be able to hand a colleague the build, let them load the scene, walk across with the sound on and reset it for the next person. If I have to stand at their elbow fiddling with the editor to make that happen, I’ve still got work to do.",
+            "There’s also a small problem with Friday.",
+            "I’ve spent the last few minutes telling you in painstaking detail what I’m hoping to see you do halfway across that bridge. You’re probably the last person on earth I could ask to play it blind now.",
+            "So I’m going to take the controller back, hand it to somebody else and make a considerable effort to keep my mouth shut.",
+            "I’d still love to know what your answer was, though. Before we opened ClickUp."
           ]
         }
       ]
@@ -74,60 +224,196 @@
     "image": "assets/projects/dordogne-room.webp",
     "fr": {
       "category": "QA et outils",
-      "title": "Dix heures par semaine, j’en fais quoi ?",
-      "excerpt": "J’ai écrit des outils en C# sur Dordogne. Mon meilleur argument pour les écrire, c’était le temps que je voulais passer à jouer.",
-      "alt": "Intérieur de la maison familiale dans Dordogne",
+      "title": "Dix heures de QA et un petit train",
+      "excerpt": "Sur Dordogne, mes outils en C# nous ont fait gagner une dizaine d’heures par semaine. Pour vous raconter où elles sont passées, je vais vous inventer un bug.",
+      "alt": "Mimi au milieu des rails d’un petit train, entre le tourne-disque et le canapé.",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Il y a un truc assez frustrant quand on travaille en QA. On reçoit un retour sur un problème qui n’arrive qu’une fois sur dix, on a très envie de comprendre pourquoi, et il faut d’abord refaire une série de vérifications qu’on a déjà faites la veille. Et l’avant-veille.",
-            "Sur Dordogne, je préparais les versions du jeu à tester avec Huwiz. Il fallait s’assurer qu’on pouvait lancer une session, préciser ce qui avait changé, ce qui était déjà connu et les endroits où on avait particulièrement besoin de leurs yeux."
+            "Regardez la pièce juste au-dessus. À gauche, il y a un tourne-disque. Sur la droite, un canapé. Et au milieu, quelqu’un a eu l’excellente idée de faire passer les rails d’un petit train à peu près partout où on pourrait vouloir poser le pied.",
+            "Je vais prendre quelques libertés avec Dordogne. La pièce existe bien dans le jeu. La mécanique du train et le bug que je m’apprête à vous décrire sont de mon invention.",
+            "Imaginons qu’en faisant faire un tour au train, on déclenche un souvenir de Mimi. Vous lancez le train, le souvenir se joue, vous passez à la suite. Chez moi, le train fait le tour de la pièce et s’arrête. Je relance. Il refait un tour. Au bout d’un moment, j’ai une assez bonne connaissance du réseau ferroviaire local et toujours aucune idée de la manière dont je suis censé avancer.",
+            "Vous prenez ma manette. Vous essayez. Même résultat.",
+            "Et là, je vais vous demander un truc assez pénible. Est-ce que vous vous souvenez de ce que vous avez fait, vous, dans la pièce d’avant ?"
           ]
         },
         {
-          "heading": "Ce que je voulais garder pour moi",
+          "heading": "La partie qui manque à la vidéo",
           "paragraphs": [
-            "Prenons un exemple. Un joueur revient dans une pièce et l’interaction qu’il attend a disparu. Est-ce qu’il a déjà fait l’action ? Est-ce qu’il est entré dans la pièce par un autre côté ? Est-ce qu’il a quitté le jeu entre les deux ?",
-            "C’est la partie que j’aime. Je peux aller dans Unity, regarder comment la scène est montée, changer une condition et relancer le jeu. Si je trouve les trois étapes qui reproduisent le problème à tous les coups, la personne qui va le corriger vient de gagner un temps fou.",
-            "Pour certains contrôles, je connais la marche à suivre avant même d’ouvrir la version du jour. Ce sont les premiers que j’ai automatisés en C#."
+            "J’ai commencé chez UMANIMATION en stage QA sur Dordogne. C’est un jeu où Mimi revient dans la maison de sa grand-mère et redécouvre des souvenirs d’enfance. Quand on y joue, on prend le temps de fouiller, de s’attarder sur des objets, de revenir sur ses pas. Quand on le teste pour la énième fois, on sait exactement où aller. C’est bien pratique. Ça peut aussi rendre complètement aveugle.",
+            "Si je vous envoie une vidéo de mon train, vous avez tout le loisir de constater que je suis bloqué. Sauf que la vidéo commence probablement au moment où j’ai compris qu’il se passait quelque chose de bizarre. Ce qui nous intéresse a toutes les chances d’être hors champ.",
+            "Reprenons nos deux parties. Vous êtes arrivé ici d’une traite. Moi, j’ai arrêté de jouer hier soir en entrant dans la pièce. J’ai repris ma sauvegarde ce matin. Évidemment, sur une capture d’écran, ça ne saute pas aux yeux.",
+            "On commence à tenir quelque chose. Et pour savoir si ça a la moindre valeur, il va falloir réussir à me bloquer exprès."
           ]
         },
         {
-          "heading": "Le chiffre et ce qu’il recouvre",
+          "heading": "J’adore quand ça casse une deuxième fois",
           "paragraphs": [
-            "J’estime qu’on a gagné une dizaine d’heures par semaine sur ces vérifications. Cette estimation porte sur le temps de contrôle initial. Les plus de 1 500 retours que j’ai suivis sur le projet demandaient toujours un regard humain pour décider de leur priorité.",
-            "Une partie de ce temps, je l’ai retrouvée à un moment que j’aime bien aussi. Je relance la scène dans la version corrigée, je refais les trois étapes et, cette fois, je peux continuer à jouer. Ensuite, par acquis de conscience, j’essaie d’entrer par l’autre côté."
+            "Je repars de la pièce d’avant. J’entre, je lance le train, le souvenir se joue. Très bien. Je recommence, je laisse le jeu sauvegarder, je quitte et je recharge. Cette fois, le train tourne dans le vide.",
+            "J’ai très envie d’écrire que la sauvegarde est cassée. À ce stade, je n’en sais franchement rien. J’ai aussi quitté le jeu, rechargé une scène et changé l’ordre dans lequel certaines choses s’exécutent. Je peux déjà donner au développeur deux chemins courts pour arriver au même endroit, avec un résultat différent. Ça, c’est précieux.",
+            "Sur Dordogne, quand un retour était difficile à reproduire, j’allais aussi voir dans Unity. Je pouvais regarder ce qui déclenchait une interaction, vérifier une collision, l’état de progression au chargement ou ce que cadrait la caméra. Il m’arrivait de corriger de petits soucis d’intégration directement, avec l’accord du lead dev.",
+            "Dans notre exemple, j’irais regarder si le jeu considère déjà le souvenir comme vu. Et si c’est le cas, à quel moment, exactement, il a pris cette décision. J’ai maintenant une bonne raison d’ouvrir le moteur et une idée assez précise de ce que je vais y chercher."
+          ],
+          "example": {
+            "title": "Le ticket du petit train, pour l’exemple",
+            "rows": [
+              [
+                "Cas témoin",
+                "Entrer dans la pièce et lancer le train. Le souvenir se joue."
+              ],
+              [
+                "Cas bloquant",
+                "Entrer, sauvegarder, quitter, recharger, puis lancer le train. Aucun souvenir."
+              ],
+              [
+                "À joindre",
+                "La sauvegarde, la version du jeu, la plateforme et une vidéo qui commence avant le chargement."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pendant ce temps, il y a du monde qui attend une version",
+          "paragraphs": [
+            "Ce que je viens de raconter, je pourrais y passer la matinée avec beaucoup d’enthousiasme. Entre mon arrivée en stage et la sortie du jeu, je suis devenu QA Manager, puis QA Producer. Il a fallu que j’apprenne à lâcher un bug en plein milieu d’une piste passionnante. D’autres personnes avaient besoin de moi pour commencer leur journée.",
+            "Pendant environ six mois, j’ai piloté les tests externes avec Huwiz. J’échangeais au quotidien avec leur Lead QA, qui répartissait ensuite le travail dans son équipe. De mon côté, je testais la version qu’on s’apprêtait à leur envoyer et je préparais les consignes, les changements depuis la précédente et la liste des problèmes connus.",
+            "Mettons que j’aie prévu de leur faire tester tout ce qui se passe après le train. Si le seul moyen d’y arriver consiste à jouer d’une traite, j’ai intérêt à le leur dire maintenant. Si la moitié de la session doit porter sur la reprise de sauvegarde, autant revoir ensemble le programme de la journée.",
+            "Je pouvais donc faire gagner du temps à plusieurs personnes en arrêtant un instant de chercher pourquoi ce fichu train tournait en rond. J’ai mis un peu de temps à apprécier cette partie du métier autant que l’enquête elle-même."
+          ]
+        },
+        {
+          "heading": "Un ticket très sérieux pour un train imaginaire",
+          "paragraphs": [
+            "J’ai mis en place et tenu à jour la base de suivi QA de Dordogne dans ClickUp. Au fil du projet, j’ai suivi plus de 1 500 retours. Il y avait des bugs, des remarques sur le confort de jeu, des soucis de traduction, des doublons. En les triant, je me demandais ce que la personne qui allait ouvrir la tâche devait pouvoir décider sans avoir à venir me chercher.",
+            "Pour le train, je garderais les deux parcours côte à côte, la plateforme, la version testée et un détail qui peut complètement changer la priorité. Si je quitte et que je relance le jeu une deuxième fois, est-ce que je récupère ma partie ?",
+            "Si la réponse est non, combien de temps de jeu vient-on de faire perdre à quelqu’un qui a eu le malheur d’aller se coucher ?",
+            "À partir de là, on peut discuter du risque, de qui s’en occupe et de la version dans laquelle on veut vérifier la correction. Sur Dordogne, on était 23, répartis dans cinq pôles. Dans ClickUp, je pouvais retrouver les problèmes qui attendaient encore une correction et ceux pour lesquels la balle était revenue dans mon camp, côté QA.",
+            "Et puis Dordogne, c’était aussi 14 langues à prendre en compte, des tests sur PC, sur consoles, sur iOS… Avec Focus Entertainment, je suivais les retours des constructeurs et les problèmes qui pouvaient compromettre la certification. Certains étaient bien moins spectaculaires à l’écran que notre train. Il fallait pourtant leur trouver une place dans la même journée."
+          ],
+          "figure": {
+            "src": "assets/projects/dordogne-steam-06.jpg",
+            "alt": "Interface de l’appareil photo dans Dordogne.",
+            "caption": "Une capture de Dordogne. En plus de vérifier les interactions, on devait s’assurer que l’interface restait lisible dans les 14 langues du jeu."
+          }
+        },
+        {
+          "heading": "Les dix heures que je n’ai jamais retrouvées dans mon agenda",
+          "paragraphs": [
+            "À force de faire les premiers contrôles d’une version à l’autre, j’ai fini par repérer ceux pour lesquels je pouvais décrire à l’avance, presque geste par geste, ce que j’allais faire. J’ai développé des outils en C# pour en automatiser une partie.",
+            "Reprenons notre train. Si je sais précisément quelle valeur doit avoir un état de progression avant et après un chargement, je peux écrire un contrôle qui compare les deux. En revanche, pour savoir si quelqu’un va attendre un deuxième tour de train, penser qu’il a raté une énigme ou comprendre qu’il est bloqué, là, j’ai envie de le regarder jouer.",
+            "Sur Dordogne, j’estime le temps gagné à une dizaine d’heures par semaine sur les vérifications répétitives et la première analyse. C’est un ordre de grandeur. J’aurais adoré retrouver ces heures d’un seul bloc dans mon agenda, idéalement le vendredi.",
+            "En pratique, ça me laissait le temps de reprendre un retour avec Huwiz, de creuser une piste dans Unity ou de vérifier une correction sur une autre plateforme. Et puis il y a un luxe que j’apprécie particulièrement en fin de production. Pouvoir consacrer encore un peu de temps à un problème qui a l’air résolu."
+          ]
+        },
+        {
+          "heading": "La sauvegarde d’hier soir",
+          "paragraphs": [
+            "Le correctif est arrivé. On ouvre la bonne version, on entre dans la pièce, on sauvegarde, on quitte, on revient. Le train fait son tour. Le souvenir se joue. Impeccable.",
+            "Vous me voyez venir ?",
+            "On vient de créer une sauvegarde toute neuve avec la version corrigée. Moi, celle avec laquelle je suis venu vous embêter au début de ce billet, je l’ai toujours. Elle date d’hier soir.",
+            "Si le correctif empêche désormais le jeu d’écrire une mauvaise valeur, qu’est-ce qui se passe pour les gens qui l’ont déjà dans leur sauvegarde ?",
+            "C’est pour avoir le temps de charger cette partie-là que j’aime écrire des outils. Et c’est aussi une des raisons pour lesquelles j’aime la production. Aujourd’hui, comme Associate Producer, je peux poser cette question assez tôt pour qu’on garde une ancienne sauvegarde sous la main, qu’on prévoie qui va la tester et qu’on ait encore le temps de faire quelque chose de la réponse.",
+            "J’ai quand même un faible pour le moment où je récupère la manette. Je charge ma partie d’hier soir. Le petit train fait le tour de la pièce.",
+            "Ce que j’espère, au fond, c’est que la personne qui revient jouer le lendemain puisse se demander ce qui est arrivé à Mimi. Et qu’elle n’ait jamais à se demander ce qu’elle a fait de travers dans la pièce d’avant."
           ]
         }
       ]
     },
     "en": {
       "category": "QA and tools",
-      "title": "What would I do with ten extra hours a week?",
-      "excerpt": "I wrote C# tools on Dordogne. My best argument for building them was how much time I wanted to spend playing the game.",
-      "alt": "Inside the family home in Dordogne",
+      "title": "Ten hours of QA and a toy train",
+      "excerpt": "On Dordogne, the C# tools I wrote saved us around ten hours a week. To show you where those hours went, I’m going to make up a bug.",
+      "alt": "Mimi stands inside a loop of toy railway track between a record player and a sofa.",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "There’s a particular frustration I remember from QA. Someone reports a problem that happens once in ten attempts. You’re itching to find out why, and first you have to run through the same checks you did yesterday. And the day before.",
-            "On Dordogne I prepared builds for our external QA partner, Huwiz. I had to make sure they could get a session going, explain what had changed, flag known issues and point them to the places where we particularly needed a second pair of eyes."
+            "Take a look at the room above. There’s a record player on the left. A sofa on the right. And in the middle, someone’s had the brilliant idea of laying toy railway track just about everywhere you might want to put your feet.",
+            "I’m going to take a few liberties with Dordogne here. The room is in the game. The train mechanic and the bug I’m about to describe are both my invention.",
+            "Let’s say sending the train round the track triggers one of Mimi’s childhood memories. You start the train, the memory plays and off you go. In my game the train goes round the room and stops. I try again. It does another lap. Before long I’ve got a pretty good grasp of the local rail network and absolutely no idea how to progress.",
+            "You take my controller. Give it a go. Same result.",
+            "Now I’m going to ask you a slightly annoying question. Can you remember what you did in the previous room?"
           ]
         },
         {
-          "heading": "The part I wanted to keep doing",
+          "heading": "The bit missing from the video",
           "paragraphs": [
-            "Imagine a player returning to a room and finding that an interaction has disappeared. Did they already complete it? Did they come in from a different direction? Did they quit the game in between?",
-            "That’s the bit I love. I can open Unity, see how the scene is put together, change one condition and try again. If I can narrow it down to three steps that reproduce the problem every time, I’ve just saved the person fixing it a lot of work.",
-            "Then there are the checks where I already know exactly what I’m going to do before I open today’s build. Those were my starting point for automating some of the first pass in C#."
+            "I started at UMANIMATION as a QA intern on Dordogne. It’s a game about Mimi returning to her grandmother’s house and rediscovering memories of her childhood. Playing it, you take your time. You poke around, linger over objects, double back. By your umpteenth test run you know exactly where to go. It’s very handy. It can also give you a spectacular set of blind spots.",
+            "If I send you a video of my train, you can spend as long as you like watching me get stuck. Chances are I started recording around the time I realised something odd was happening. The bit we need probably happened before I hit record.",
+            "Let’s compare our playthroughs. You got here in one sitting. I called it a night yesterday just as I walked into the room. This morning I loaded my save. You’d have a hard time spotting that difference in a screenshot.",
+            "We might be onto something. To find out whether it’s any use, I’m going to have to get myself stuck on purpose."
           ]
         },
         {
-          "heading": "What the number covers",
+          "heading": "I love it when something breaks a second time",
           "paragraphs": [
-            "I estimate we saved about ten hours a week on those initial checks. It still took human judgement to prioritise the 1,500-plus reports I tracked over the course of the project.",
-            "I got to spend some of that time on another favourite moment. I load up the scene in the new build, follow the three steps and this time I get to keep playing. Then, just to be sure, I go back and enter from the other side."
+            "I go back one room. I walk in, start the train and the memory plays. Good. I try again, let the game save, quit and reload. This time the train goes round and nothing happens.",
+            "I’m itching to write down that saving is broken. Honestly, at this point I have no idea. I’ve also quit the game, reloaded a scene and changed the order in which things run. What I can already give a developer is two short routes to the same place with different outcomes. That’s valuable.",
+            "On Dordogne, when a report was hard to reproduce, I’d also open up Unity. I could look at what triggered an interaction, check a collision, see which progress data the game loaded or look at what the camera was actually showing. Occasionally, with the lead developer’s approval, I’d fix a small integration issue myself.",
+            "With our train, I’d want to see whether the game already considers that memory played. And if it does, when exactly did it make that decision? Now I’ve got a good reason to go into the engine and a fairly precise idea of what I’m looking for."
+          ],
+          "example": {
+            "title": "An example report for the toy train",
+            "rows": [
+              [
+                "Control",
+                "Enter the room and start the train. The memory plays."
+              ],
+              [
+                "Blocker",
+                "Enter, save, quit, reload, then start the train. No memory plays."
+              ],
+              [
+                "Attachments",
+                "Save file, build number, platform and a video starting before the load."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Meanwhile, a whole team is waiting for a build",
+          "paragraphs": [
+            "I could quite happily spend the morning doing everything I just described. Between my internship and the release of the game I became QA Manager, then QA Producer. I had to learn to put a bug down halfway through a really good lead. Other people needed me to get their day started.",
+            "For about six months I ran external testing with Huwiz. I worked daily with their QA Lead, who assigned work to the testers on their side. On mine, I tested the build we were about to send over and prepared the instructions, notes on what had changed and a list of known issues.",
+            "Say I’ve asked them to test everything that happens after the train. If the only way to get there is to play straight through, now would be a good time to mention it. If they’re due to spend half the session testing what happens when you load a save, we should probably have another look at the plan for the day together.",
+            "So I could save several people a fair bit of time by briefly losing interest in why that bloody train kept going round in circles. It took me a little while to get as much enjoyment out of that part of the job as I did out of the detective work."
+          ]
+        },
+        {
+          "heading": "A very serious ticket for an imaginary train",
+          "paragraphs": [
+            "I set up and maintained our QA database for Dordogne in ClickUp. Over the course of the project I tracked more than 1,500 reports. There were bugs, usability concerns, translation issues and duplicates. As I sorted through them I’d ask myself what the person opening a task should be able to decide without having to come and find me.",
+            "For the train, I’d keep both routes side by side, along with the platform, the build we tested and a detail that could completely change the priority. If I quit and launch the game a second time, can I get my playthrough back?",
+            "If I can’t, how much progress have we just cost somebody who had the misfortune to go to bed?",
+            "Now we can talk about the risk, who’s going to take it on and which build we want to verify the fix in. On Dordogne there were 23 of us across five disciplines. In ClickUp I could see which issues still needed a fix and which ones were back in my court for testing.",
+            "Dordogne also had 14 languages to account for and testing on PC, consoles and iOS. I worked with Focus Entertainment to track feedback from platform holders and issues that could jeopardise certification. Some looked a great deal less dramatic on screen than our train. They still needed a place in the same working day."
+          ],
+          "figure": {
+            "src": "assets/projects/dordogne-steam-06.jpg",
+            "alt": "The camera interface in Dordogne.",
+            "caption": "A screenshot from Dordogne. Alongside interaction checks, we had to make sure the interface remained legible across all 14 languages."
+          }
+        },
+        {
+          "heading": "The ten hours that never showed up in my calendar",
+          "paragraphs": [
+            "After running the initial checks from one build to the next, I started spotting the ones where I could describe exactly what I was going to do in advance, almost click by click. I wrote C# tools to automate some of that work.",
+            "To give you an idea of where I draw the line, let’s go back to our example. If I know exactly what a progress flag should read before and after loading a save, I can write a check to compare those values. If I want to find out whether someone will wait for a second lap, think they’ve missed a puzzle or realise they’re stuck, I’d quite like to watch them play.",
+            "On Dordogne, I estimate we saved about ten hours a week on repetitive checks and initial analysis. It’s a ballpark figure. I’d have loved to see those hours turn up in my calendar in one big block. Preferably on a Friday.",
+            "In practice, it gave me time to go back over a report with Huwiz, follow up a hunch in Unity or verify a fix on another platform. And there’s one luxury I particularly appreciate towards the end of production. Being able to spend a little longer on a problem that looks solved."
+          ]
+        },
+        {
+          "heading": "Last night’s save",
+          "paragraphs": [
+            "The fix is in. We launch the right build, walk into the room, save, quit and come back. The train does a lap. The memory plays. Lovely.",
+            "See where I’m going with this?",
+            "We just made a brand-new save in the fixed build. I’ve still got the one I was bothering you about at the start of this piece. It’s from last night.",
+            "If the fix stops the game writing a bad value from now on, what happens to the people who already have it in their save?",
+            "I like writing tools because it gives me time to load that particular save. It’s also one of the reasons I love production. Today, as an Associate Producer, I can ask that question early enough for us to keep an old save handy, decide who’ll test it and still have time to do something about the answer.",
+            "I do have a soft spot for the bit where I get my controller back, though. I load last night’s save. The little train makes its way round the room.",
+            "What I hope, really, is that when someone comes back to play the next day, they get to wonder what happened to Mimi. And that they never have to wonder what they did wrong in the previous room."
           ]
         }
       ]
@@ -141,30 +427,96 @@
     "fr": {
       "category": "Level design",
       "title": "Il vient de sauter la moitié de mon niveau",
-      "excerpt": "Mon premier réflexe, c’est de regarder comment il a fait. Le deuxième, c’est de vérifier ce qu’il a raté.",
-      "alt": "Parcours de la démo de Distant Shore, Bretagne",
+      "excerpt": "Mon premier réflexe, c’est de regarder comment il a fait. Le deuxième, c’est de vérifier ce qu’il a raté. Et pour ça, il faut le laisser jouer encore un peu.",
+      "alt": "Dans la démo de Distant Shore, deux conteneurs derrière un grillage, une machine à gauche et un câble qui traverse le ciel.",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "Quand on donne à quelqu’un des gantelets qui permettent de plier du métal, on prend un petit risque. On peut passer un temps fou à régler un saut et voir le joueur décider qu’il va tout simplement se fabriquer une rampe.",
-            "C’est aussi pour ça que j’aime le parkour de Distant Shore. Sur les quatre zones de la démo que j’ai reprises, j’avais à la fois envie que les gens comprennent où aller et qu’ils me surprennent en chemin."
+            "Petit exercice. Remontez juste au-dessus, regardez l’image deux secondes et choisissez un endroit où vous aimeriez grimper.",
+            "Gardez-le en tête.",
+            "Maintenant, je vous donne une paire de gantelets magnétiques. Vous pouvez déplacer du métal, le plier, le casser. Prenez encore deux secondes pour regarder la même image.",
+            "Moi, à partir de là, j’ai un léger problème avec le grillage. Je veux savoir si je peux en faire quelque chose. Et si je peux, j’ai très envie de voir ce qu’il y a sur le toit du conteneur. J’ai aussi repéré ce câble qui sort du cadre et, franchement, je me demande où il va.",
+            "Est-ce que ça marche sur ce grillage en particulier ? Je vous laisse tenter le coup dans la démo. Si, entre vos deux coups d’œil, vous avez eu envie d’essayer un truc que vous n’aviez même pas envisagé la première fois, vous voyez un peu le plaisir que j’ai pris à travailler sur Distant Shore.",
+            "Vous voyez aussi dans quel pétrin je me suis mis en essayant d’y dessiner un chemin."
           ]
         },
         {
-          "heading": "Je regarde surtout l’atterrissage",
+          "heading": "La seule fois où j’ai pu me perdre tranquillement",
           "paragraphs": [
-            "Imaginons deux joueurs qui prennent exactement le même raccourci. Le premier a compris comment manipuler le métal. Il a repéré une trajectoire plus courte et il a passé cinq minutes à la réussir. Je serais assez mal placé pour lui expliquer qu’il joue mal.",
-            "Le deuxième a pris de la vitesse, s’est retrouvé de l’autre côté un peu par hasard et vient de manquer la seule occasion d’apprendre un geste dont il aura besoin deux minutes plus tard.",
-            "Sur une capture d’écran, ils sont au même endroit. En les regardant jouer la suite, je peux avoir deux avis très différents sur mon niveau."
+            "Quand je suis arrivé comme Level Designer sur Distant Shore, j’ai repris quatre zones de la démo Steam de Bretagne. Un autre LD était passé avant moi. Ça m’a donné un avantage assez précieux pour la première passe. Pendant un petit moment, j’ai pu découvrir le parcours de quelqu’un d’autre.",
+            "Ça se perd très vite. Dès que j’ai passé une matinée dans Unity à bouger une plateforme, je la repère de n’importe où. Je sais à quelle hauteur elle se trouve. Je commence à tourner la caméra avant même d’avoir passé le coin du mur qui me la cache. Évidemment que je réussis le saut. Ça fait dix fois que je me donne la réponse en prenant mon élan.",
+            "J’ai donc repris les arrivées dans chaque zone, les moments où on découvrait l’objectif suivant, les endroits où on pouvait souffler. Je rejouais les passages en changeant d’angle et de vitesse. J’avais besoin de savoir à quel moment, dans le mouvement, on disposait de suffisamment d’informations pour décider de sauter.",
+            "Un détail qui coûte cher en parkour à la première personne, c’est de découvrir le point d’arrivée au bord du vide. On s’arrête, on regarde, on recule de trois pas pour reprendre son élan. Une fois, ça fait monter la pression. À chaque saut, on passe une bonne partie du jeu à marcher à reculons."
+          ],
+          "figure": {
+            "src": "assets/projects/distant-shore-steam-06.jpg",
+            "alt": "Panneaux en pente au-dessus de l’eau, entre des rochers.",
+            "caption": "Dans la démo de Bretagne, j’observe ce qu’on peut repérer avant de prendre son élan. Une fois en l’air, il est souvent trop tard pour viser."
+          }
+        },
+        {
+          "heading": "Et si on pliait le départ du saut ?",
+          "paragraphs": [
+            "Je vais prendre un exemple imaginaire pour vous montrer le genre de problème que le magnétisme ajoute à cette histoire.",
+            "Mettons que j’aie réglé un saut entre deux toits. J’ai dégagé la vue sur le deuxième, on peut prendre son élan sans le perdre de vue, la distance est bonne. Aux pieds du joueur, il y a une plaque de métal. Il en relève une extrémité avec les gantelets. Il a une rampe.",
+            "Jusque-là, tout va bien. Sauf que de là-haut, il voit le troisième toit.",
+            "J’ai passé du temps sur ce deuxième toit. J’y ai peut-être même installé la séquence que je préfère dans le niveau. Il faut une petite seconde pour en faire son deuil quand on voit quelqu’un prendre un élan absolument démesuré pour s’épargner le plaisir de la découvrir.",
+            "Et en même temps, regardez ce qu’il vient de faire. Il a compris qu’une plaque pouvait changer de forme. Il en a déduit qu’il pouvait changer l’angle de son saut. Il a levé les yeux pour chercher jusqu’où ça pouvait l’emmener. Tout ce que j’espérais lui apprendre sur le deuxième toit, il vient peut-être de me le montrer sur le premier.",
+            "Sur la démo, j’avais envie de laisser au joueur le temps de faire cette déduction. J’ai travaillé la silhouette des objets métalliques pour qu’on puisse les repérer en pleine course. Pour les premières manipulations, je laissais le temps au joueur d’essayer le geste sur place. Puis je lui redonnais l’occasion de s’en servir ailleurs, avec un peu d’élan cette fois. Une partie du plaisir, pour moi, c’est de se sentir un peu malin en ayant l’impression de prendre le jeu de court.",
+            "Le travail sur les trajets m’a même amené à proposer une nouvelle capacité au game design. Pour la défendre, je suis parti du passage où j’aurais aimé m’en servir, puis de la façon dont le joueur pourrait la réutiliser ailleurs, de sa propre initiative."
+          ],
+          "example": {
+            "title": "Le saut des trois toits",
+            "diagram": true,
+            "rows": [
+              [
+                "Trajet prévu",
+                "Du premier toit au deuxième, puis au troisième. Le joueur apprend à plier une plaque en chemin."
+              ],
+              [
+                "Raccourci",
+                "Le joueur plie la plaque du premier toit et s’en sert comme tremplin."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Deux joueurs sur le même toit",
+          "paragraphs": [
+            "Quand la démo a été jouée en public, notamment pendant le Steam Next Fest, j’ai pu voir des joueurs et des streamers chercher des trajectoires plus rapides, recommencer, contourner des séquences entières. Il y a quelque chose de réjouissant à voir quelqu’un consacrer autant de temps à en gagner si peu.",
+            "C’est aussi là que mes réflexes de QA Producer sur Dordogne m’ont rattrapé. J’avais envie de savoir ce qui se passerait si quelqu’un réussissait la même chose du premier coup, par accident.",
+            "Revenons à nos toits. Le premier joueur a fabriqué sa rampe exprès. Le deuxième a tordu la plaque en découvrant les commandes, il a couru dessus et le voilà lui aussi sur le troisième toit. Si je prends une capture à l’atterrissage, j’ai deux fois la même image.",
+            "Un peu plus loin, je leur donne une autre plaque. Le premier commence déjà à chercher le meilleur endroit pour la plier. L’autre s’est retourné et cherche comment remonter sur le toit du milieu. Il a bien compris qu’il avait sauté quelque chose. Il se demande ce qu’il a oublié de récupérer.",
+            "C’est celui-là que je risque de rater en playtest. Il a avancé très vite. Il n’est jamais tombé. Et quand, deux minutes plus tard, il va rester coincé devant une plaque de métal, il y a de bonnes chances que je commence à chercher le problème dans la zone où il s’est arrêté."
           ]
         },
         {
-          "heading": "Là, la QA revient assez vite",
+          "heading": "Je compte les gestes entre deux sauts",
           "paragraphs": [
-            "Dans Unity, je rejoue le passage en arrivant de biais, trop vite ou avec un objet que j’ai déplacé. Je vérifie les collisions et les déclencheurs. Et surtout, je me laisse tomber. À quel endroit le jeu me remet-il ? Dans quel sens est-ce que je regarde ? Est-ce que je peux repartir ?",
-            "Si le raccourci fonctionne et qu’on peut continuer, j’ai très envie de le garder. Si on a sauté un apprentissage essentiel, je peux chercher une deuxième occasion d’essayer le geste un peu plus loin.",
-            "C’est un des réflexes que j’ai gardés en production. Avant de mettre « corriger le raccourci » dans une liste de tâches, je veux qu’on prenne deux minutes pour regarder ce que fait le joueur après avoir atterri."
+            "Dans Unity, il y a un truc que je fais assez systématiquement quand j’ai réussi à prendre un raccourci un peu tordu. Je me jette dans le vide juste après.",
+            "Je veux savoir où je réapparais, dans quel sens je regarde, quels déclencheurs j’ai traversés au passage. Si j’ai déplacé l’objet qui m’a servi à franchir le trou, est-ce que je peux encore l’atteindre ? Je reprends le trajet de biais, je force sur la vitesse, je vérifie les collisions et les checkpoints. Sur les quatre zones de la démo, j’ai passé du temps à ajuster tout ça directement dans les scènes.",
+            "Pour régler un checkpoint, j’aime bien compter en gestes. Imaginons qu’à chaque tentative je doive retourner chercher la plaque, la déplacer, l’orienter, la plier et refaire toute la course d’élan. Si c’est le pliage que j’essaie de maîtriser, je peux prendre beaucoup de plaisir à modifier un peu l’angle à chaque fois. Si j’essaie juste de sauter une fraction de seconde plus tard, au bout du quatrième aller-retour je commence à en avoir sérieusement marre de ma plaque.",
+            "Quand je donne au joueur une idée un peu risquée, je lui demande aussi de parier du temps dessus. Le placement du checkpoint change le montant du pari."
+          ]
+        },
+        {
+          "heading": "Qu’est-ce qu’on garde pour la prochaine version ?",
+          "paragraphs": [
+            "On garde les trois toits. Cette fois, je vous propose de regarder le problème avec ma casquette d’Associate Producer. Le playtest est terminé. Qu’est-ce que je mets dans le planning ?",
+            "Si j’écris « empêcher le joueur de sauter du premier toit au troisième », j’ai déjà pris une décision de game design. Et je l’ai prise assez discrètement, dans le titre d’une tâche.",
+            "Je préférerais commencer par « vérifier qu’on peut encore apprendre à plier le métal après le raccourci ». Une personne qui ouvre cette tâche peut déjà lancer le jeu et regarder ce que le niveau propose à cet endroit. On a même une chance de découvrir qu’il suffit de laisser les choses en l’état.",
+            "Si le geste manque vraiment, j’ai envie d’essayer une petite modification. Sur le troisième toit, je laisserais une occasion de plier du métal dans un endroit où on peut prendre son temps. Le joueur qui maîtrise déjà le geste peut continuer sa course. Au test suivant, je regarde si l’autre sait quoi faire quand il retrouve la plaque un peu plus loin.",
+            "En revanche, si une amélioration indispensable est restée sur le toit du milieu et qu’on ne peut plus y retourner, il faut qu’on règle ça. Là, j’ai de quoi expliquer à l’équipe pourquoi le sujet devient prioritaire et ce qu’on doit pouvoir vérifier une fois la correction intégrée.",
+            "Sur Bretagne, j’annotais des captures d’écran prises dans Unity pour partager mes intentions avec l’équipe. Je précisais ce dont j’avais besoin côté art ou technique et les points à rejouer après modification."
+          ]
+        },
+        {
+          "heading": "Au fait, vous aviez choisi quoi ?",
+          "paragraphs": [
+            "Tout à l’heure, je vous ai demandé où vous vouliez grimper. J’ai assez peu de chances de savoir ce que vous avez choisi. Et ça m’embêterait un peu qu’on ait tous répondu la même chose.",
+            "Par contre, j’aimerais beaucoup vous voir jouer. Surtout si vous avez passé cinq minutes à faire une bêtise avec le grillage et que, contre toute attente, ça a marché.",
+            "Je vais probablement vous demander comment vous avez fait. Mais d’abord, je vais me taire un peu, vous laisser atterrir et regarder où vous tournez la tête."
           ]
         }
       ]
@@ -172,30 +524,96 @@
     "en": {
       "category": "Level design",
       "title": "They just skipped half my level",
-      "excerpt": "My first instinct is to find out how they did it. My second is to check what they missed.",
-      "alt": "A route through the Distant Shore: Bretagne demo",
+      "excerpt": "My first instinct is to find out how they did it. My second is to check what they missed. For that, I need to let them keep playing a little longer.",
+      "alt": "Two containers behind a fence, a machine on the left and a cable crossing the sky in the Distant Shore demo.",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "There’s a small risk involved in giving someone gauntlets that bend metal. You can spend ages fine-tuning a jump only to watch a player decide they’re going to build themselves a ramp.",
-            "That’s also why I like the parkour in Distant Shore. In the four areas I reworked for the demo, I wanted people to understand where to go and still surprise me on the way there."
+            "Try something for me. Scroll back up, look at that picture for two seconds and pick somewhere you’d like to climb.",
+            "Keep that spot in mind.",
+            "Now I’m giving you a pair of magnetic gauntlets. You can move metal, bend it, break it. Take another two seconds to look at the same picture.",
+            "Personally, I now have a bit of a problem with that fence. I want to know if I can do something with it. And if I can, I’d quite like to see what’s on top of that shipping container. I’ve also spotted a cable running out of the picture and I’m curious where it goes.",
+            "Do the gauntlets work on that particular fence? I’ll leave you to try it in the demo. If you got the urge to try something that hadn’t even occurred to you the first time you looked, you have some idea of how much fun I had working on Distant Shore.",
+            "You can probably also see the trouble I got myself into trying to design a route through it."
           ]
         },
         {
-          "heading": "I watch the landing",
+          "heading": "My one chance to get properly lost",
           "paragraphs": [
-            "Imagine two players taking exactly the same shortcut. The first has figured out how to manipulate metal, spotted a faster line and spent five minutes trying to pull it off. I’d have a hard time telling them they’re playing it wrong.",
-            "The second picked up speed, landed on the other side almost by accident and just missed their only chance to learn a move they’ll need two minutes later.",
-            "In a screenshot they’re in the same place. Watching them play the next section, I might come to two very different conclusions about my level."
+            "When I joined Distant Shore as a Level Designer, I took over four areas of the Steam demo for Bretagne. Another level designer had worked on them before me. That gave me a pretty valuable advantage on my first pass. For a little while, I got to discover someone else’s level.",
+            "That wears off fast. Once I’ve spent a morning moving a platform around in Unity, I can spot it from anywhere. I know exactly how high it is. I start turning the camera before I’ve even rounded the corner that brings it into view. Of course I can make the jump. I’ve given myself the answer ten times over on the run-up.",
+            "So I went back over the entrances to each area, the moments when the next goal came into view, the places you could catch your breath. I played through at different speeds and from different angles. I needed to know at what point, while you were moving, you had enough information to commit to a jump.",
+            "One small detail that gets expensive in a first-person parkour game is only seeing the landing once you’re standing on the very edge of the drop. You stop, look down and take three steps back for a run-up. Do that once and you’ve built a little tension. Do it on every jump and you spend a fair chunk of the game walking backwards."
+          ],
+          "figure": {
+            "src": "assets/projects/distant-shore-steam-06.jpg",
+            "alt": "Sloping panels over the water between rocks.",
+            "caption": "In the Bretagne demo I look at what’s visible before the run-up. Once you’re in the air it’s often too late to aim."
+          }
+        },
+        {
+          "heading": "What if you could bend the take-off point?",
+          "paragraphs": [
+            "Here’s a made-up example to give you an idea of what magnetism brings to the problem.",
+            "Say I’ve tuned a jump between two rooftops. I’ve cleared the sightline to the second roof, you can get a running start without losing sight of it, the distance feels good. There’s a sheet of metal at your feet. You lift one end with the gauntlets. You’ve got a ramp.",
+            "So far, so good. Except from up there, you can see a third roof.",
+            "I’ve spent time on that second roof. It might even be home to my favourite bit of the whole level. You need a moment to grieve when you see someone taking an absolutely enormous run-up to spare themselves the pleasure of discovering it.",
+            "And yet, look at what they just did. They figured out that sheet metal can change shape. It occurred to them that they could change the angle of their jump. They looked up to see how far that might get them. Everything I’d hoped to teach them on the second roof, they may have just shown me on the first.",
+            "In the demo I wanted to give players a chance to make that little leap of logic. I worked on the silhouettes of metal objects so you could pick them out at a run. For your first few encounters with them, I gave you time to try the move standing still. Then you’d get another chance to use it somewhere else, this time with a bit of momentum. For me, half the fun is feeling a bit clever because you’ve got one over on the game.",
+            "Working on those routes even led me to pitch a new ability to the game design team. I made the case for it by starting with the stretch of the level where I’d most wanted to use it. Then I worked out where players might think to use it again, entirely of their own accord."
+          ],
+          "example": {
+            "title": "The three-roof jump",
+            "diagram": true,
+            "rows": [
+              [
+                "Planned route",
+                "From the first roof to the second and then the third. The player learns to bend a sheet of metal along the way."
+              ],
+              [
+                "Shortcut",
+                "The player bends the sheet on the first roof and uses it as a ramp."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Two players on the same roof",
+          "paragraphs": [
+            "Once the demo went public, particularly during Steam Next Fest, I got to watch players and streamers hunt for faster lines, start over and skip entire sequences. There’s something delightful about watching someone spend that much time to save so little of it.",
+            "That’s also when my old instincts as QA Producer on Dordogne kicked in. What would happen if someone pulled off the same thing on their very first try, by accident?",
+            "Back to our rooftops. The first player built the ramp on purpose. The second bent the sheet while figuring out the controls, ran up it and landed on the third roof too. Take a screenshot at the moment they land and I’ve got the same picture twice.",
+            "A little further along, I give them another sheet of metal. The first player is already looking for the best place to bend it. The second is looking back, trying to work out how to get onto the second roof. They’re well aware they skipped something. They’re wondering what they forgot to pick up.",
+            "That’s the player I might overlook in a playtest. They made great time. They never fell. And two minutes later, when they get stuck in front of a sheet of metal, odds are I’m going to start looking for the problem in the area where they stopped."
           ]
         },
         {
-          "heading": "This is where QA kicks back in",
+          "heading": "I count the moves between jumps",
           "paragraphs": [
-            "In Unity I replay the section coming in sideways, carrying too much speed or having moved a prop. I check collisions and triggers. Above all, I let myself fall. Where do I respawn? Which way am I facing? Can I get going again?",
-            "If the shortcut works and players can carry on, I’d love to keep it. If they’ve skipped a crucial lesson, I can look for a second opportunity to practise that move a little further along.",
-            "That’s one habit I’ve taken into production. Before we add “fix shortcut” to the backlog, I want us to spend two minutes watching what the player does after they land."
+            "There’s something I do fairly religiously in Unity when I’ve managed to pull off a particularly unlikely shortcut. As soon as I land, I throw myself off the edge.",
+            "I want to know where I respawn, which way I’m facing, which triggers I hit on the way over. If I moved the object I used to cross the gap, can I still reach it? I try the route again at an angle, come in way too fast, check the collisions and checkpoints. Across all four areas of the demo, I spent time tuning those details right in the scenes.",
+            "When placing a checkpoint, I like to count in actions. Say every attempt involves going back for the sheet, moving it, lining it up, bending it and taking the full run-up again. If I’m trying to master the bend, I might have a lovely time tweaking the angle on every attempt. If all I’m trying to do is jump a fraction of a second later, by the fourth trip back I’m getting pretty sick of that sheet of metal.",
+            "When I give a player a risky idea, I’m asking them to bet a bit of their time on it. Where I put the checkpoint sets the stakes."
+          ]
+        },
+        {
+          "heading": "What goes into the next build?",
+          "paragraphs": [
+            "Let’s keep our three roofs and give me my current job, Associate Producer. The playtest is over. What do I put on the schedule?",
+            "If I write “stop players jumping from the first roof to the third”, I’ve already made a game design decision. And I’ve made it very quietly, in the title of a task.",
+            "I’d start with “check whether players can still learn to bend metal after taking the shortcut”. Someone opening that task can fire up the game and see what the level already offers at that point. There’s even a chance we’ll discover we can leave the whole thing alone.",
+            "If players really are missing that lesson, there’s a small change I’d like to try. Give them a chance to bend metal somewhere on the third roof where they can take their time. Anyone who’s already mastered the move can keep running. In the next test, I’ll watch to see whether the other player knows what to do when they reach that second sheet.",
+            "If an essential upgrade is sitting on the middle roof and there’s no way back to it, we’ve got something we need to fix. Now I can explain to the team why this deserves priority and what we need to be able to verify once the fix is in.",
+            "On Bretagne I annotated screenshots from Unity to show the team what I had in mind. I included what I needed from the artists or the technical team and which parts of the level we’d need to play through again after a change."
+          ]
+        },
+        {
+          "heading": "What did you pick, by the way?",
+          "paragraphs": [
+            "A few minutes ago I asked you where you wanted to climb. I’ve got very little chance of guessing what you picked. I’d be a little disappointed if we’d all come up with the same answer.",
+            "I’d love to watch you play, though. Especially if you spent five minutes doing something ridiculous with that fence and, against all odds, it worked.",
+            "I’ll probably ask you how you did it. First, though, I’ll keep quiet for a bit, let you land and see which way you turn your head."
           ]
         }
       ]

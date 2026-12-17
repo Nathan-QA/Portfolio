@@ -36,6 +36,13 @@ export function initHeader() {
     const fr = document.documentElement.lang === 'fr';
     lang.textContent = fr ? 'EN' : 'FR';
     lang.setAttribute('aria-label', fr ? 'Switch to English' : 'Passer en français');
+    byId('detail').querySelector('[data-previous]').setAttribute('aria-label',t('back'));
+    for (const control of [theme,lang]) {
+      const proxy = byId('detail-' + control.id);
+      proxy.innerHTML = control.innerHTML;
+      proxy.setAttribute('aria-label',control.getAttribute('aria-label'));
+      proxy.onclick = () => control.click();
+    }
     measure();
   };
 }

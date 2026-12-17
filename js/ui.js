@@ -168,7 +168,7 @@ export function initGallery(t) {
   document.addEventListener('click', event => {
     const button = event.target.closest('[data-zoom]');
     if (!button) return;
-    const group = button.closest('.lead') ? byId('main').querySelector('.media [data-gallery]') : button.closest('[data-gallery]');
+    const group = button.closest('.lead') ? button.closest('article').querySelector('.media [data-gallery]') : button.closest('[data-gallery]');
     images = [...group.querySelectorAll('[data-zoom] img')];
     index = Math.max(0, images.indexOf(button.querySelector('img')));
     for (const id of ['prev', 'next']) byId(id).hidden = images.length < 2;

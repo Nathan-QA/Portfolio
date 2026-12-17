@@ -198,9 +198,11 @@ dt {font-weight:750}
 .end small {display:block; font-weight:500; color:var(--soft)}
 
 /* Work, journal and disciplines */
-.background {font-weight:550; font-size:clamp(.9rem,1.3vw,1.18rem); margin-top:3px}
+.background {max-width:90%; text-wrap:balance; font-weight:550; font-size:clamp(.9rem,1.3vw,1.18rem); margin-top:3px}
 .project-intro {display:flex; align-items:center; gap:14px 6%; margin-bottom:clamp(24px,3vw,40px)}
 .project-intro h2 {flex:none}
+.engine {white-space:nowrap}
+.featured .eyebrow,.lead .eyebrow {letter-spacing:.04em}
 .project-intro p {max-width:70ch; font-size:clamp(1rem,1.35vw,1.16rem); line-height:1.55; text-wrap:pretty}
 .art,.movie {position:relative}
 .movie {aspect-ratio:16/9; overflow:hidden; border-radius:12px; background:var(--wash)}
@@ -217,7 +219,7 @@ dt {font-weight:750}
 .story h2 {margin:1.45em 0 .55em; font-size:clamp(1.55rem,2.6vw,2.2rem); line-height:1.16}
 .story .byline {font-size:.96rem}
 .story .illustration {margin:1.7em 0}
-.story .illustration img {aspect-ratio:2.35; width:100%}
+.story .photos img {aspect-ratio:16/9; width:100%; object-fit:contain}
 .story .links {margin-top:2em}
 .story p:not(.eyebrow,.byline) {color:var(--ink); text-wrap:pretty}
 .disciplines {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,2vw,24px)}
@@ -243,12 +245,65 @@ dt {font-weight:750}
 .examples a {display:flex; justify-content:space-between; gap:15px; font-weight:600; padding:13px 0; border-top:1px solid var(--line)}
 .examples span {color:var(--accent)}
 .bio small {display:block; color:var(--soft); margin-top:10px; font-size:.92rem}
-.bio blockquote {margin:36px 0 0; border-left:3px solid var(--accent); padding-left:20px; font:italic 1.15rem/1.6 Georgia,serif}
-.bio cite {display:block; color:var(--soft); font:600 .85rem/1.45 system-ui,sans-serif; margin-top:10px}
+#recommendations .eyebrow {margin-bottom:10px}
+.references {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(24px,6vw,82px)}
+.references figure {display:flex; flex-direction:column; padding-left:22px; border-left:3px solid var(--accent)}
+.references blockquote {margin:0 0 22px; font:italic clamp(1.12rem,1.58vw,1.42rem)/1.56 Georgia,serif}
+.references blockquote::before {content:open-quote}
+.references blockquote::after {content:close-quote}
+:lang(fr) .references blockquote {quotes:"«\202f" "\202f»"}
+.references figcaption {margin-top:auto; line-height:1.55}
+.references strong {display:block; font-size:1.06rem; color:var(--ink)}
+#reading {display:block; position:fixed; top:var(--header); left:0; width:100%; height:4px; background:transparent; color:var(--accent); border:0; z-index:12; appearance:none}
+#reading::-webkit-progress-bar {background:transparent}
+#reading::-webkit-progress-value {background:var(--accent)}
+#reading::-moz-progress-bar {background:var(--accent)}
+.contents {margin-top:24px; border-bottom:1px solid var(--line); font-size:1rem}
+.contents summary {padding-block:12px}
+.contents ol {margin:0 0 14px; padding-left:1.6em}
+.contents li {margin:0}
+.contents a {display:block; padding:6px; font-weight:550; text-decoration:underline; text-underline-offset:.2em}
+.story section {scroll-margin-top:22px}
+.story section figure {margin:2em 0}
+.story figure figcaption {line-height:1.5}
+.story h2 {text-wrap:pretty}
+.example {background:var(--wash); margin:2em 0; padding:clamp(18px,3vw,30px); border-radius:12px; font-size:1rem; line-height:1.58}
+.example h3 {font-size:clamp(1.25rem,2.1vw,1.52rem); line-height:1.15; margin-bottom:18px}
+.example dl>div {display:grid; grid-template-columns:26% auto; gap:14px; border-top:1px solid var(--line); padding-block:12px}
+.example dl>div:last-child {padding-bottom:0}
+.roofs {display:block; width:100%; margin-bottom:20px}
+.roofs + dl dt:before {content:""; display:block; width:32px; border-top:3px dashed currentColor; margin:9px 0}
+.roofs + dl div + div dt:before {border-top:4px solid var(--accent)}
 
 /* Native dialog keeps focus, supports Escape and returns to the thumbnail. */
 html:has(dialog[open]) {overflow:hidden}
 dialog {width:fit-content; max-width:96vw; max-height:96svh; border:0; padding:0 12px; background:var(--paper); color:var(--ink); border-radius:12px}
+#detail {
+  padding:0; width:min(1220px,93vw); max-width:none; height:min(91dvh,1080px); max-height:none;
+  box-shadow:0 24px 80px #0005; overflow:hidden; border-radius:18px;
+}
+#detail[open] {display:flex; flex-direction:column}
+#detail::backdrop {background:rgba(21,17,14,.62); backdrop-filter:blur(4px)}
+.detail-tools {
+  display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line);
+  padding:12px clamp(18px,3vw,42px); flex:none;
+}
+.detail-tools .button {gap:6px}
+.detail-tools button {flex:none}
+.detail-tools strong {flex:1; white-space:nowrap; text-overflow:ellipsis; overflow:hidden}
+.detail-tools [data-dismiss] span:last-child {font-size:1.35rem; line-height:1}
+#detail-body {overflow:auto; overscroll-behavior:contain; scrollbar-gutter:stable; flex:1}
+#detail-body>article {padding:clamp(24px,3.5vw,52px) clamp(18px,3vw,42px) 0}
+#detail-body .crumbs {display:none}
+#detail-body .story {margin-top:0}
+#detail-body #post {padding:0}
+#detail-body #post .story {padding:clamp(22px,3vw,42px) 0 0; width:calc(100% - 38px)}
+#detail-body #post .end {margin-inline:clamp(18px,3vw,42px)}
+#detail-body #reading {position:sticky; top:0; z-index:2}
+#detail-body .lead h1 {font-size:clamp(2rem,4vw,3.8rem)}
+#detail-body .end a {max-width:65%}
+#detail-body .end {align-items:baseline}
+#detail-body #post .end a {max-width:100%}
 dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
 .gallery-bar,.gallery-nav {display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 0}
 #frame {max-height:calc(94svh - 132px); width:auto; margin:auto; object-fit:contain; touch-action:pan-y pinch-zoom}
@@ -293,6 +348,15 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
   .signature h1 {font-size:clamp(1.8rem,6.6vw,2.8rem)}
   .signature p {font-size:1.14rem}
   .discover {font-size:.88rem; padding:10px 14px; gap:8px; margin-top:18px}
+  #detail {width:100%; height:100dvh; border-radius:0}
+  .detail-tools {gap:6px; padding:8px 12px}
+  .detail-tools strong {display:none}
+  .detail-tools .button {padding-inline:10px; font-size:.86rem}
+  .detail-tools .actions {display:flex; gap:0; flex-wrap:nowrap; margin-left:auto}
+  .detail-tools .actions button {width:40px}
+  .detail-tools [data-previous] span:nth-child(2) {display:none}
+  .detail-tools [data-previous] {font-size:1.1rem; min-width:40px}
+  #detail-body {scrollbar-gutter:auto}
   .bar {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 6px; padding:7px 0 0}
   .brand {font-size:.95rem; letter-spacing:-.025em}
   .brand small {font-size:.77rem}
@@ -324,7 +388,12 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
   .disciplines span {justify-content:center; padding:8px 0}
   .disciplines button[aria-pressed=true] span:after {position:absolute; top:4px; right:8px}
   .skill-panel {grid-template-columns:1fr; gap:22px; margin-top:26px}
-  .story .illustration img {aspect-ratio:1.85}
+  .references {grid-template-columns:1fr; gap:34px}
+  .references figure {padding-left:16px}
+  #recommendations h2 {font-size:clamp(1.45rem,7.1vw,2.4rem)}
+  #recommendations .eyebrow {font-size:.72rem}
+  .example dl>div {grid-template-columns:1fr; gap:4px}
+  .contents a {line-height:1.4; padding-block:9px}
   .story .byline {font-size:.86rem}
   .timeline {padding-left:6px}
   .crumbs {padding:14px 0 22px; font-size:.88rem; gap:8px}
@@ -352,6 +421,10 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
 }
 @media (max-width:375px) {
   .brand img {display:none}
+  .detail-tools [data-dismiss] span:first-child {position:absolute; clip-path:inset(50%); width:1px; height:1px}
+  .detail-tools [data-dismiss] {min-width:42px}
+  .detail-tools .button {padding-inline:6px; font-size:.81rem}
+  .detail-tools {padding-inline:6px; gap:4px}
   .brand {font-size:.86rem}
 }
 @media (prefers-reduced-motion:reduce) {
