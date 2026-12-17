@@ -1,19 +1,24 @@
-import { state } from './state.js';
+// Load independent resources in parallel. Keep the rest of the portfolio
+// available even if an individual JSON file fails to load.
+async function read(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`${response.status} ${path}`);
+  return response.json();
+}
 
-const tryPaths=['content/content_manifest.json','content/manifest.json','content_manifest.json'];
-async function j(u){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw 0;return await r.json()}catch{return null}}
-const isHttp=u=>/^https?:\/\//i.test(u);
-const dir=p=>{const m=p.match(/^(.*)\/[^/]+$/);return m?m[1]:''};
-const join=(d,f)=>isHttp(f)?f:(f.includes('/')?f:(d?`${d}/${f}`:f));
-
-export async function loadContent(){
-  let mf=null,url=null; 
-  for(const p of tryPaths){const m=await j(p); if(m){mf=m; url=p; break}}
-  if(!mf) return {projects:[], cases:[]};
-  const base=dir(url);
-  const pfiles=(mf.projects||[]).map(f=>join(base,f));
-  const cfiles=(mf.cases||[]).map(f=>join(base,f));
-  const projects=(await Promise.all(pfiles.map(j))).filter(Boolean);
-  const cases=(await Promise.all(cfiles.map(j))).filter(Boolean);
-  return {projects, cases};
+export async function loadContent() {
+  const manifest = await read('content/content_manifest.json');
+  const results = await Promise.allSettled([
+    ...manifest.projects.map(file => read('content/' + file)),
+    ...manifest.cases.map(file => read('content/' + file)),
+    read('content/skills.json')
+  ]);
+  const count = manifest.projects.length;
+  const values = results.map(result => result.value);
+  return {
+    projects: values.slice(0, count).filter(Boolean),
+    cases: values.slice(count, -1).filter(Boolean),
+    skills: values.at(-1) || {},
+    incomplete: results.some(result => result.status === 'rejected')
+  };
 }

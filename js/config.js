@@ -1,68 +1,75 @@
-// config.js
-// i18n + configs de l'app
 export const CONFIG = {
-  MODEL_URL: null,
-  CV_FR_URL: 'assets/Nathan_Tandille_CV_2026.pdf',
-  CV_EN_URL: 'assets/Nathan_Tandille_CV_2026.pdf',
+  CV: 'assets/Nathan_Tandille_CV_2026.pdf',
+  EMAIL: 'tandille.nathan@gmail.com',
   SOCIAL: {
     linkedin: 'https://www.linkedin.com/in/nathan-tandille/',
     mobygames: 'https://www.mobygames.com/person/1375320/nathan-tandille/'
   },
   CURTAIN: {
-    leftImg: 'assets/leaf_left_off.png',
-    rightImg: 'assets/leaf_right.png',
-    leafSize: 'contain',
-    maxScrollVh: 94,
-    baseGapVW: 1,
-    tightGapVW: 260,
-    easing: 'smooth',
-    followHz: 5,
-    wobbleGain: 0.018,
-    wobbleFreq: 5.5,
-    wobbleDecay: 4,
-    desync: 0.06,
-    scaleDelta: 0.10,
-    darkDelta: 0.50
+    followHz: 5, wobbleGain: 0.018, wobbleFreq: 5.5,
+    wobbleDecay: 4, scaleDelta: 0.10, darkDelta: 0.50
   }
 };
 
-export const MAILCFG = {
-  TO: 'tandille.nathan@gmail.com',
-  EMAILJS_PUBLIC_KEY: '',
-  EMAILJS_SERVICE_ID: '',
-  EMAILJS_TEMPLATE_ID: '',
-  GOOGLE_CLIENT_ID: ''
-};
-
-export const PROFILE = {
-  tagline: {
-    fr: "Level Designer avec un background QA et production, orienté lisibilité, playtests, documentation et faisabilité d’équipe.",
-    en: "Level Designer with a QA and production background, focused on readability, playtests, documentation and team feasibility."
-  },
-
-  // (fallbacks conservés)
-  skills: { /* ... inchangé ... */ },
-  skillsDeep: { /* ... inchangé ... */ },
-
-  links: { email: "tandille.nathan@gmail.com", location: "Bordeaux, France" }
-};
+export const LANG_KEY = 'pref-lang';
+export const THEME_KEY = 'pref-theme';
 
 export const I = {
-  fr:{
-    skip_content:"Aller au contenu",
-    nav_projects:"Projets",nav_cases:"Études de cas",nav_about:"Skills",nav_contact:"Contact",
-    cv_fr:"CV FR",cv_en:"CV EN",hero_kicker:"Portfolio",
-    hero_title:"Level Designer",
-    hero_roles:"Background QA & production au service du level design.",
-    hero_focus_label:"Level design",
-    hero_focus_value:"Exploration, guidage, rythme, objectifs, documentation LD, intégration moteur et scripting d’éléments LD",
-    hero_scope_label:"Ce que la QA ajoute",
-    hero_scope_value:"Repérer tôt les frictions : lisibilité, bugs de progression, cas limites et retours de test quand ils existent",
-    hero_tools_label:"Ce que la production ajoute",
-    hero_tools_value:"Relier les intentions aux contraintes de scope, budget et planning : priorités, tickets, builds et dépendances",
-    hero_desc:"",
-    timeline_kicker:"Parcours",
-    timeline_title:"Projets, périodes et rôles",
+  fr: {
+    skip: "Aller au contenu",
+    discover: "Voir mes projets",
+    projects: "Projets",
+    about: "Parcours",
+    primary: "Navigation principale",
+    cv: "Ouvrir le CV (PDF)",
+    download: "Télécharger le CV",
+    light: "Passer en mode jour",
+    dark: "Passer en mode nuit",
+    featured: "Voir mes choix de design",
+    view: "Voir le projet",
+    all: "Tous les projets",
+    nextProject: "Projet suivant",
+    study: "Étude de cas",
+    read: "Lire l’étude de cas",
+    summary: "Sommaire",
+    overview: "Le projet",
+    work: "Mes contributions",
+    gallery: "Galerie",
+    trailer: "Bande-annonce",
+    details: "Fiche du jeu",
+    close: "Fermer",
+    previous: "Précédente",
+    next: "Suivante",
+    image: "Agrandir l’image",
+    share: "Copier le lien",
+    copy: "Copier l’adresse",
+    copied: "Copié !",
+    contact: "Me contacter",
+    contactNote: "Basé à Bordeaux. Je travaille en français et en anglais, en studio ou à distance.",
+    bio: "Je conçois des niveaux qui donnent envie de sortir du chemin prévu. Dans Unity, je travaille les lignes de vue, le rythme et les déplacements. Mon expérience en QA m’aide à comprendre où le joueur bloque et celle en production, à choisir les corrections prioritaires.",
+    skills: "Compétences",
+    legal: "Mentions légales",
+    notice: "Portfolio non commercial de Nathan Tandille, hébergé par Vercel. Les marques et les contenus présentés appartiennent à leurs titulaires respectifs. Le site conserve les préférences de langue et de thème dans votre navigateur.",
+    intro: "Introduction",
+    conclusion: "Bilan",
+    top: "Retour en haut",
+    retry: "Réessayer",
+    error: "Une partie du contenu n’a pas pu être chargée.",
+    notFound: "Ce projet est introuvable.",
+    toStudy: "Voir l’étude",
+    more: "En savoir plus",
+    development: "Développement",
+    publisher: "Édition",
+    platforms: "Plateformes",
+    languages: "Langues",
+    releaseDate: "Sortie",
+    engine: "Moteur",
+    genres: "Genres",
+    backStudy: "Sommaire de l’étude",
+    expand: "Tout déplier",
+    collapse: "Tout replier",
+    navHome: "Accueil",
+    role: "Mon rôle",
     timeline_education_time:"Sept. 2019 - Juil. 2022",
     timeline_education_title:"E-artsup Bordeaux",
     timeline_education_text:"Formation Game Design, projets étudiants et diplôme.",
@@ -78,46 +85,62 @@ export const I = {
     timeline_pyla_time:"Oct. 2025 - Mai 2026",
     timeline_pyla_title:"Pepin Kojo - PYLA",
     timeline_pyla_text:"Producer freelance chez Pepin Kojo : coordination, priorités, planning, budget et suivi projet.",
-    timeline_next_time:"Mai 2026",
-    timeline_next_title:"Nouvelle aventure",
-    timeline_next_text:"Fin des missions Bretagne et Pyla, recherche d’un nouveau projet.",
-    projects_title:"Projets",cases_title:"Études de cas",
-    about_role_title:"Skills",about_skills_title:"Compétences",
-    contact_title:"Me contacter",legal_title:"Mentions légales",
-    dl_cv_fr:"Télécharger CV (FR)",dl_cv_en:"Télécharger CV (EN)",
-    chip_overview:"Présentation",chip_trailer:"Trailer",chip_images:"Images",chip_anecdotes:"Anecdotes",
-    btn_open_gallery:"Ouvrir la galerie",btn_open_case:"Voir l’étude de cas",btn_open_case2:"Ouvrir l'étude",
-    footer:"Tous droits réservés",open_cv:"Ouvrir le CV",
-    contact_kicker:"Opportunités",
-    contact_intro_title:"Disponible pour échanger",
-    contact_intro_body:"Le plus simple reste un mail avec le contexte du projet, le rôle, les besoins et le timing. Je réponds volontiers aux échanges autour de design, QA, production, outils ou organisation d’équipe.",
-    contact_email_direct:"Envoyer un mail",
-    contact_cv:"Télécharger le CV",
-    contact_note:"Réponse possible en français ou en anglais. Basé à Bordeaux, disponible pour discuter d’un projet en studio, hybride ou remote selon le contexte.",
-    contact_name:"Nom",contact_email:"Email",contact_subject:"Objet",contact_message:"Message",
-    contact_sign_google:"Se connecter avec Google",contact_send:"Envoyer",contact_or:"ou",
-    contact_placeholder_msg:"Écris ton message ici…",
-
-    /* Ajouts pour Skills */
-    skills_examples:"Exemples",
-    skills_related_projects:"Projets liés",
-    skills_related_cases:"Études liées"
   },
-  en:{
-    skip_content:"Skip to content",
-    nav_projects:"Projects",nav_cases:"Case Studies",nav_about:"Skills",nav_contact:"Contact",
-    cv_fr:"CV FR",cv_en:"CV EN",hero_kicker:"Portfolio",
-    hero_title:"Level Designer",
-    hero_roles:"QA & production background serving level design.",
-    hero_focus_label:"Level design",
-    hero_focus_value:"Exploration, guidance, pacing, objectives, LD documentation, engine integration and LD element scripting",
-    hero_scope_label:"What QA adds",
-    hero_scope_value:"Spot friction early: readability, progression bugs, edge cases and test feedback when available",
-    hero_tools_label:"What production adds",
-    hero_tools_value:"Connect design intent to scope, budget and schedule constraints: priorities, tickets, builds and dependencies",
-    hero_desc:"",
-    timeline_kicker:"Path",
-    timeline_title:"Projects, periods and roles",
+  en: {
+    skip: "Skip to content",
+    discover: "Explore my work",
+    projects: "Projects",
+    about: "About",
+    primary: "Main navigation",
+    cv: "Open résumé (PDF)",
+    download: "Download résumé",
+    light: "Switch to day mode",
+    dark: "Switch to night mode",
+    featured: "Explore my design decisions",
+    view: "View project",
+    all: "All projects",
+    nextProject: "Next project",
+    study: "Case study",
+    read: "Read the case study",
+    summary: "Contents",
+    overview: "About the game",
+    work: "My contributions",
+    gallery: "Gallery",
+    trailer: "Trailer",
+    details: "Game details",
+    close: "Close",
+    previous: "Previous",
+    next: "Next",
+    image: "Enlarge image",
+    share: "Copy link",
+    copy: "Copy email",
+    copied: "Copied!",
+    contact: "Contact me",
+    contactNote: "Based in Bordeaux. I work in French and English, in the studio or remotely.",
+    bio: "I design levels that reward players for venturing off the main path. I work on sightlines, pacing and movement in Unity. My QA experience helps me see where players get stuck, and production taught me how to prioritise changes.",
+    skills: "Skills",
+    legal: "Legal notice",
+    notice: "Non-commercial portfolio by Nathan Tandille, hosted by Vercel. All trademarks and content belong to their respective owners. This site stores your language and theme preferences in your browser.",
+    intro: "Introduction",
+    conclusion: "Takeaways",
+    top: "Back to top",
+    retry: "Retry",
+    error: "Some content could not be loaded.",
+    notFound: "This project could not be found.",
+    toStudy: "View study",
+    more: "Learn more",
+    development: "Development",
+    publisher: "Publisher",
+    platforms: "Platforms",
+    languages: "Languages",
+    releaseDate: "Release",
+    engine: "Engine",
+    genres: "Genres",
+    backStudy: "Study contents",
+    expand: "Expand all",
+    collapse: "Collapse all",
+    navHome: "Home",
+    role: "My role",
     timeline_education_time:"Sep. 2019 - Jul. 2022",
     timeline_education_title:"E-artsup Bordeaux",
     timeline_education_text:"Game Design studies, student projects and degree.",
@@ -133,37 +156,46 @@ export const I = {
     timeline_pyla_time:"Oct. 2025 - May 2026",
     timeline_pyla_title:"Pepin Kojo - PYLA",
     timeline_pyla_text:"Freelance Producer at Pepin Kojo: coordination, priorities, planning, budget and project follow-up.",
-    timeline_next_time:"May 2026",
-    timeline_next_title:"New adventure",
-    timeline_next_text:"Bretagne and Pyla missions wrapped, looking for a new project.",
-    projects_title:"Projects",cases_title:"Case studies",
-    about_role_title:"Skills",about_skills_title:"Skills",
-    contact_title:"Contact me",legal_title:"Legal notice",
-    dl_cv_fr:"Download CV (FR)",dl_cv_en:"Download CV (EN)",
-    chip_overview:"Overview",chip_trailer:"Trailer",chip_images:"Images",chip_anecdotes:"Anecdotes",
-    btn_open_gallery:"Open gallery",btn_open_case:"Open study",btn_open_case2:"Open study",
-    footer:"All rights reserved",open_cv:"Open CV",
-    contact_kicker:"Opportunities",
-    contact_intro_title:"Available for conversations",
-    contact_intro_body:"The easiest path is an email with the project context, role, needs and timing. I am happy to discuss design, QA, production, tools or team workflows.",
-    contact_email_direct:"Send an email",
-    contact_cv:"Download resume",
-    contact_note:"I can answer in French or English. Based in Bordeaux, available to discuss studio, hybrid or remote contexts depending on the project.",
-    contact_name:"Name",contact_email:"Email",contact_subject:"Subject",contact_message:"Message",
-    contact_sign_google:"Sign in with Google",contact_send:"Send",contact_or:"or",
-    contact_placeholder_msg:"Write your message here…",
-
-    /* Added for Skills */
-    skills_examples:"Examples",
-    skills_related_projects:"Related projects",
-    skills_related_cases:"Related studies"
   }
 };
 
-export const LANG_KEY = 'pref-lang';
-export const THEME_KEY = 'pref-theme';
-
-export const detectLang = ()=>{
-  const l = (navigator.language || 'en').toLowerCase();
-  return l.startsWith('fr') ? 'fr' : 'en';
+// Only the short introductions are new. Long-form content lives in content/.
+export const highlights = {
+  'distant-shore-bretagne': {
+    image: 'assets/projects/distant-shore-steam-01.jpg',
+    topics: [[3,'Guidage','Wayfinding'], [4,'Raccourcis','Shortcuts'], [6,'Playtests','Playtests']],
+    lead: {
+      fr:'Dans ce jeu de parkour, le joueur peut plier du métal pour créer ses propres passages. J’ai repris quatre zones dans Unity, du blockout aux tests des trajets que je n’avais pas prévus.',
+      en:'Players can bend metal to build their own routes in this parkour game. I reworked four areas in Unity, from blockout to testing routes I had never anticipated.'
+    },
+    fr: 'J’ai retravaillé quatre zones de la démo dans Unity. Le défi du parkour magnétique ? Guider le joueur tout en le laissant inventer ses propres raccourcis.',
+    en: 'I reworked four areas of the demo in Unity. The challenge of magnetic parkour was to guide players while letting them invent their own shortcuts.'
+  },
+  'ltag-ltdc': {
+    image: 'assets/projects/ltag-thumb.webp',
+    lead: {
+      fr:'Chez UMANIMATION, j’ai travaillé sur le rythme, les contraintes de déplacement et les intentions de chaque séquence. Le projet reste confidentiel, je présente ici ma méthode.',
+      en:'At UMANIMATION, I worked on pacing, movement constraints and the intent behind each sequence. This project remains confidential, so I focus on my process here.'
+    },
+    fr: 'Conception de zones et de séquences de jeu, du prototypage à la documentation.',
+    en: 'I designed areas and gameplay sequences, from prototype to documentation.'
+  },
+  dordogne: {
+    topics: [[4,'QA externe','External QA'],[5,'Triage','Triage'],[8,'Outils C#','C# tools']],
+    lead: {
+      fr:'Entre les builds du studio et les tests externes, j’ai suivi plus de 1 500 retours. Mon travail consistait à identifier les risques pour la sortie, à orienter les corrections et à vérifier leur intégration.',
+      en:'I tracked over 1,500 reports across internal builds and external testing. I identified release risks, coordinated fixes and verified changes in the right builds.'
+    },
+    fr: 'J’ai piloté les tests avec Huwiz et suivi plus de 1 500 retours jusqu’à la sortie multiplateforme.',
+    en: 'I coordinated testing with Huwiz and tracked over 1,500 reports through the multiplatform launch.'
+  },
+  pyla: {
+    topics: [[3,'ClickUp','ClickUp'],[6,'Périmètre','Scope'],[7,'Budgets','Budgets']],
+    lead: {
+      fr:'J’ai travaillé avec les responsables des différents métiers pour faire le lien entre les intentions créatives, les tâches quotidiennes et les moyens du studio. Je suivais les dépendances, le planning et les budgets.',
+      en:'I worked with discipline leads to connect the creative vision to day-to-day tasks and available resources. I tracked dependencies, schedules and budgets.'
+    },
+    fr: 'J’ai coordonné cinq pôles et construit avec les responsables de chaque métier le suivi de production dans ClickUp.',
+    en: 'I coordinated five disciplines and set up production workflows in ClickUp with the team leads.'
+  }
 };

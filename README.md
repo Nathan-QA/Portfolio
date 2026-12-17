@@ -1,11 +1,20 @@
-# Nathan Tandille Portfolio
+# Nathan Tandille · Portfolio
 
-This version keeps the original visual structure of the site, including the top banner, scroll movement and leaf particles.
+Site statique bilingue en HTML, CSS et JavaScript. Aucune compilation nécessaire.
 
-Content has been refreshed around three sections:
+## Tester la branche
 
-- Projects: broad presentation of each project and role.
-- Case studies: article-style writing focused on one specific topic.
-- Skills: profile recap with links back to relevant projects and case studies.
+Depuis la racine du dépôt, lancer `python -m http.server 8080 --bind 127.0.0.1` avec Python 3, puis ouvrir [l’accueil local](http://127.0.0.1:8080/). Le serveur permet de charger les modules et les fichiers JSON.
 
-The previous profile picture / head asset has been removed from the UI.
+- Faites défiler lentement la scène puis remontez sur ordinateur et sur téléphone. Le bouton soleil ou lune change le thème. La préférence système de réduction des animations conserve la scène fixe.
+- Ouvrez [Bretagne](http://127.0.0.1:8080/#project=distant-shore-bretagne) puis le [chapitre sur le guidage](http://127.0.0.1:8080/#case=distant-shore-readability&chapter=3). Vérifiez l’actualisation, le retour arrière et le changement de langue.
+- Testez les flèches et Échap dans la galerie. Sur mobile, balayez une image horizontalement.
+- Ouvrez les compétences dans Parcours, puis suivez un lien vers un projet. Vérifiez le retour, le téléchargement du CV et la copie de l’adresse.
+
+Avec Node 22.12 ou plus récent, lancer `node tests/portfolio.mjs` pour contrôler les liens internes des études, les contenus dans les deux langues et les chemins des médias.
+
+## Modifier le contenu
+
+Le manifeste `content/content_manifest.json` définit les projets et leur ordre. Le premier est mis en avant. Les fiches, les études et les compétences restent dans `content/`. Les résumés courts et les raccourcis sont dans `js/config.js`. Dans le sommaire de chaque étude, l’introduction compte comme premier chapitre.
+
+Les versions WebP de la bannière, de l’arbre et du portrait sont dérivées des originaux PNG conservés dans `assets/`. Les deux planches de feuilles d’origine servent à l’animation. Voir [les sources des images](IMAGE_SOURCES.md).

@@ -1,149 +1,117 @@
-// Point d’entrée
-import { CONFIG, I, LANG_KEY, THEME_KEY, detectLang } from './config.js';
-import { byId, txt, safeGet, safeSet } from './utils.js';
+import { CONFIG, LANG_KEY, THEME_KEY } from './config.js';
+import { byId, safeGet, safeSet } from './utils.js';
 import { state } from './state.js';
-import { initHeader } from './header.js';
-import { startCurtain, initLeafParticles } from './ui.js';
-import { renderProjects, openProject, renderCases, openCase, renderSkills, renderContact, openCVModal } from './render.js';
 import { loadContent } from './data.js';
-import { parseHash } from './router.js';
+import { initHeader } from './header.js';
+import { initScene, initGallery } from './ui.js';
+import { t, local, home, footer, project } from './render.js';
+import { route, startRouter } from './router.js';
 
-// Anti double-inclusion
-if (window.__APP_INIT__) { console.warn('main déjà initialisé'); }
-else { window.__APP_INIT__ = true; }
+const root = document.documentElement;
+state.lang = root.lang;
+const main = byId('main');
+const updateHeader = initHeader();
+const scene = initScene();
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let current, refresh;
+let language;
 
-function updateLangButton(){ const b=byId('langBtn'); if(b) b.textContent = state.lang==='fr' ? 'FR 🇫🇷' : 'EN 🇬🇧'; }
-function setLang(l){
-  state.lang = l; safeSet(LANG_KEY, l);
-  document.documentElement.lang = l;
-  updateLangButton();
-  txt(byId('heroDesc'), I[state.lang].hero_desc);
-  [
-    'skip_content','nav_projects','nav_cases','nav_about','nav_contact','cv_fr','cv_en',
-    'hero_kicker','hero_title','hero_roles',
-    'hero_focus_label','hero_focus_value','hero_scope_label','hero_scope_value','hero_tools_label','hero_tools_value',
-    'timeline_kicker','timeline_title',
-    'timeline_education_time','timeline_education_title','timeline_education_text',
-    'timeline_uma_time','timeline_uma_title','timeline_uma_text',
-    'timeline_ltag_time','timeline_ltag_title','timeline_ltag_text',
-    'timeline_bretagne_time','timeline_bretagne_title','timeline_bretagne_text',
-    'timeline_pyla_time','timeline_pyla_title','timeline_pyla_text',
-    'timeline_next_time','timeline_next_title','timeline_next_text',
-    'projects_title','cases_title','about_role_title','about_skills_title',
-    'contact_title','legal_title','open_cv'
-  ].forEach(k=>{
-    document.querySelectorAll(`[data-i18n="${k}"]`).forEach(n=>n.textContent=I[state.lang][k]);
-  });
-  txt(byId('footText'), `© ${new Date().getFullYear()} Nathan Tandille - ${state.lang==='fr'?'Tous droits réservés':'All rights reserved'}`);
-  renderProjects(); renderCases(); renderSkills(); renderContact();
+function setTheme(theme) {
+  root.dataset.theme = theme;
+  document.querySelector('meta[name=theme-color]').content = theme === 'dark' ? '#1e1a17' : '#fff4e5';
+  updateHeader();
 }
+setTheme(root.dataset.theme);
+byId('theme').onclick = () => {
+  const mode = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  safeSet(THEME_KEY,mode);
+  setTheme(mode);
+};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+  if (!safeGet(THEME_KEY)) setTheme(event.matches ? 'dark' : 'light');
+});
+byId('lang').onclick = () => {
+  state.lang = root.lang = state.lang === 'fr' ? 'en' : 'fr';
+  safeSet(LANG_KEY,state.lang);
+  updateHeader();
+  refresh?.();
+};
 
-// Thème
-function applyTheme(mode){
-  document.documentElement.dataset.theme = mode;
-  const tb = byId('themeBtn'); if (tb) tb.textContent = mode==='dark'?'☾':'☀';
+function warning() {
+  return `<p role="alert">${t('error')} <button class="button" data-retry>${t('retry')}</button></p>`;
 }
-function applyThemeFromOS(){
-  if (state.themeLock) return;
-  const m=window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
-  const isDark = !!(m && m.matches);
-  applyTheme(isDark?'dark':'light');
-}
-function initTheme(){
-  applyThemeFromOS();
-  const mql = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-  if (mql){
-    if (mql.addEventListener) mql.addEventListener('change', applyThemeFromOS);
-    else if (mql.addListener) mql.addListener(applyThemeFromOS);
+function render(hash, restore, clicked) {
+  const r = route(hash,state.projects,state.cases);
+  const view = r.project?.id || (r.missing ? 'missing' : 'home');
+  const changed = current !== view;
+  if (byId('gallery').open) byId('gallery').close();
+  if (changed || language !== state.lang) {
+    current = view;
+    language = state.lang;
+    const content = r.missing
+      ? `<section class="section"><h1>${t('notFound')}</h1><a href="#projects">← ${t('all')}</a></section>`
+      : r.project ? project(r.project) : home();
+    main.innerHTML = (state.incomplete ? warning() : '') + content;
+    byId('footer').innerHTML = footer();
+    delete root.dataset.detail;
+    scene(view === 'home');
+    document.title = (r.project ? local(r.project.title) + ' · ' : '') + 'Nathan Tandille - Level Designer';
   }
-  const stored = safeGet(THEME_KEY);
-  if (stored) { state.themeLock = true; applyTheme(stored); }
-  // boutons
-  byId('themeBtn')?.addEventListener('click',()=>{
-    const cur = document.documentElement.dataset.theme;
-    const next = (cur==='dark'?'light':'dark');
-    state.themeLock = true; safeSet(THEME_KEY, next);
-    applyTheme(next); document.body.classList.add('theme-anim'); setTimeout(()=>document.body.classList.remove('theme-anim'), 400);
-  });
-  byId('themeBtn')?.addEventListener('contextmenu',(e)=>{
-    e.preventDefault();
-    state.themeLock = false; safeSet(THEME_KEY, null);
-    applyThemeFromOS(); document.body.classList.add('theme-anim'); setTimeout(()=>document.body.classList.remove('theme-anim'), 400);
-  });
-}
-
-// Liens sociaux
-(function initLinks(){
-  const lkdLink = byId('lkdLink'); if(lkdLink) lkdLink.href = CONFIG.SOCIAL.linkedin || '#';
-  const mobyLink = byId('mobyLink'); if(mobyLink) mobyLink.href = CONFIG.SOCIAL.mobygames || '#';
-})();
-
-// Préférences & boutons
-state.lang = safeGet(LANG_KEY) || detectLang();
-initTheme();
-byId('langBtn')?.addEventListener('click',()=>setLang(state.lang==='fr'?'en':'fr'));
-setLang(state.lang); // premier rendu
-
-// CV buttons
-function openCVForLang(){ openCVModal(state.lang==='fr' ? CONFIG.CV_FR_URL : CONFIG.CV_EN_URL); }
-;['cvBtn','cvCTA','cvFab'].forEach(id=>{ const n=byId(id); if(n) n.addEventListener('click', openCVForLang); });
-
-// Router - empêcher restauration des modales au reload
-if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-const navEntries = performance.getEntriesByType?.('navigation') || [];
-const isReload = navEntries[0]?.type === 'reload' || performance.navigation?.type === 1;
-(function clearHashIfReload(){
-  const hasDeep = location.hash.includes('project=') || location.hash.includes('kase=');
-  const sameOriginRef = document.referrer && new URL(document.referrer).origin === location.origin;
-  if (hasDeep && (isReload || sameOriginRef)) {
-    history.replaceState(null,'',location.pathname+location.search);
+  if (restore?.opened) {
+    for (const el of main.querySelectorAll('details')) el.open = restore.opened.includes(el.id);
   }
-})();
-window.addEventListener('pageshow', ()=>{ window.scrollTo(0,0); });
-
-// Chargement contenu + skills.json (fusionné)
-(async ()=>{
-  // load skills.json from /content and keep its original shape
-  const skillsFetch = (async ()=>{
-    try{
-      const res = await fetch('content/skills.json', { cache: 'no-store' });
-      if(!res.ok) return null;
-      return await res.json(); // shape: {fr:[...], en:[...]} (ton JSON)
-    }catch{ return null; }
-  })();
-
-  const [{projects, cases}, skillsRaw] = await Promise.all([ loadContent(), skillsFetch ]);
-
-  state.projects = projects;
-  state.cases    = cases;
-
-  // On conserve l’objet pour supporter FR/EN
-  state.skills = skillsRaw || { fr: [], en: [] };
-
-  renderProjects(); renderCases(); renderSkills(); renderContact();
-
-  const hasDeepLink = location.hash && ( !isReload && !(document.referrer && new URL(document.referrer).origin===location.origin) );
-  if (hasDeepLink){
-    const { project, kase } = parseHash();
-    if (project){ const p=state.projects.find(x=>x.id===project); if(p) openProject(p,{originEl:null}); }
-    if (kase){ const c=state.cases.find(x=>x.id===kase); if(c) openCase(c,{originEl:null}); }
+  const target = byId(r.anchor);
+  if (target?.classList.contains('chapter') && !restore?.opened) target.open = true;
+  if (restore && Number.isFinite(restore.y)) {
+    window.scrollTo(0,restore.y);
+    if (restore.card) byId(restore.card)?.focus({preventScroll:true});
   } else {
-    window.scrollTo(0,0);
-    if (location.hash) history.replaceState(null,'',location.pathname+location.search);
+    const behavior = clicked && !changed && !reduced.matches ? 'smooth' : 'instant';
+    if (r.anchor === 'top' || !target) window.scrollTo({top:0,behavior});
+    else target.scrollIntoView({block:'start',behavior});
+    if (clicked) (target?.querySelector(':scope > summary') || target ||
+      (view === 'home' ? byId('hero-banner') : main)).focus({preventScroll:true});
   }
+  if (changed && view === 'home' && scrollY > 0) scene(true);
+  updateHeader();
+  expansionLabel();
+}
 
-  startCurtain();
-  initLeafParticles();
-})();
-
-// Header interactions
-initHeader();
-
-// hashchange (si aucune modale ouverte)
-window.addEventListener('hashchange',()=>{
-  if(!byId('modalRoot').firstChild){
-    const { project, kase } = parseHash();
-    if (project){ const p=state.projects.find(x=>x.id===project); if(p) openProject(p,{originEl:null}); }
-    if (kase){ const c=state.cases.find(x=>x.id===kase); if(c) openCase(c,{originEl:null}); }
+function expansionLabel() {
+  const button = main.querySelector('[data-expand]');
+  if (button) button.textContent = t(main.querySelector('.chapter:not([open])') ? 'expand' : 'collapse');
+}
+async function copy(button) {
+  const email = button.dataset.copy === 'email';
+  const value = email ? CONFIG.EMAIL : location.href;
+  try {
+    await navigator.clipboard.writeText(value);
+    button.textContent = t('copied');
+    setTimeout(() => button.textContent = t(email ? 'copy' : 'share'), 1800);
+  } catch {
+    window.prompt(t(email ? 'copy' : 'share'),value);
   }
-},{passive:true});
+}
+main.addEventListener('toggle', expansionLabel, true);
+main.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.hasAttribute('data-expand')) {
+    const expand = !!main.querySelector('.chapter:not([open])');
+    main.querySelectorAll('.chapter').forEach(node => node.open = expand);
+  }
+  if (button.dataset.copy) copy(button);
+  if (button.hasAttribute('data-retry')) location.reload();
+});
+
+initGallery(t);
+async function boot() {
+  try {
+    Object.assign(state, await loadContent());
+  } catch (error) {
+    console.error(error);
+    state.incomplete = true;
+  }
+  refresh = startRouter(render);
+}
+boot();
