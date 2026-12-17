@@ -9,8 +9,8 @@
     "en": "Level Designer"
   },
   "summary": {
-    "fr": "J’ai repris quatre zones de la démo Steam dans Unity. Comment guider un joueur qui peut plier le décor pour s’inventer un raccourci ?",
-    "en": "I reworked four areas of the Steam demo in Unity. How do you guide someone who can bend the scenery to make a shortcut?"
+    "fr": "J’ai repris quatre zones de la démo Steam dans Unity. Pour chaque changement, j’ai mis en balance le gain pour le joueur et le travail d’intégration.",
+    "en": "I reworked four areas of the Steam demo in Unity, weighing the impact on players against the work needed to integrate each change."
   },
   "tags": {
     "fr": [
@@ -96,13 +96,13 @@
   },
   "contribution": {
     "fr": [
-      "J’ai rejoué les niveaux existants et repris les volumes, les lignes de vue et les points de repère dans Unity.",
+      "J’ai découpé les quatre zones en séquences et classé les modifications selon leur impact sur le parcours et le travail à prévoir côté art et technique.",
       "J’ai réglé les collisions, les déclencheurs et les checkpoints en testant plusieurs vitesses et angles d’arrivée.",
       "Les playtests m’ont aidé à distinguer un raccourci volontaire d’un passage raté par manque de repères.",
       "À partir de ces observations, j’ai proposé une nouvelle capacité et documenté la façon de l’introduire dans le parcours."
     ],
     "en": [
-      "I played through the existing levels and reworked geometry, sightlines and landmarks in Unity.",
+      "I broke the four areas into sequences and prioritised changes based on their impact on the route and the art and technical work involved.",
       "I adjusted collisions, triggers and checkpoints at different approach angles and speeds.",
       "I used playtests to distinguish deliberate shortcuts from detours caused by unclear landmarks.",
       "I proposed a new ability based on those observations and documented how the level could introduce it."
@@ -139,7 +139,7 @@
     }
   ],
   "lead": {
-    "fr": "Dans Bretagne, on peut plier du métal avec des gantelets magnétiques. Le parcours que j’ai prévu peut donc changer de forme en pleine partie. J’ai repris quatre zones de la démo pour que les joueurs trouvent leur chemin et aient envie d’en essayer d’autres.",
-    "en": "In Bretagne, players use magnetic gauntlets to bend metal. That means the route I designed can change shape mid-run. I reworked four areas of the demo so players could find their way and feel curious enough to try a different one."
+    "fr": "Dans Bretagne, vos gantelets permettent de plier le métal. Mon chemin aussi, du coup. Sur les quatre zones que j’ai reprises, j’ai dû choisir où retravailler le parcours et où un simple changement de point de vue suffisait pour rendre un raccourci visible.",
+    "en": "In Bretagne, your gauntlets let you bend metal. That includes the path I built for you. Across the four areas I reworked, I had to decide where to reshape the route and where a change of viewpoint would be enough to reveal a shortcut."
   }
 }

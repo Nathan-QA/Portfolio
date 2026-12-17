@@ -9,8 +9,8 @@
     "en": "QA Producer"
   },
   "summary": {
-    "fr": "J’ai coordonné six mois de tests avec Huwiz et suivi plus de 1 500 retours dans ClickUp jusqu’à la sortie du jeu, en lien avec Focus Entertainment.",
-    "en": "I coordinated six months of testing with Huwiz and tracked over 1,500 reports in ClickUp, working with Focus Entertainment through release."
+    "fr": "J’ai piloté six mois de tests avec Huwiz et suivi plus de 1 500 retours dans ClickUp. Avec Focus Entertainment, j’ai préparé les soumissions sur consoles.",
+    "en": "I coordinated six months of testing with Huwiz, tracked over 1,500 reports in ClickUp and worked with Focus Entertainment on console submissions."
   },
   "tags": {
     "fr": [
@@ -150,7 +150,7 @@
     }
   ],
   "lead": {
-    "fr": "J’ai commencé chez UMANIMATION comme stagiaire QA. Je suis ensuite devenu QA Manager, puis QA Producer. Sur Dordogne, je devais pouvoir dire à l’équipe ce qui bloquait la sortie et dans quelle version on pouvait vérifier la correction.",
-    "en": "I joined UMANIMATION as a QA intern, then became QA Manager and eventually QA Producer. On Dordogne, the team needed me to pinpoint what could hold up release and which build we could use to verify a fix."
+    "fr": "Je suis entré chez UMANIMATION en stage QA, avant de devenir QA Manager puis QA Producer. Pendant que le studio préparait une version de Dordogne, j’organisais déjà la prochaine session avec Huwiz. À l’approche d’une soumission, je devais surtout savoir jusqu’à quand on pouvait intégrer une correction et avoir encore le temps de la vérifier.",
+    "en": "I joined UMANIMATION as a QA intern, then became QA Manager and QA Producer. While the studio was putting together a build of Dordogne, I was already planning the next session with Huwiz. As a submission approached, I needed to know how late we could take a fix and still have time to verify it."
   }
 }

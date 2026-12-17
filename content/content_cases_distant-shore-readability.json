@@ -148,7 +148,7 @@
         }
       ],
       "blocks": [],
-      "closing": "Sur un projet de production, ce travail me sert encore à estimer une modification de niveau. Déplacer une plateforme peut demander de revoir le saut, la caméra, le checkpoint et les tests qui vont avec."
+      "closing": "Déplacer une plateforme dans Unity, ça peut me prendre une minute. Quand je prépare un planning, je pense à ce qui entoure cette minute. Qui a déjà travaillé sur le décor à cet endroit ? Quels sauts faudra-t-il rejouer ? Après une chute, est-ce que le checkpoint nous remettra face à la bonne plateforme ? C’est ce que mon passage en level design m’a appris à compter dès la conception."
     },
     "en": {
       "intro": [
@@ -222,7 +222,7 @@
         }
       ],
       "blocks": [],
-      "closing": "I still draw on this work when estimating level changes in production. Moving one platform can mean revisiting the jump, the camera, the checkpoint and the tests that go with them."
+      "closing": "Moving a platform in Unity can take me a minute. When I put together a schedule, I think about the work around that minute. Who’s already built the scenery there? Which jumps will we need to replay? After a fall, will the checkpoint still leave us facing the right platform? Level design taught me to account for that work while we’re still discussing a change."
     }
   }
 }

@@ -4,8 +4,8 @@
     "dordogne"
   ],
   "title": {
-    "fr": "Du premier signalement à la version corrigée",
-    "en": "From the first report to a verified fix"
+    "fr": "Préparer la sortie de Dordogne avec la QA externe",
+    "en": "Planning for release with Dordogne’s external QA team"
   },
   "role": {
     "fr": "QA Producer chez UMANIMATION",
@@ -13,8 +13,8 @@
   },
   "timeframe": "2022-2025",
   "abstract": {
-    "fr": "J’ai commencé en stage sur Dordogne. En devenant QA Manager, puis QA Producer, je suis passé de la recherche de bugs à l’organisation des tests avec le studio, Huwiz et Focus Entertainment.",
-    "en": "I started on Dordogne as an intern. As I moved into QA management and then QA production, my work grew from finding bugs to organising tests with the studio, Huwiz and Focus Entertainment."
+    "fr": "Sur Dordogne, je travaillais avec 23 personnes dans cinq pôles, le prestataire de tests Huwiz et notre éditeur, Focus Entertainment. Pour organiser les tests, je partais des dates de soumission et je remontais jusqu’aux changements que l’équipe pouvait encore intégrer et vérifier sur chaque plateforme.",
+    "en": "On Dordogne, I worked with 23 people across five disciplines, our QA partner Huwiz and our publisher, Focus Entertainment. I planned testing backwards from submission dates to work out which changes we still had time to integrate and verify on each platform."
   },
   "tags": [
     "QA Producer",
@@ -77,7 +77,7 @@
   "article": {
     "fr": {
       "intro": [
-        "J’ai commencé en stage sur Dordogne. En devenant QA Manager, puis QA Producer, je suis passé de la recherche de bugs à l’organisation des tests avec le studio, Huwiz et Focus Entertainment."
+        "Sur Dordogne, je travaillais avec 23 personnes dans cinq pôles, le prestataire de tests Huwiz et notre éditeur, Focus Entertainment. Pour organiser les tests, je partais des dates de soumission et je remontais jusqu’aux changements que l’équipe pouvait encore intégrer et vérifier sur chaque plateforme."
       ],
       "sections": [
         {
@@ -154,11 +154,11 @@
         }
       ],
       "blocks": [],
-      "closing": "Je garde une règle de cette expérience. Quand quelqu’un me demande si un problème est réglé, je veux pouvoir lui donner la version dans laquelle on l’a vérifié."
+      "closing": "Aujourd’hui, quand on me donne une date de livraison, j’aime bien en demander une deuxième. À quel moment la dernière correction pourra-t-elle entrer dans la version ? Entre les deux, il faut que l’équipe puisse encore la tester, vérifier les autres plateformes et réagir si elle a cassé autre chose."
     },
     "en": {
       "intro": [
-        "I started on Dordogne as an intern. As I moved into QA management and then QA production, my work grew from finding bugs to organising tests with the studio, Huwiz and Focus Entertainment."
+        "On Dordogne, I worked with 23 people across five disciplines, our QA partner Huwiz and our publisher, Focus Entertainment. I planned testing backwards from submission dates to work out which changes we still had time to integrate and verify on each platform."
       ],
       "sections": [
         {
@@ -235,7 +235,7 @@
         }
       ],
       "blocks": [],
-      "closing": "I still use one rule from this project. When someone asks whether a problem is fixed, I want to be able to tell them which build we verified it in."
+      "closing": "Today, when someone gives me a delivery date, I like to ask for a second one. When can we take the last fix into the build? Between those dates, the team still needs time to test it, check the other platforms and act if it broke something else."
     }
   }
 }

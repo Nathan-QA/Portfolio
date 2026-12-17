@@ -9,8 +9,8 @@
     "en": "Producer, then Associate Producer"
   },
   "summary": {
-    "fr": "J’ai travaillé avec les leads de cinq métiers pour construire le planning, chiffrer les besoins du jeu et préparer les dossiers CNC et MegaGrant. Depuis septembre 2026, je suis de retour chez Pepin Kojo sur PYLA.",
-    "en": "I worked with five discipline leads to plan the schedule, forecast costs and prepare CNC and MegaGrant applications. I returned to Pepin Kojo to work on PYLA in September 2026."
+    "fr": "Avec les leads de cinq métiers, j’ai chiffré le contenu des jalons et préparé les arbitrages de la direction créative. J’ai construit les plannings et les budgets prévisionnels, puis contribué aux dossiers CNC et MegaGrant.",
+    "en": "I worked with five discipline leads to cost each milestone and lay out options for the creative director. I built schedules and budget forecasts and contributed to CNC and MegaGrant applications."
   },
   "tags": {
     "fr": [
@@ -86,15 +86,15 @@
   },
   "contribution": {
     "fr": [
-      "J’ai créé l’espace ClickUp du projet avec des vues pour les points d’équipe, les responsables de chaque métier et le suivi du projet.",
-      "Avec les leads en game design, level design, art, tech art et programmation, j’ai précisé les étapes entre le prototype et la validation en jeu.",
-      "J’ai suivi les dépendances entre équipes et chiffré l’impact des demandes sur le planning et le budget prévisionnel.",
+      "J’ai construit les plannings et les budgets prévisionnels avec les estimations des leads en game design, level design, art, tech art et programmation.",
+      "Quand une demande modifiait le contenu d’un jalon, j’en chiffrais l’impact et je préparais plusieurs options avec les leads pour la direction créative.",
+      "J’ai organisé le suivi dans ClickUp pour repérer les livraisons dont dépendaient plusieurs équipes et prévoir le temps d’intégration dans Unreal Engine 5.",
       "J’ai préparé les présentations du jeu et contribué aux dossiers de financement CNC et MegaGrant."
     ],
     "en": [
-      "I built the project’s ClickUp workspace, with separate views for daily check-ins, discipline leads and production.",
-      "I mapped the steps from prototype to in-game sign-off with leads in game design, level design, art, tech art and programming.",
-      "I tracked dependencies across teams and assessed how changes would affect the schedule and budget forecast.",
+      "I built schedules and budget forecasts using estimates from the game design, level design, art, tech art and programming leads.",
+      "When a request changed the scope of a milestone, I worked out the impact and prepared options with the leads for the creative director.",
+      "I set up ClickUp to flag handoffs that several teams depended on and to allow time for integration in Unreal Engine 5.",
       "I prepared pitch decks and contributed to the CNC and MegaGrant funding applications."
     ]
   },
@@ -122,7 +122,7 @@
     }
   ],
   "lead": {
-    "fr": "J’ai été Producer sur PYLA d’octobre 2025 à mai 2026. Je suis revenu chez Pepin Kojo en septembre 2026 comme Associate Producer. Ce que j’aime dans la production de ce jeu, c’est partir d’une intention aussi précise que le sentiment de vulnérabilité et trouver avec l’équipe comment la tester.",
-    "en": "I worked on PYLA as Producer from October 2025 to May 2026. In September 2026 I returned to Pepin Kojo as Associate Producer. What I enjoy about producing this game is taking a feeling as specific as vulnerability and figuring out how the team can test for it."
+    "fr": "Je suis de retour chez Pepin Kojo comme Associate Producer depuis septembre 2026. D’octobre 2025 à mai 2026, j’étais Producer sur PYLA. Mon rôle était de donner à la direction créative de quoi choisir, dès la conception, entre plusieurs façons de réaliser une même idée. Qui peut s’en charger, pour quel budget, et qu’est-ce qu’on décale si on lui donne la priorité ?",
+    "en": "I returned to Pepin Kojo as Associate Producer in September 2026. From October 2025 to May 2026, I was Producer on PYLA. My job was to give the creative director options while an idea was still on paper. Who could build it, what would it cost and what would we have to move if we made it a priority?"
   }
 }

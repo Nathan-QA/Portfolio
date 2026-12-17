@@ -2,12 +2,12 @@
   {
     "id": "pyla-clickup",
     "project": "pyla",
-    "chapter": 4,
+    "chapter": 6,
     "image": "assets/projects/pyla-concept-05-bridge-ash.avif",
     "fr": {
       "category": "Production",
-      "title": "Le pont est fini. Pourquoi on ne peut pas le tester ?",
-      "excerpt": "La tâche est verte dans ClickUp. Le pont est là, on peut le traverser. Et moi, en tant que Producer, je viens de comprendre ce que j’ai oublié de demander à l’équipe.",
+      "title": "Combien ça coûte, deux secondes de silence ?",
+      "excerpt": "Un pont, deux paires de pas et six journées de travail à répartir. Je vous prête ma casquette de Producer. Qu’est-ce qu’on lance lundi pour pouvoir prendre une décision vendredi ?",
       "alt": "Vue du pont dans le bassin d’Arcachon réinventé de PYLA",
       "sections": [
         {
@@ -17,201 +17,211 @@
             "Vous arrivez au pied d’un pont. De l’autre côté, il y a une maison avec une seule fenêtre allumée. Il fait sombre, juste à la limite où on commence à tricher dans les réglages de luminosité du jeu.",
             "La personne que vous accompagnez marche un peu moins vite que vous. Ça s’entend assez bien sur les planches. Vos pas sont réguliers, les siens s’éloignent un peu, se rapprochent quand vous ralentissez. À mi-chemin, vous n’entendez plus que les vôtres.",
             "Vous faites quoi ?",
-            "Gardez votre réponse. J’ai imaginé cette scène pour vous parler de mon travail sur PYLA, un jeu de survie et d’escorte qui se déroule dans un bassin d’Arcachon réinventé. J’emprunte au jeu son rapport à la lumière et à la vulnérabilité. La maison, les bruits de pas et tout ce qui va arriver à ce pauvre pont sont à moi.",
-            "Et maintenant, au risque de casser un peu l’ambiance, on va ouvrir ClickUp."
+            "Gardez votre réponse. Je viens d’inventer cette scène pour vous parler de production. J’ai emprunté à PYLA le bassin d’Arcachon, la lumière et cette idée qu’on est responsable de quelqu’un de vulnérable. Le déroulé de la scène, le planning et les chiffres qui suivent sont fictifs.",
+            "Pour l’instant, mon pont tient dans les quelques lignes que vous venez de lire. Et si j’étais le Producer de cette traversée, j’aurais déjà une recommandation à faire à l’équipe. Je garderais du temps pour travailler le son du chemin qui précède le pont. La maison, elle, peut attendre."
           ]
         },
         {
-          "heading": "Le pont est terminé depuis jeudi",
+          "heading": "Pourquoi je garde trente mètres de chemin",
           "paragraphs": [
-            "Dans mon exemple, j’ai demandé au level designer de préparer la traversée pour un test vendredi. On est jeudi soir. La tâche est verte. J’ouvre le niveau dans Unreal Engine 5, je traverse le pont, j’arrive à la maison. Très bien.",
-            "Le level designer a passé du temps à trouver la bonne longueur pour le pont. Il a déplacé l’entrée pour qu’on voie la fenêtre en arrivant. Il a fait l’aller-retour suffisamment de fois pour avoir un avis assez tranché sur la hauteur d’une rambarde. Je comprends très bien pourquoi il a coché la case.",
-            "Je comprends aussi la personne qui va m’appeler demain matin pour me dire qu’elle ne peut pas faire son test.",
-            "Sur Dordogne, je préparais les versions qu’on envoyait à Huwiz pour les tests. J’ai ensuite fait du design chez UMANIMATION, puis repris quatre zones de Distant Shore dans Unity. J’ai donc eu le temps de me faire une opinion sur les gens qui vous livrent un truc impossible à tester, avant de découvrir à quel point il était facile de le faire soi-même."
+            "J’aimerais que vous vous retourniez pour savoir si l’autre personne va bien. De votre propre initiative. Ça m’embêterait beaucoup de devoir afficher « Vérifiez que tout va bien » au milieu de l’écran, juste au moment où j’espère que vous allez commencer à vous inquiéter.",
+            "Il y a un détail qui m’intéresse dans ce que je viens de vous raconter. Combien de temps faut-il entendre deux paires de pas pour que l’absence de l’une d’elles nous saute aux oreilles ?",
+            "Je peux déjà prévoir comment on va le vérifier. Je demanderais qu’on puisse déplacer le point de départ sur le chemin, histoire de faire varier le temps passé à marcher ensemble. Si la scène commence directement au milieu du pont, j’ai économisé trente mètres de niveau et je viens de nous enlever cette possibilité.",
+            "J’ai passé assez de temps à régler des parcours dans Unity sur Distant Shore pour avoir un faible pour les quelques mètres qui précèdent un saut. Quand on les enlève, on change la vitesse d’arrivée, ce que le joueur a eu le temps de voir et souvent la difficulté du saut lui-même. Ici, ces mètres-là servent à installer une habitude.",
+            "Voilà donc un bout de chemin que je défendrais dans le budget. Je peux déjà expliquer pourquoi à la direction créative, alors qu’on n’a encore posé aucune planche."
           ]
         },
         {
-          "heading": "J’ai oublié de vous dire ce que je voulais voir",
+          "heading": "Deux façons de faire traverser quelqu’un",
           "paragraphs": [
-            "Ce qui m’intéresserait, vendredi, c’est de savoir si vous allez vous retourner pour vérifier que l’autre personne vous suit. J’aimerais que vous le fassiez de votre plein gré. Et je serais assez curieux de savoir à quel moment, dans cette traversée, vous avez commencé à vous inquiéter pour elle.",
-            "Relisez ce que j’ai demandé au level designer. Il pouvait faire un travail impeccable, finir en avance et me livrer un pont sur lequel je n’avais strictement aucun moyen de répondre à ma question.",
-            "C’est là que la production commence à me plaire. En changeant une phrase dans la préparation du test, je viens de changer l’ordre dans lequel on a intérêt à fabriquer la scène.",
-            "Si je veux savoir combien de temps prend la traversée, quelques volumes gris et un personnage à la bonne vitesse feront très bien l’affaire. Pour savoir si vous vous inquiétez, il faut déjà que vous ayez pris l’habitude d’entendre quelqu’un derrière vous. Il va peut-être même falloir commencer le test un peu avant le pont.",
-            "Et voilà comment on se retrouve à discuter de la longueur du chemin qui mène à un pont qu’on pensait avoir terminé jeudi."
+            "Mettons qu’on ait rendez-vous vendredi pour décider si on pousse cette idée plus loin. Je réunirais les personnes qui vont construire la scène autour d’une question assez précise. Jusqu’où a-t-on besoin de simuler la personne qui marche derrière vous pour prendre cette décision ?",
+            "Une première piste consiste à lui donner tout de suite la capacité de vous suivre. Il faut gérer la distance, les arrêts, le demi-tour, le moment où vous décidez de revenir sur vos pas. Et je vous connais, il y en a au moins un qui va essayer de lui bloquer le passage pour voir ce qui se passe.",
+            "On peut aussi préparer une traversée très courte. Les pas de l’autre personnage se calent sur votre déplacement et s’interrompent à un endroit précis. La scène s’arrête quelques secondes plus tard, que vous vous soyez retourné ou que vous ayez continué votre chemin.",
+            "Avec les leads, je chiffrerais les deux pistes en regardant ce qui existe déjà dans le projet, le travail à fournir par chaque métier et le temps qu’on risque de jeter si on change d’avis vendredi. Si le système de suivi existe et qu’on peut le réutiliser tel quel, il y a de bonnes chances que ma petite économie de départ disparaisse.",
+            "Dans notre exemple, supposons qu’il faille tout construire. Je proposerais la traversée courte. En échange, j’écrirais noir sur blanc ce qu’on accepte de laisser en suspens. On pourra observer si le silence attire votre attention. Pour savoir si vous allez attendre votre compagnon et adapter votre rythme pendant les dix minutes suivantes, il faudra prévoir une autre étape.",
+            "Cette nuance tient en deux phrases dans un compte rendu. Elle peut représenter un sacré écart dans un devis.",
+            "Je mettrais aussi une condition à la suite. Donner le feu vert au système de suivi parce que trois personnes se retournent, ça me paraît un peu léger. J’aimerais savoir ce qu’elles cherchent derrière elles. Gardez ça dans un coin de votre tête."
           ]
         },
         {
-          "heading": "Ce que j’ai mis dans ClickUp sur PYLA",
+          "heading": "Ce que j’ai fait sur PYLA",
           "paragraphs": [
-            "J’ai travaillé une première fois sur PYLA comme Producer chez Pepin Kojo, d’octobre 2025 à mai 2026. J’ai créé l’espace ClickUp du projet et travaillé avec les responsables du game design, du level design, de l’art, du tech art et de la programmation.",
-            "Pour chaque type de contenu, on a repris ensemble les étapes entre la première idée et sa validation en jeu. J’aime bien faire l’exercice en partant de la personne qui va récupérer le travail. En général, elle a un avis assez précis sur ce qui lui manque pour pouvoir commencer.",
-            "J’ai organisé les listes par sujet et les dossiers par métier. Dans la vue d’un lead, je pouvais reprendre avec lui les tâches de son équipe, leurs échéances et ce qui restait à valider. En préparant un point de production, je regardais les mêmes tâches en fonction du prochain jalon, avec une attention particulière pour celles qui en bloquaient d’autres.",
-            "Il y a un cas que j’aime bien chercher dans un tableau de prod. Tout le monde est dans les temps et pourtant, on va être en retard. Il suffit que la date de livraison d’une animation tombe le jour où quelqu’un d’autre a promis de la montrer intégrée dans le jeu. Qui a prévu une demi-journée pour la brancher et la tester ?",
-            "Quand je repère ça, j’ai une petite préférence pour la discussion où on se demande ce qu’on pourrait déjà transmettre à la personne qui attend. Elle est souvent plus intéressante que celle où je demande à tout le monde d’aller plus vite."
+            "Sur PYLA, j’ai été Producer chez Pepin Kojo d’octobre 2025 à mai 2026. Je suis revenu dans l’équipe en septembre 2026 comme Associate Producer. Pendant ma première période, j’ai travaillé avec les leads en game design, level design, art, tech art et programmation pour organiser la production sous Unreal Engine 5.",
+            "J’ai construit l’espace ClickUp du projet. Pour chaque type de contenu, on a repris ensemble les étapes entre l’intention de départ et la validation en jeu. Je m’intéressais particulièrement à ce qu’un métier pouvait transmettre au suivant pendant qu’il terminait sa propre partie.",
+            "Il y a une situation que j’aime bien chercher dans un planning. Toutes les tâches sont dans les temps et, pourtant, on va livrer en retard. Il suffit que la livraison d’une animation soit prévue le jour où quelqu’un d’autre a promis de la montrer intégrée dans le jeu.",
+            "Dans ClickUp, je pouvais regarder les tâches d’un même jalon par métier, par responsable ou par dépendance. En passant d’une vue à l’autre, je repérais les endroits où plusieurs personnes comptaient sur la même livraison. C’était le bon moment pour discuter avec les leads de ce qu’on pouvait déjà fournir, même provisoirement, et pour revoir les dates ensemble.",
+            "Je m’occupais aussi des plannings et des budgets prévisionnels. J’ai préparé les présentations du jeu et contribué aux dossiers CNC et MegaGrant. Quand je relisais une promesse faite dans un dossier, je voulais pouvoir retrouver dans le planning les personnes qui allaient la tenir et dans le budget les moyens qu’on leur donnait pour le faire."
           ],
           "figure": {
             "src": "assets/projects/production-task-board.png",
             "alt": "Tableau anonymisé de suivi avec statuts, responsables et échéances.",
-            "caption": "Exemple anonymisé de suivi de production. Pour préparer un point, je commence par les tâches qui en bloquent d’autres."
+            "caption": "Exemple anonymisé de suivi de production. Une des premières choses que je regarde est la date à laquelle le métier suivant a besoin de la livraison."
           }
         },
         {
-          "heading": "Au fait, qui s’occupe des pas ?",
+          "heading": "Six jours de travail dans une semaine de cinq jours",
           "paragraphs": [
-            "Dans l’histoire que je viens de vous raconter, j’ai pensé à la fenêtre, à la vitesse de marche, à l’entrée du pont. J’ai même pris le temps de vous parler de cette fichue rambarde.",
-            "À qui j’ai demandé de faire le son ?",
-            "À personne.",
-            "C’est assez drôle de voir la place que prend une chose quand on essaie de l’enlever. Coupez le son de cette scène. Vous traversez un pont, vous arrivez devant une maison éclairée et, a priori, vous allez passer une excellente soirée.",
-            "Pour notre test, je commencerais par voir avec l’équipe si on peut récupérer deux sons temporaires suffisamment distincts. Il faut que quelqu’un les intègre, qu’on puisse faire varier l’écart entre les deux personnages et que je puisse relancer la scène sans passer dix minutes à les remettre à la main au bon endroit.",
-            "J’irais ensuite chercher quelqu’un qui ignore ce qu’on est en train de bricoler. Si cette personne me dit à la fin qu’elle n’avait jamais remarqué les pas de l’autre personnage, j’ai déjà de quoi travailler. Je peux passer l’après-midi à régler le moment où le son s’arrête. Si elle n’a jamais entendu les pas, je risque de trouver l’après-midi un peu long."
+            "Revenons à notre pont. Pour vous montrer où je regarde en premier dans un planning, je vais me donner six journées de travail à répartir entre plusieurs personnes. C’est volontairement un tout petit budget, juste pour l’exercice.",
+            "Je garde une journée pour le chemin et la mise en scène, une pour le son, deux pour la programmation et l’intégration, une pour la préparation et la conduite du test. Il m’en reste une.",
+            "J’ai très envie de la dépenser sur la maison. J’aimerais bien que vous la voyiez de loin, que vous distinguiez quelqu’un derrière la fenêtre. Ça ferait une jolie image pour présenter la scène.",
+            "Je vais pourtant garder cette journée pour une deuxième tentative. Et là, j’ai une question un peu pénible à poser. Cette journée, elle est dans l’agenda de qui ?",
+            "Dès lundi, je vérifierais aussi avec les leads que les deux personnes qui interviennent mardi peuvent avancer en parallèle. Est-ce qu’on peut déclencher le son à la main pendant que l’autre personne programme la détection du joueur ? Si oui, on peut déjà régler les volumes et les distances. Sinon, je décale le créneau d’intégration et je vérifie qu’on tient toujours notre séance de mercredi.",
+            "Si la personne qui peut régler le déclenchement des pas est déjà prise sur un autre sujet dès jeudi matin, j’ai beau avoir de la marge dans mon budget, je n’ai personne pour faire la modification. Je dois réserver le bon créneau avec le lead concerné pendant qu’on prépare la semaine.",
+            "C’est pour ça que, dans mon exemple, le premier essai a lieu mercredi. Vendredi, je veux qu’on puisse décider de la suite."
           ],
           "example": {
-            "title": "Le test du vendredi, tel que je le préparerais",
+            "title": "La semaine du pont · exemple fictif",
             "rows": [
               [
-                "Question",
-                "À quel moment le joueur se retourne-t-il spontanément ?"
+                "Lundi",
+                "Une journée pour le trajet et une pour le son. Les deux personnes travaillent en parallèle."
               ],
               [
-                "Départ",
-                "Avant le pont, assez loin pour reconnaître deux bruits de pas distincts."
+                "Mardi",
+                "Une personne programme les déclencheurs, l’autre intègre le trajet et les sons dans le moteur. Deux journées de travail en parallèle."
               ],
               [
-                "Consigne",
-                "« Allez jusqu’à la maison. » Je garde la question pour moi."
+                "Mercredi et jeudi",
+                "Premier essai mercredi matin. Je réserve le mercredi après-midi et le jeudi matin pour une reprise avant le deuxième essai. La préparation et les deux séances représentent une journée de QA au total."
               ],
               [
-                "À observer",
-                "Un arrêt, un mouvement de caméra, un retour en arrière. Après la traversée, demander au joueur ce qu’il a entendu."
+                "Vendredi",
+                "Avec la direction créative, on décide si on engage le travail sur le compagnon, si on reprend le son ou si on s’arrête là."
               ]
             ]
           }
         },
         {
-          "heading": "Combien coûte une deuxième tentative ?",
+          "heading": "Mercredi, tout le monde se retourne",
           "paragraphs": [
-            "Sur PYLA, j’ai aussi travaillé sur les plannings, les budgets prévisionnels, les présentations du jeu et les dossiers de financement CNC et MegaGrant. C’est en passant d’un document à l’autre que je trouve les questions de production les plus intéressantes.",
-            "Dans une présentation, on peut décrire en quelques lignes la relation qu’on aimerait construire entre deux personnages. Sur le planning, il me faut une date où on pourra faire essayer la scène. Dans le budget, j’ai intérêt à avoir prévu le temps d’intégration et celui des retours. Parce qu’au premier essai, il y a de bonnes chances que le joueur traverse tranquillement mon pont sans se préoccuper une seule seconde de l’autre personne.",
-            "Qui sera encore disponible pour reprendre la scène ? Si la personne qui peut modifier le comportement du personnage est déjà sur une autre fonctionnalité, qu’est-ce qu’on décale ? Et si la seule occasion qu’on a de regarder quelqu’un jouer tombe la veille de la présentation, à quoi va nous servir son retour ?",
-            "C’est une des raisons pour lesquelles je tiens à discuter assez tôt avec les leads de ce qu’on peut se permettre de refaire. Dans notre exemple, je serais prêt à défendre une version beaucoup plus courte de la traversée pour qu’on puisse la tester une deuxième fois. Je voudrais aussi expliquer à la direction créative ce qu’on risque de perdre en la raccourcissant. On vient justement de passer une bonne partie de cet article à dire qu’il faut du temps pour s’habituer à une présence."
+            "Ça y est. Vous avez traversé le pont. Imaginons que les trois premières personnes se soient retournées au moment prévu. Je serais assez tenté de vous montrer la vidéo et de passer à la suite.",
+            "Sauf qu’en fin de session, l’une d’elles me demande si son casque fonctionne bien.",
+            "J’adore ce genre de retour. La personne a très exactement fait ce qu’on espérait. Elle s’est même inquiétée. Pour son casque.",
+            "Avant la séance, j’aurais convenu avec l’équipe de garder un peu de temps pour demander à chacun ce qu’il pensait avoir entendu, sans lui parler du compagnon. Cette question nous permet de départager deux explications qui donnent la même image à l’écran et qui appellent des décisions de production très différentes.",
+            "Si les joueurs pensent à une panne, je propose de garder le vent, l’eau et le craquement des planches bien audibles pendant les deux secondes où les pas disparaissent. On peut comparer les deux versions jeudi avec le temps réservé. Je laisse la fenêtre de la maison tranquille.",
+            "Si, au deuxième essai, les joueurs nous parlent spontanément de leur compagnon et s’inquiètent pour lui, je proposerais de prototyper sa réaction quand on revient le chercher. C’est là que je ressors l’estimation du système de suivi qu’on avait préparée au départ. Je la revois avec les leads à la lumière de ce qu’on a appris, en précisant ce qu’il faudra décaler si on veut lui faire une place.",
+            "Et si le deuxième essai laisse encore planer le doute ? Vendredi, je recommanderais qu’on s’arrête là pour ce jalon. Pour que je défende six jours de plus, j’aimerais qu’on sache quelle autre piste on veut explorer et ce qu’on est prêts à décaler pour lui faire de la place."
           ]
         },
         {
           "heading": "Je vais récupérer la manette",
           "paragraphs": [
-            "Je suis revenu chez Pepin Kojo en septembre 2026 comme Associate Producer sur PYLA. C’est amusant, parce que je me souviens très bien du plaisir que j’avais à cocher ce genre de case quand je faisais du level design sur Distant Shore. Aujourd’hui, je m’intéresse tout autant à la personne qui va ouvrir la tâche suivante.",
-            "Alors, je la laisse cochée, cette case ?",
-            "Oui. Le level designer a livré la traversée. C’est à moi de distinguer dans le planning le moment où on peut passer sur l’autre rive et celui où on peut faire le test. Pour valider la préparation du test, je veux pouvoir donner à un collègue la version du jeu, le laisser lancer la scène, faire le trajet avec le son et relancer une partie pour la personne suivante. Si je dois être derrière lui à ouvrir l’éditeur pour que ça marche, j’ai encore du boulot.",
-            "Il me reste d’ailleurs un petit souci pour vendredi.",
-            "Depuis le début, je vous ai expliqué dans les moindres détails ce que j’espérais vous voir faire au milieu du pont. Vous êtes probablement la dernière personne à qui je peux maintenant confier ce test à l’aveugle.",
-            "Je vais donc reprendre la manette, la donner à quelqu’un d’autre et faire un effort considérable pour me taire.",
-            "En revanche, j’ai bien envie de savoir ce que vous aviez répondu, vous, avant qu’on ouvre ClickUp."
+            "Ce que j’aime dans la prod, c’est qu’une décision assez discrète, prise un lundi sur un planning, peut changer la conversation du vendredi. On peut encore choisir de retravailler le son, de financer la suite ou de laisser cette idée de côté. On a même prévu qui sera disponible pour s’en occuper.",
+            "J’ai gardé une dernière question pour vous.",
+            "Au début de ce billet, quand les pas se sont arrêtés, vous avez fait quoi ?",
+            "Si vous avez continué tout droit parce que vous vouliez savoir qui avait laissé la lumière allumée dans cette maison, il va vraiment falloir que j’en parle à l’équipe.",
+            "J’ai peut-être bien fait de ne mettre personne à la fenêtre."
           ]
         }
       ]
     },
     "en": {
       "category": "Production",
-      "title": "The bridge is done. Why can’t we test it?",
-      "excerpt": "The task is green in ClickUp. The bridge is there and we can walk across it. As the Producer, I’ve just realised what I forgot to ask the team.",
+      "title": "How much do two seconds of silence cost?",
+      "excerpt": "One bridge, two sets of footsteps and six days of work to split between the team. You’re the Producer. What do you start on Monday so you can make a decision on Friday?",
       "alt": "Bridge concept art for PYLA’s reimagined Arcachon Bay",
       "sections": [
         {
           "heading": "",
           "paragraphs": [
-            "I’m going to lend you a controller. Make the most of it. I’m going to need it back in a few minutes.",
-            "You’re standing at one end of a bridge. Across the water there’s a house with a light on in a single window. It’s about as dark as you can make a video game before somebody starts cheating with the brightness settings.",
+            "I’m going to lend you a controller. Make the most of it. I’ll need it back in a few minutes.",
+            "You’re standing at one end of a bridge. Across the water there’s a house with a light on in a single window. It’s about as dark as you can make a game before someone starts cheating with the brightness settings.",
             "The person you’re travelling with walks a little slower than you do. You can hear it quite distinctly on the wooden boards. Your footsteps keep a steady beat. Theirs fall a little way behind, then catch up when you slow down. Halfway across, the only footsteps you can hear are your own.",
             "What do you do?",
-            "Hold on to that answer. I made this scene up to tell you about my work on PYLA, a survival escort game set in a reimagined Arcachon Bay. I’ve borrowed the way the game plays with light and vulnerability. The house, the footsteps and everything that’s about to happen to this poor bridge are my doing.",
-            "And now I’m about to ruin the atmosphere completely. Let’s open ClickUp."
+            "Hold on to that answer. I made this scene up to talk about production. I borrowed Arcachon Bay, the light and the sense of responsibility for someone vulnerable from PYLA. The events on the bridge, the schedule and the numbers in this story are all fictional.",
+            "So far the bridge exists entirely in the few lines you just read. If I were producing this sequence, I’d already have a recommendation for the team. Set aside time for the sound of the path leading up to the bridge. The house can wait."
           ]
         },
         {
-          "heading": "The bridge has been ready since Thursday",
+          "heading": "Why I’d keep thirty metres of path",
           "paragraphs": [
-            "In our example, I’ve asked the level designer to get the crossing ready for a playtest on Friday. It’s Thursday evening. The task is green. I open the level in Unreal Engine 5, walk across the bridge and get to the house. Lovely.",
-            "The level designer spent a while getting the length of the bridge right, moved the entrance so you could see the window on the way in and walked back and forth enough times to develop some very strong feelings about the height of a handrail. I can see exactly why they ticked that box.",
-            "I can also see why somebody’s going to call me tomorrow morning to say they can’t run the test.",
-            "On Dordogne, I prepared the builds we sent to Huwiz for testing. I went on to work in design at UMANIMATION, then reworked four areas of Distant Shore in Unity. So I had plenty of time to form an opinion of people who hand you something you can’t possibly test before I discovered just how easy it is to do it yourself."
+            "I’d love you to turn around to check that the other person is all right. Of your own accord. It’d be a shame to stick “Check on your companion” in the middle of the screen just as I’m hoping you’ll start to worry about them.",
+            "There’s one detail in that little story I’m particularly interested in. How long do you need to hear two sets of footsteps before the absence of one jumps out at you?",
+            "I can already plan for that. I’d ask for a starting point we can move along the path so we can vary how long you spend walking together. Start the scene halfway across the bridge and I’ve saved us thirty metres of level at the cost of the very thing we want to find out.",
+            "After spending a fair bit of time tuning routes in Unity on Distant Shore, I have a soft spot for the few metres before a jump. Take them away and you change the player’s speed, what they’ve had a chance to see and often the difficulty of the jump itself. Here, those metres give someone time to get used to a sound.",
+            "That’s a stretch of path I’d make a case for keeping in the budget. I can already explain why to the creative director, and we haven’t laid a single plank."
           ]
         },
         {
-          "heading": "I forgot to tell you what I wanted to see",
+          "heading": "Two ways to get someone across",
           "paragraphs": [
-            "What I’d love to find out on Friday is whether you’ll turn around to check that the other person is still there. I’d like you to do it of your own accord. And I’m quite curious about the point in that walk when you first started to worry about them.",
-            "Go back and read what I asked the level designer to do. They could have done a beautiful job, finished early and delivered a bridge that gave me absolutely no way of answering my question.",
-            "This is where production starts to get fun for me. By changing one sentence in the brief for the playtest, I’ve just changed the order in which it makes sense to build the scene.",
-            "If I want to time the crossing, a few grey boxes and a character with the right walking speed will do the trick. For me to find out if you’re worried, you need to have grown used to hearing somebody behind you. We might even have to start the test a little way before the bridge.",
-            "And that’s how we end up discussing the length of the path leading up to a bridge we thought we’d finished on Thursday."
+            "Say we’re meeting on Friday to decide whether to take this idea further. I’d get the people building the scene together around one question. How much of the person walking behind you do we actually have to simulate to make that decision?",
+            "One option is to build the ability to follow you straight away. That means handling distance, stopping, turning around and the moment you decide to retrace your steps. And I know you lot. At least one of you will try standing in their way just to see what happens.",
+            "We could also build a very short crossing. The other person’s footsteps keep pace with your movement and stop at a particular point. A few seconds later the scene ends, whether you’ve turned around or kept walking.",
+            "I’d cost both options with the leads, looking at what’s already in the project, the work involved for each discipline and how much we’d have to throw away if we changed our minds on Friday. If we already have a companion system we can use as is, my clever little saving might evaporate.",
+            "For this example, let’s assume we’d have to build the whole thing. I’d recommend the short crossing. I’d also write down exactly what we’re leaving open. We can see whether the silence catches your attention. Finding out whether you’ll go back, wait for your companion and change your pace over the next ten minutes will take another round of work.",
+            "That distinction fits into two sentences in the meeting notes. It can make quite a dent in an estimate.",
+            "I’d also set a condition for taking this further. Three people turning around feels like a pretty thin reason to greenlight a companion system. I’d want to know what they were looking for behind them. Keep that in mind."
           ]
         },
         {
-          "heading": "What actually went into ClickUp on PYLA",
+          "heading": "What I did on PYLA",
           "paragraphs": [
-            "My first stint on PYLA was as Producer at Pepin Kojo, from October 2025 to May 2026. I built the project’s ClickUp workspace and worked with the leads in game design, level design, art, tech art and programming.",
-            "A lot of the work involved picking a type of content and working out together what would happen to it all the way through to signing it off in the game. I like to start that conversation with the person on the receiving end. They usually have a pretty clear idea of what they’re missing before they can get to work.",
-            "I organised folders by discipline and lists by subject. In a lead’s view, the two of us could go over their team’s tasks, deadlines and outstanding approvals. When I was getting ready for a production meeting, I’d look at those same tasks grouped by milestone, paying particular attention to the ones holding up other people’s work.",
-            "There’s a situation I like to look out for on a production board. Everybody’s on schedule and somehow we’re going to be late. Say an animator has to deliver an animation the day someone else has promised to show it running in the game. Who booked half a day to hook it up and test it?",
-            "When I spot that, my favourite conversation is the one about how much of the work we could hand over today. It tends to be a good deal more interesting than the one where I ask everybody to go faster."
+            "I was Producer on PYLA at Pepin Kojo from October 2025 to May 2026. I returned as Associate Producer in September 2026. During my first stint I worked with leads in game design, level design, art, tech art and programming to plan production in Unreal Engine 5.",
+            "I built the project’s ClickUp workspace. For each kind of content we worked through the steps from the initial idea to in-game approval. I was especially interested in what one discipline could hand over while finishing its own part of the work.",
+            "There’s a situation I like to look for in a schedule. Every single task is on time and somehow we’re going to be late. All it takes is for an animation to be due the day someone else has promised to show it running in the game.",
+            "In ClickUp I could look at the same milestone by discipline, by owner or by dependency. Switching views made it easier to spot several people counting on the same delivery. That was a good time to talk to the leads about what we could hand over early, even as a placeholder, and agree on new dates together.",
+            "I also worked on schedules and budget forecasts. I prepared pitch decks and contributed to CNC and MegaGrant funding applications. When I read a promise in a pitch, I wanted to be able to find the people who’d deliver it in the schedule and the means to do it in the budget."
           ],
           "figure": {
             "src": "assets/projects/production-task-board.png",
             "alt": "Anonymised task board with statuses, owners and deadlines.",
-            "caption": "An anonymised production board. Before a check-in I start with the tasks that are holding others up."
+            "caption": "An anonymised production board. One of the first things I check is when the next person needs the handoff."
           }
         },
         {
-          "heading": "By the way, who’s doing the footsteps?",
+          "heading": "Six days of work in a five-day week",
           "paragraphs": [
-            "In the story I’ve just told you, I remembered the window, the walking speed and the approach to the bridge. I even took the time to tell you about that bloody handrail.",
-            "Who did I ask to do the sound?",
-            "Nobody.",
-            "It’s funny how much space something takes up once you try taking it out. Mute that scene. You see a house with a light on, walk across a bridge and, by the looks of it, you’re in for a perfectly pleasant evening.",
-            "For our playtest, I’d start by asking the team if we could borrow a couple of temporary sounds that were easy to tell apart. We’d need somebody to put them in the game, a way to vary the distance between the characters and a way to restart the scene without spending ten minutes putting them back in the right place by hand.",
-            "Then I’d find someone who had no idea what we were up to. If they told me afterwards they’d never noticed the second set of footsteps, I’d already have something to work with. I could spend all afternoon fine-tuning the moment the sound stops. If they never heard it start, it’s going to be a very long afternoon."
+            "Back to our bridge. To show you where I look first in a schedule, I’m going to give myself six days of work to spread across several people. It’s a deliberately tiny budget for this exercise.",
+            "I’ll set aside one day for the approach and staging, one for sound, two for programming and integration, one to prepare and run the playtests. That leaves me a day.",
+            "I’d love to spend it on the house. I want you to see it from a long way off and just make out a figure behind the window. It’d make a lovely shot for the pitch.",
+            "I’m going to keep that day for a second attempt. And here’s where I get a little awkward. Whose calendar is that day in?",
+            "On Monday I’d also check with the leads that the two people working on Tuesday can start in parallel. Can we trigger the sound by hand while the other person works on player detection? If so, we can already tune volumes and distances. If we can’t, I’ll move the integration slot and check we can still make Wednesday’s session.",
+            "If the person who can adjust the footstep trigger is already booked on something else from Thursday morning, I’ve got room in the budget and nobody to make the change. I need to reserve the right slot with their lead while we’re planning the week.",
+            "That’s why the first session in this example is on Wednesday. By Friday, I want us to be able to make a decision."
           ],
           "example": {
-            "title": "How I’d set up Friday’s test",
+            "title": "A week on the bridge · fictional example",
             "rows": [
               [
-                "Question",
-                "At what point does the player turn around of their own accord?"
+                "Monday",
+                "One day for the path and one for sound. Two people work in parallel."
               ],
               [
-                "Start",
-                "Far enough before the bridge to distinguish two sets of footsteps."
+                "Tuesday",
+                "One person programs the triggers while another integrates the path and sounds in the engine. Two days of work in parallel."
               ],
               [
-                "Prompt",
-                "“Go to the house.” I keep the question to myself."
+                "Wednesday and Thursday",
+                "First session on Wednesday morning. I reserve Wednesday afternoon and Thursday morning for revisions before the second session. Preparation and both sessions add up to one day of QA."
               ],
               [
-                "Watch for",
-                "A pause, a camera turn, a step back. After the crossing, ask what the player heard."
+                "Friday",
+                "We decide with the creative director whether to invest in the companion system, revisit the sound or stop here."
               ]
             ]
           }
         },
         {
-          "heading": "How much does a second attempt cost?",
+          "heading": "On Wednesday, everyone turns around",
           "paragraphs": [
-            "On PYLA I also worked on production schedules, budget forecasts, pitch decks and funding applications for the CNC and MegaGrant programme. Some of my favourite production questions come up when I’m moving between those documents.",
-            "In a pitch, it only takes a few lines to describe the relationship we’d like to build between two characters. In the schedule I need a date when we can put the scene in front of someone. In the budget I’d better have allowed time for integration and revisions. Because there’s every chance that the first person to play it will stroll across my bridge without giving their companion a second thought.",
-            "Who’ll still be available to go back into the scene? If the person who can change the character’s behaviour is already working on another feature, which one do we move? And if our only chance to watch someone play is the day before the presentation, what are we going to do with their feedback?",
-            "That’s one reason I like to talk to the leads early about what we can afford to do twice. In this example I’d be willing to make the case for a much shorter crossing if it meant we could playtest it again. I’d also want to tell the creative director exactly what we stand to lose by cutting it short. We’ve just spent quite a bit of this article talking about how long it takes to get used to having someone around."
+            "You’ve made it across. Imagine the first three people all turned around right on cue. I’d be quite tempted to show you the footage and move on.",
+            "Then one of them asks me at the end of the session if their headphones are working.",
+            "I love feedback like that. This person did exactly what we hoped they’d do. They even got worried. About their headphones.",
+            "Before the session, I’d agree with the team to leave time to ask each player what they thought they heard, without mentioning the companion. That question helps us tell apart two explanations that look identical on screen and call for very different production decisions.",
+            "If people suspect a fault, I’d suggest keeping the wind, the water and the creaking boards clearly audible during the two seconds when the footsteps go missing. We can compare the versions on Thursday in the time we set aside. I’ll leave the window alone.",
+            "If players in the second session spontaneously mention being worried about their companion, I’d recommend prototyping the companion’s reaction when we go back for them. This is when I’d bring back the estimate we made for the companion system at the start. I’d go through it with the leads in light of what we learned and spell out what we’d have to move to make room for it.",
+            "And if the second try still leaves us wondering? On Friday I’d recommend we stop here for this milestone. For me to make the case for another six days, I’d want to know what new approach we’d try and what we’d be willing to move to make room for it."
           ]
         },
         {
           "heading": "I’ll need that controller back",
           "paragraphs": [
-            "I returned to Pepin Kojo as Associate Producer on PYLA in September 2026. I still remember how satisfying it felt to tick a box like that as a Level Designer on Distant Shore. These days, I’m just as interested in the person about to open the next task.",
-            "So am I going to leave that box ticked?",
-            "Yes. The level designer delivered the crossing. It’s my job to give the day we can cross the bridge and the day we can run the test their own places in the schedule. Before I call the test setup ready, I want to be able to hand a colleague the build, let them load the scene, walk across with the sound on and reset it for the next person. If I have to stand at their elbow fiddling with the editor to make that happen, I’ve still got work to do.",
-            "There’s also a small problem with Friday.",
-            "I’ve spent the last few minutes telling you in painstaking detail what I’m hoping to see you do halfway across that bridge. You’re probably the last person on earth I could ask to play it blind now.",
-            "So I’m going to take the controller back, hand it to somebody else and make a considerable effort to keep my mouth shut.",
-            "I’d still love to know what your answer was, though. Before we opened ClickUp."
+            "One thing I love about production is how a quiet scheduling decision on Monday can change the conversation on Friday. We can still choose to rework the sound, fund the next stage or shelve the idea. We’ve even worked out who’ll be available to do it.",
+            "I’ve saved one last question for you.",
+            "Back at the start of this post, when the footsteps stopped, what did you do?",
+            "If you kept walking because you wanted to find out who’d left the light on in that house, I really do need to talk to the team.",
+            "Maybe it was a good thing I never put anyone in the window."
           ]
         }
       ]
@@ -225,7 +235,7 @@
     "fr": {
       "category": "QA et outils",
       "title": "Dix heures de QA et un petit train",
-      "excerpt": "Sur Dordogne, mes outils en C# nous ont fait gagner une dizaine d’heures par semaine. Pour vous raconter où elles sont passées, je vais vous inventer un bug.",
+      "excerpt": "Sur Dordogne, j’estime que mes outils en C# nous ont fait gagner dix heures de QA par semaine. Qu’est-ce qu’on fait de ces heures quand la date de soumission approche ? Pour vous le raconter, je vais vous inventer un bug.",
       "alt": "Mimi au milieu des rails d’un petit train, entre le tourne-disque et le canapé.",
       "sections": [
         {
@@ -274,12 +284,13 @@
           }
         },
         {
-          "heading": "Pendant ce temps, il y a du monde qui attend une version",
+          "heading": "Le plan de test commence avant la première version",
           "paragraphs": [
-            "Ce que je viens de raconter, je pourrais y passer la matinée avec beaucoup d’enthousiasme. Entre mon arrivée en stage et la sortie du jeu, je suis devenu QA Manager, puis QA Producer. Il a fallu que j’apprenne à lâcher un bug en plein milieu d’une piste passionnante. D’autres personnes avaient besoin de moi pour commencer leur journée.",
-            "Pendant environ six mois, j’ai piloté les tests externes avec Huwiz. J’échangeais au quotidien avec leur Lead QA, qui répartissait ensuite le travail dans son équipe. De mon côté, je testais la version qu’on s’apprêtait à leur envoyer et je préparais les consignes, les changements depuis la précédente et la liste des problèmes connus.",
-            "Mettons que j’aie prévu de leur faire tester tout ce qui se passe après le train. Si le seul moyen d’y arriver consiste à jouer d’une traite, j’ai intérêt à le leur dire maintenant. Si la moitié de la session doit porter sur la reprise de sauvegarde, autant revoir ensemble le programme de la journée.",
-            "Je pouvais donc faire gagner du temps à plusieurs personnes en arrêtant un instant de chercher pourquoi ce fichu train tournait en rond. J’ai mis un peu de temps à apprécier cette partie du métier autant que l’enquête elle-même."
+            "Entre mon arrivée en stage et la sortie du jeu, je suis devenu QA Manager, puis QA Producer. J’aimais toujours autant suivre la piste d’un bug. Je devais aussi regarder tous les autres à la lumière de la prochaine livraison. Sur lesquels fallait-il concentrer les efforts de l’équipe, et qui pouvait avancer en parallèle ?",
+            "Pendant environ six mois, j’ai piloté les tests externes avec Huwiz. Pendant que le studio préparait une version, je travaillais déjà sur la session suivante. Avec l’équipe, je croisais les changements prévus, les problèmes encore ouverts et les dates de soumission pour choisir les passages à rejouer en priorité sur chaque plateforme. J’ajustais ce programme au quotidien avec le Lead QA de Huwiz.",
+            "Revenons un peu en arrière. Notre petit train n’existe encore que dans un document de game design. Je ne sais évidemment pas ce qui va casser. En revanche, je peux déjà demander ce que le jeu est censé retenir si je le quitte en entrant dans la pièce.",
+            "Dans le plan de test, je réserverais donc deux parcours. Une personne joue d’une traite, l’autre quitte le jeu en arrivant et reprend sa partie le lendemain. On vient de prévoir deux sessions différentes avant même d’avoir posé le premier rail.",
+            "Sur Dordogne, je faisais un premier passage sur la version du studio avant de l’envoyer. Si une zone bloquait l’accès à la suite, je pouvais prévenir Huwiz et réorienter les tests pendant qu’on cherchait la cause. J’ai mis un peu de temps à apprécier cette partie du métier autant que l’enquête elle-même."
           ]
         },
         {
@@ -323,7 +334,7 @@
     "en": {
       "category": "QA and tools",
       "title": "Ten hours of QA and a toy train",
-      "excerpt": "On Dordogne, the C# tools I wrote saved us around ten hours a week. To show you where those hours went, I’m going to make up a bug.",
+      "excerpt": "On Dordogne, I estimate my C# tools saved us ten hours of QA a week. Where do those hours go when a submission date is coming up? Let me invent a bug to show you.",
       "alt": "Mimi stands inside a loop of toy railway track between a record player and a sofa.",
       "sections": [
         {
@@ -372,12 +383,13 @@
           }
         },
         {
-          "heading": "Meanwhile, a whole team is waiting for a build",
+          "heading": "The test plan starts before the first build",
           "paragraphs": [
-            "I could quite happily spend the morning doing everything I just described. Between my internship and the release of the game I became QA Manager, then QA Producer. I had to learn to put a bug down halfway through a really good lead. Other people needed me to get their day started.",
-            "For about six months I ran external testing with Huwiz. I worked daily with their QA Lead, who assigned work to the testers on their side. On mine, I tested the build we were about to send over and prepared the instructions, notes on what had changed and a list of known issues.",
-            "Say I’ve asked them to test everything that happens after the train. If the only way to get there is to play straight through, now would be a good time to mention it. If they’re due to spend half the session testing what happens when you load a save, we should probably have another look at the plan for the day together.",
-            "So I could save several people a fair bit of time by briefly losing interest in why that bloody train kept going round in circles. It took me a little while to get as much enjoyment out of that part of the job as I did out of the detective work."
+            "Between joining the studio as an intern and the game’s release, I became QA Manager and then QA Producer. I still loved chasing down a bug. I also had all the other reports to weigh up against the next delivery. Which ones deserved the team’s attention, and who could work in parallel?",
+            "For about six months I ran external QA with Huwiz. While the studio was working on a build, I was already planning the next session. I went over planned changes, open issues and submission dates with the team to decide which sections to replay first on each platform. I adjusted the plan daily with the QA Lead at Huwiz.",
+            "Let’s rewind. Our toy train still only exists in a game design document. I have no idea what’s going to break. I can already ask what the game should remember if I quit as soon as I enter the room.",
+            "I’d budget for two runs in the test plan. One person plays straight through. The other quits on arrival and loads their save the next day. We’ve just planned two different sessions before anyone’s laid the first piece of track.",
+            "On Dordogne I ran an initial check on the studio build before sending it over. If a section blocked access to the rest of the game, I could alert Huwiz and redirect testing while we tracked down the cause. It took me a little while to get as much enjoyment out of that part of the job as I did out of the detective work."
           ]
         },
         {
@@ -427,7 +439,7 @@
     "fr": {
       "category": "Level design",
       "title": "Il vient de sauter la moitié de mon niveau",
-      "excerpt": "Mon premier réflexe, c’est de regarder comment il a fait. Le deuxième, c’est de vérifier ce qu’il a raté. Et pour ça, il faut le laisser jouer encore un peu.",
+      "excerpt": "Sur le papier, il y a trois toits. Un joueur qui saute directement au troisième, c’est un beau raccourci. Sauf si on lui apprend à se servir de ses gantelets sur le deuxième. Qu’est-ce qu’on prévoit pour lui ?",
       "alt": "Dans la démo de Distant Shore, deux conteneurs derrière un grillage, une machine à gauche et un câble qui traverse le ciel.",
       "sections": [
         {
@@ -488,7 +500,7 @@
             "C’est aussi là que mes réflexes de QA Producer sur Dordogne m’ont rattrapé. J’avais envie de savoir ce qui se passerait si quelqu’un réussissait la même chose du premier coup, par accident.",
             "Revenons à nos toits. Le premier joueur a fabriqué sa rampe exprès. Le deuxième a tordu la plaque en découvrant les commandes, il a couru dessus et le voilà lui aussi sur le troisième toit. Si je prends une capture à l’atterrissage, j’ai deux fois la même image.",
             "Un peu plus loin, je leur donne une autre plaque. Le premier commence déjà à chercher le meilleur endroit pour la plier. L’autre s’est retourné et cherche comment remonter sur le toit du milieu. Il a bien compris qu’il avait sauté quelque chose. Il se demande ce qu’il a oublié de récupérer.",
-            "C’est celui-là que je risque de rater en playtest. Il a avancé très vite. Il n’est jamais tombé. Et quand, deux minutes plus tard, il va rester coincé devant une plaque de métal, il y a de bonnes chances que je commence à chercher le problème dans la zone où il s’est arrêté."
+            "C’est pour ce deuxième joueur que je prévois de prolonger le test au-delà des trois toits. Si on s’arrête à l’atterrissage, on voit quelqu’un qui a traversé la zone à toute vitesse, sans jamais tomber. Il faut aller jusqu’à la prochaine plaque pour voir ce que le raccourci lui a coûté."
           ]
         },
         {
@@ -501,11 +513,12 @@
           ]
         },
         {
-          "heading": "Qu’est-ce qu’on garde pour la prochaine version ?",
+          "heading": "Les trois toits sont encore sur le papier",
           "paragraphs": [
-            "On garde les trois toits. Cette fois, je vous propose de regarder le problème avec ma casquette d’Associate Producer. Le playtest est terminé. Qu’est-ce que je mets dans le planning ?",
-            "Si j’écris « empêcher le joueur de sauter du premier toit au troisième », j’ai déjà pris une décision de game design. Et je l’ai prise assez discrètement, dans le titre d’une tâche.",
-            "Je préférerais commencer par « vérifier qu’on peut encore apprendre à plier le métal après le raccourci ». Une personne qui ouvre cette tâche peut déjà lancer le jeu et regarder ce que le niveau propose à cet endroit. On a même une chance de découvrir qu’il suffit de laisser les choses en l’état.",
+            "Rembobinons un peu. Les trois toits sont encore sur le papier. Si je reprends cet exemple avec mon regard d’Associate Producer aujourd’hui, j’ai déjà une question pour l’équipe. Si quelqu’un saute le toit du milieu, qu’est-ce qu’on risque de perdre, à part le plaisir de lui montrer ma séquence préférée ?",
+            "Si c’est là qu’on apprend à plier le métal, je prévois de tester le trajet direct dès le premier prototype. Trois volumes et une plaque suffisent pour commencer. On peut déjà se mettre d’accord avec l’équipe art sur ce qu’elle peut avancer pendant que la hauteur des toits risque encore de changer. Les fenêtres des immeubles, par exemple. Les gouttières qui longent le bord du toit, j’attendrais un peu.",
+            "Et là, il faut faire attention à un truc assez sournois. Si j’écris « empêcher le joueur de sauter du premier toit au troisième », j’ai déjà pris une décision de game design. Et je l’ai prise assez discrètement, dans le titre d’une tâche.",
+            "Je préfère écrire « vérifier qu’on peut encore apprendre à plier le métal après le raccourci ». Avec le lead, je peux prévoir le temps d’un essai supplémentaire au cas où la leçon passe à la trappe. Si tout se passe bien, je sais aussi sur quoi on peut réinvestir ce temps.",
             "Si le geste manque vraiment, j’ai envie d’essayer une petite modification. Sur le troisième toit, je laisserais une occasion de plier du métal dans un endroit où on peut prendre son temps. Le joueur qui maîtrise déjà le geste peut continuer sa course. Au test suivant, je regarde si l’autre sait quoi faire quand il retrouve la plaque un peu plus loin.",
             "En revanche, si une amélioration indispensable est restée sur le toit du milieu et qu’on ne peut plus y retourner, il faut qu’on règle ça. Là, j’ai de quoi expliquer à l’équipe pourquoi le sujet devient prioritaire et ce qu’on doit pouvoir vérifier une fois la correction intégrée.",
             "Sur Bretagne, j’annotais des captures d’écran prises dans Unity pour partager mes intentions avec l’équipe. Je précisais ce dont j’avais besoin côté art ou technique et les points à rejouer après modification."
@@ -524,7 +537,7 @@
     "en": {
       "category": "Level design",
       "title": "They just skipped half my level",
-      "excerpt": "My first instinct is to find out how they did it. My second is to check what they missed. For that, I need to let them keep playing a little longer.",
+      "excerpt": "On paper, there are three rooftops. Jumping straight to the third is a lovely shortcut. Unless the second is where we teach you to use your gauntlets. How do we plan for that?",
       "alt": "Two containers behind a fence, a machine on the left and a cable crossing the sky in the Distant Shore demo.",
       "sections": [
         {
@@ -585,7 +598,7 @@
             "That’s also when my old instincts as QA Producer on Dordogne kicked in. What would happen if someone pulled off the same thing on their very first try, by accident?",
             "Back to our rooftops. The first player built the ramp on purpose. The second bent the sheet while figuring out the controls, ran up it and landed on the third roof too. Take a screenshot at the moment they land and I’ve got the same picture twice.",
             "A little further along, I give them another sheet of metal. The first player is already looking for the best place to bend it. The second is looking back, trying to work out how to get onto the second roof. They’re well aware they skipped something. They’re wondering what they forgot to pick up.",
-            "That’s the player I might overlook in a playtest. They made great time. They never fell. And two minutes later, when they get stuck in front of a sheet of metal, odds are I’m going to start looking for the problem in the area where they stopped."
+            "That second player is why I’d plan to run the test beyond the three rooftops. Stop at the landing and all we see is someone who flew through the area without a single fall. We need to go as far as the next sheet of metal to see what the shortcut cost them."
           ]
         },
         {
@@ -598,11 +611,12 @@
           ]
         },
         {
-          "heading": "What goes into the next build?",
+          "heading": "The rooftops are still on paper",
           "paragraphs": [
-            "Let’s keep our three roofs and give me my current job, Associate Producer. The playtest is over. What do I put on the schedule?",
-            "If I write “stop players jumping from the first roof to the third”, I’ve already made a game design decision. And I’ve made it very quietly, in the title of a task.",
-            "I’d start with “check whether players can still learn to bend metal after taking the shortcut”. Someone opening that task can fire up the game and see what the level already offers at that point. There’s even a chance we’ll discover we can leave the whole thing alone.",
+            "Let’s rewind. The three rooftops are still on paper. Looking at this example today as an Associate Producer, I already have a question for the team. If someone skips the middle roof, what do we stand to lose besides the pleasure of showing them my favourite bit?",
+            "If that’s where we teach players to bend metal, I’d plan to test the direct route in the first prototype. Three blocks and a sheet of metal will do. We can already agree on what the art team can get on with while the roof heights are still changing. The windows, for example. I’d hold off on the gutters along the roofline.",
+            "Here’s the sneaky part. If I write “stop players jumping from the first roof to the third”, I’ve already made a game design decision. And I’ve made it very quietly, in the title of a task.",
+            "I’d go with “check whether players can still learn to bend metal after taking the shortcut”. The lead and I can allow time for another attempt in case the lesson gets lost. If it works the first time, I also know where we can put that time to good use.",
             "If players really are missing that lesson, there’s a small change I’d like to try. Give them a chance to bend metal somewhere on the third roof where they can take their time. Anyone who’s already mastered the move can keep running. In the next test, I’ll watch to see whether the other player knows what to do when they reach that second sheet.",
             "If an essential upgrade is sitting on the middle roof and there’s no way back to it, we’ve got something we need to fix. Now I can explain to the team why this deserves priority and what we need to be able to verify once the fix is in.",
             "On Bretagne I annotated screenshots from Unity to show the team what I had in mind. I included what I needed from the artists or the technical team and which parts of the level we’d need to play through again after a change."

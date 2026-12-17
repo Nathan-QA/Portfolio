@@ -4,8 +4,8 @@
     "pyla"
   ],
   "title": {
-    "fr": "Du premier prototype au dossier de financement",
-    "en": "From first prototype to funding applications"
+    "fr": "Ce que j’anticipe avant de lancer un prototype",
+    "en": "What I plan for before we start a prototype"
   },
   "role": {
     "fr": "Producer chez Pepin Kojo",
@@ -13,8 +13,8 @@
   },
   "timeframe": "10/2025 – 05/2026",
   "abstract": {
-    "fr": "Entre octobre 2025 et mai 2026, j’ai travaillé avec les responsables de cinq métiers sur la production de PYLA. Voilà comment on passait d’une intention de jeu à une version qu’on pouvait tester, planifier et chiffrer.",
-    "en": "Between October 2025 and May 2026, I worked with five discipline leads on PYLA. Here’s how we took a creative idea and turned it into something we could test, schedule and cost."
+    "fr": "D’octobre 2025 à mai 2026, j’étais Producer sur PYLA. Pour chaque jalon, je partais de la décision que la direction créative voulait pouvoir prendre. Avec les leads de cinq métiers, je remontais ensuite le calendrier jusqu’aux premières tâches à lancer et je chiffrais les moyens nécessaires.",
+    "en": "I was Producer on PYLA from October 2025 to May 2026. For each milestone, I started with the decision the creative director wanted to make. With five discipline leads, I worked backwards to identify what we needed to start first and estimate what it would cost."
   },
   "tags": [
     "Production",
@@ -81,14 +81,14 @@
   "article": {
     "fr": {
       "intro": [
-        "Entre octobre 2025 et mai 2026, j’ai travaillé avec les responsables de cinq métiers sur la production de PYLA. Voilà comment on passait d’une intention de jeu à une version qu’on pouvait tester, planifier et chiffrer."
+        "D’octobre 2025 à mai 2026, j’étais Producer sur PYLA. Pour chaque jalon, je partais de la décision que la direction créative voulait pouvoir prendre. Avec les leads de cinq métiers, je remontais ensuite le calendrier jusqu’aux premières tâches à lancer et je chiffrais les moyens nécessaires."
       ],
       "sections": [
         {
-          "heading": "Partir de la sensation de jeu",
+          "heading": "Définir ce qu’on veut apprendre",
           "paragraphs": [
-            "Dans PYLA, on accompagne un personnage vulnérable. Une partie de la tension vient de la lumière et de la façon dont on progresse dans le décor.",
-            "Pour préparer un prototype, je demandais aux leads ce qu’il fallait déjà pouvoir ressentir en jouant. Ça permettait de séparer les éléments indispensables au test de ceux qu’on pourrait ajouter à la passe suivante."
+            "Dans PYLA, on accompagne un personnage vulnérable. Mettons qu’on veuille savoir si le joueur se sent responsable de lui. On peut passer un temps fou à peaufiner l’apparence de ce personnage. On peut aussi se demander à quel moment le joueur va ralentir pour l’attendre.",
+            "C’est le genre de question que je posais avec les leads pour cadrer un prototype. Une fois qu’on sait quelle décision dépend de la réponse, on peut choisir les éléments à produire tout de suite et ceux qui peuvent attendre."
           ],
           "media": {
             "src": "assets/projects/pyla-concept-05-bridge-ash.avif",
@@ -96,10 +96,10 @@
           }
         },
         {
-          "heading": "Créer un espace ClickUp que l’équipe puisse lire",
+          "heading": "Organiser le travail de cinq pôles dans ClickUp",
           "paragraphs": [
-            "J’ai créé les listes, les statuts et les vues du projet. Pour chaque tâche, on devait pouvoir retrouver la personne qui s’en occupait, le jalon visé et les éléments attendus pour démarrer.",
-            "Au quotidien, je regardais les blocages. Pour préparer un point avec un lead, je regroupais les sujets de son équipe. Pour revoir le planning, je suivais les dépendances entre pôles. Les trois vues partaient des mêmes tâches."
+            "J’ai créé les listes, les statuts et les vues du projet. Pour chaque tâche, on pouvait retrouver la personne qui s’en occupait, le jalon visé et ce dont elle avait besoin pour démarrer.",
+            "Pour préparer les points avec les leads, je regroupais les sujets par équipe. Pour revoir le planning, je suivais les dépendances entre pôles. Si trois personnes attendaient la même livraison, je savais avec qui vérifier sa date en priorité."
           ],
           "media": {
             "src": "assets/projects/production-task-board.png",
@@ -114,10 +114,10 @@
           ]
         },
         {
-          "heading": "Repérer ce qui bloque plusieurs personnes",
+          "heading": "Repérer un retard avant que quelqu’un se retrouve bloqué",
           "paragraphs": [
-            "Avant les points de suivi, je reprenais les tâches en attente. Certaines demandaient une estimation, d’autres un retour créatif ou une décision sur le temps qu’on voulait y consacrer.",
-            "Je faisais remonter en priorité celles dont dépendait le travail d’un autre pôle. Après la discussion, je reportais la décision, la personne qui reprenait le sujet et l’échéance dans ClickUp."
+            "Si une animation est attendue jeudi, la première date que je regarde est celle du travail qui vient juste après. Est-ce que l’équipe qui va l’intégrer est encore disponible vendredi ? Et si elle a besoin d’une retouche, quand pourra-t-on la lui livrer ?",
+            "Avant les points de suivi, je comparais les dates de livraison aux besoins des autres pôles. Quand il y avait un risque, je préparais les options à discuter avec les leads. On pouvait par exemple avancer une première livraison partielle ou changer l’ordre d’intégration."
           ],
           "media": {
             "images": [
@@ -129,17 +129,17 @@
           }
         },
         {
-          "heading": "Choisir le contenu du prochain prototype",
+          "heading": "Choisir ce qui rentre dans le jalon",
           "paragraphs": [
-            "Pour chaque nouvelle idée, je revenais avec les leads à l’objectif du jalon. Qu’est-ce qu’on risque de ne plus pouvoir tester si on la repousse ?",
-            "On distinguait ce qui devait absolument rentrer dans la version, ce qui l’améliorerait si on avait du temps et ce qu’on réservait à plus tard. Je vérifiais ensuite ce que ce choix déplaçait dans le planning."
+            "Quand une nouvelle idée arrivait, je revenais avec les leads à l’objectif du jalon. Qu’est-ce qu’on perd si on la garde pour la version suivante ? Et si on la prend maintenant, qui doit interrompre ce qu’il fait ?",
+            "Je préparais plusieurs options pour la direction créative. Pour chacune, je précisais ce que le joueur aurait entre les mains, le travail à engager par métier et ce qu’il faudrait déplacer dans le planning."
           ]
         },
         {
-          "heading": "Relier le planning au budget",
+          "heading": "Chiffrer le travail et vérifier les disponibilités",
           "paragraphs": [
-            "J’ai construit et mis à jour des plannings et des budgets prévisionnels. Pour estimer le coût d’une séquence, je regardais aussi le temps d’intégration, les retours possibles et la disponibilité des personnes concernées.",
-            "Quand le contenu d’un jalon changeait, je reprenais ces hypothèses avant de mettre à jour les documents de production."
+            "J’ai construit et mis à jour les plannings et les budgets prévisionnels. Avec les leads, je vérifiais que nos estimations couvraient aussi l’intégration, les tests et les reprises de chaque séquence.",
+            "Deux jours de travail peuvent tenir dans la semaine ou repousser une livraison de quinze jours. Tout dépend de qui a ces deux jours devant lui et à quel moment. Je vérifiais donc les disponibilités et l’ordre des tâches avant d’annoncer l’impact d’un changement."
           ]
         },
         {
@@ -150,10 +150,10 @@
           ]
         },
         {
-          "heading": "Préparer une décision avec la direction créative",
+          "heading": "Donner une suite à l’arbitrage",
           "paragraphs": [
-            "Quand une demande mettait un jalon en difficulté, j’en discutais avec les leads pour proposer plusieurs façons d’avancer. On pouvait par exemple réduire le premier prototype ou décaler une partie de l’intégration.",
-            "J’expliquais les conséquences de chaque option sur le jeu et sur le temps de l’équipe. La direction créative gardait la main sur ce qui faisait l’identité de PYLA."
+            "La direction créative décidait de ce qui comptait le plus pour le jeu. Une fois le choix fait, je reprenais le planning et le budget avec les nouvelles hypothèses. Dans ClickUp, je précisais qui reprenait chaque sujet et pour quelle échéance.",
+            "Je tenais particulièrement à ce que les équipes qui attendaient une livraison sachent ce qui changeait pour elles. Une décision de décaler une séquence peut aussi libérer quelqu’un dont on avait besoin ailleurs."
           ],
           "media": {
             "src": "assets/projects/pyla-concept-04-creature.avif",
@@ -162,18 +162,18 @@
         }
       ],
       "blocks": [],
-      "closing": "Je suis revenu sur PYLA en septembre 2026 comme Associate Producer. Ce que je garde de cette première mission, c’est l’habitude de relire une même promesse à trois endroits, dans la présentation du jeu, dans le planning et dans la version jouable."
+      "closing": "Je suis revenu sur PYLA en septembre 2026 comme Associate Producer. Le moment que je préfère en prod, c’est quand on peut encore dire « On a le choix ». Mon boulot, c’est d’arriver avec les options et leur coût pendant qu’on a encore le temps d’en discuter."
     },
     "en": {
       "intro": [
-        "Between October 2025 and May 2026, I worked with five discipline leads on PYLA. Here’s how we took a creative idea and turned it into something we could test, schedule and cost."
+        "I was Producer on PYLA from October 2025 to May 2026. For each milestone, I started with the decision the creative director wanted to make. With five discipline leads, I worked backwards to identify what we needed to start first and estimate what it would cost."
       ],
       "sections": [
         {
-          "heading": "Start with the feeling",
+          "heading": "What do we need to learn?",
           "paragraphs": [
-            "In PYLA you escort a vulnerable character. Light and movement through the landscape shape the tension.",
-            "When planning a prototype I asked the leads what we needed to feel when we played it. That helped us separate what the test required from what could wait for a later pass."
+            "In PYLA you’re looking after someone vulnerable. Say we want to know whether players feel responsible for them. We could spend a long time polishing what that character looks like. We could also ask when players might slow down to wait for them.",
+            "That’s the kind of question I’d work through with the leads to scope a prototype. Once we knew which decision hinged on the answer, we could choose what to build straight away and what could wait."
           ],
           "media": {
             "src": "assets/projects/pyla-concept-05-bridge-ash.avif",
@@ -181,10 +181,10 @@
           }
         },
         {
-          "heading": "Build ClickUp around the team",
+          "heading": "Planning across five disciplines in ClickUp",
           "paragraphs": [
-            "I set up the project lists, statuses and views. Each task had to show who was working on it, which milestone it belonged to and what had to happen before work could start.",
-            "For daily check-ins I looked at blockers. For a lead meeting I grouped work by discipline. For scheduling I looked across teams at dependencies. All three views drew on the same tasks."
+            "I built the project’s lists, statuses and views. Each task showed who owned it, the target milestone and what they needed to get started.",
+            "For check-ins with leads, I grouped tasks by team. For scheduling, I followed dependencies across disciplines. If three people were counting on the same handoff, I knew whose dates to check first."
           ],
           "media": {
             "src": "assets/projects/production-task-board.png",
@@ -199,10 +199,10 @@
           ]
         },
         {
-          "heading": "Spot the work holding others up",
+          "heading": "Spotting delays before someone gets stuck",
           "paragraphs": [
-            "Before check-ins I reviewed pending items. Some needed an estimate, others creative input or a decision on how much time to invest.",
-            "I raised the ones another discipline was waiting for first. After the discussion I updated ClickUp with the decision, the person taking it on and the deadline."
+            "If an animation is due on Thursday, the first date I check is the one for the work that follows. Is the team integrating it still available on Friday? If they need a change, when can they get it?",
+            "Ahead of check-ins, I compared delivery dates with when other teams needed the work. If I spotted a risk, I prepared options to discuss with the leads. We could bring a partial handoff forward or change the order of integration, for instance."
           ],
           "media": {
             "images": [
@@ -214,17 +214,17 @@
           }
         },
         {
-          "heading": "Choose what goes into a prototype",
+          "heading": "Deciding what belongs in the milestone",
           "paragraphs": [
-            "For each new idea the leads and I came back to the goal of the milestone. What might we be unable to test if we postponed it?",
-            "We sorted work into essentials, improvements we could make with spare time and ideas for later. I then checked what each choice would displace in the schedule."
+            "When a new idea came up, I’d revisit the milestone goal with the leads. What do we lose if we save it for the next build? If we take it on now, who has to put their current work on hold?",
+            "I prepared options for the creative director. Each one covered what the player would experience, what it would take from each discipline and what we’d have to move in the schedule."
           ]
         },
         {
-          "heading": "Connect the schedule to the budget",
+          "heading": "Estimating costs and checking availability",
           "paragraphs": [
-            "I built and updated production schedules and budget forecasts. Costing a sequence also meant accounting for integration time, likely revisions and team availability.",
-            "When a milestone changed I revisited those assumptions before updating our production documents."
+            "I built and updated schedules and budget forecasts. I worked from the leads’ estimates and accounted for integration, testing and revisions on each sequence.",
+            "Two days of work can fit into this week or push a delivery back a fortnight. It depends on who has those two days free and when. I checked availability and the order of tasks before giving the team an estimate of the impact."
           ]
         },
         {
@@ -235,10 +235,10 @@
           ]
         },
         {
-          "heading": "Help creative direction weigh the options",
+          "heading": "Following through on a decision",
           "paragraphs": [
-            "When a request put a milestone at risk, I worked through the options with the leads. We might trim the first prototype or move part of integration to a later date.",
-            "I explained the impact on the game and on the team’s time. Creative direction had the final say on what made PYLA feel like PYLA."
+            "The creative director decided what mattered most for the game. Once we had a decision, I updated the schedule and budget to reflect it. In ClickUp I recorded who was taking each task forward and when it was due.",
+            "I wanted everyone waiting on a delivery to know what had changed for them. Moving a sequence back can also free up someone who’s needed elsewhere."
           ],
           "media": {
             "src": "assets/projects/pyla-concept-04-creature.avif",
@@ -247,7 +247,7 @@
         }
       ],
       "blocks": [],
-      "closing": "I returned to PYLA in September 2026 as Associate Producer. One habit from that first assignment has stuck with me. I look for the same promise in three places, the pitch, the schedule and the playable build."
+      "closing": "I returned to PYLA in September 2026 as Associate Producer. My favourite moment in production is when I can tell the team, “We still have a choice.” My job is to bring the options and their costs to the table while there’s still time to talk them through."
     }
   }
 }

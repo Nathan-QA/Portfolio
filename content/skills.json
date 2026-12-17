@@ -8,12 +8,12 @@
       "en": "Production"
     },
     "title": {
-      "fr": "Qu’est-ce qu’on veut pouvoir jouer vendredi ?",
-      "en": "What do we want to be able to play on Friday?"
+      "fr": "Si on dit oui à cette idée, qu’est-ce qu’on décale ?",
+      "en": "If we say yes to this idea, what moves?"
     },
     "description": {
-      "fr": "Je pars de ce qu’on veut vérifier en jeu. Avec les leads, je remonte jusqu’aux tâches que chacun peut lancer aujourd’hui et aux décisions qui manquent encore.",
-      "en": "I start with what we want to test in the game. With the leads, I work backwards to what each person can start today and which decisions are still holding them up."
+      "fr": "Je chiffre les options avec les leads. Je regarde qui est disponible, à quel moment les équipes ont besoin les unes des autres et quelle marge on garde pour les reprises. Avec ça, je peux faire une recommandation à la direction créative.",
+      "en": "I cost the options with the leads, check who’s available and when teams need each other, and leave room for revisions. That gives me the basis for a recommendation to the creative director."
     },
     "tools": [
       "ClickUp",
@@ -25,19 +25,19 @@
     ],
     "points": [
       [
-        3,
-        "Organiser le travail de cinq pôles dans ClickUp",
-        "Set up ClickUp across five disciplines"
-      ],
-      [
         6,
-        "Choisir ce qui rentre dans le prochain prototype",
-        "Decide what belongs in the next prototype"
+        "Définir le contenu d’un jalon",
+        "Scope a milestone"
       ],
       [
         7,
-        "Prévoir le temps et le budget",
-        "Build schedules and budget forecasts"
+        "Chiffrer le travail et vérifier les disponibilités",
+        "Estimate costs and check team availability"
+      ],
+      [
+        3,
+        "Organiser le travail de cinq pôles dans ClickUp",
+        "Set up ClickUp across five disciplines"
       ],
       [
         8,
@@ -55,12 +55,12 @@
       "en": "Design"
     },
     "title": {
-      "fr": "Où regarde le joueur quand il atterrit ?",
-      "en": "Where is the player looking when they land?"
+      "fr": "Que peut-on changer sans reprendre tout le niveau ?",
+      "en": "What can we change without rebuilding the level?"
     },
     "description": {
-      "fr": "Je construis et je teste mes niveaux dans Unity. Je travaille les volumes, les lignes de vue et le rythme avant d’ajuster les collisions, les checkpoints et les trajets alternatifs.",
-      "en": "I build and test levels in Unity. I work on geometry, sightlines and pacing before tuning collisions, checkpoints and alternative routes."
+      "fr": "Une plateforme qu’on rate de peu, ça peut être une question de distance, de caméra ou d’élan. Mon travail dans Unity m’a appris à distinguer ces cas et à prévoir les conséquences de chaque solution sur le reste du parcours.",
+      "en": "A jump that falls just short could be down to distance, camera placement or the run-up. Building levels in Unity taught me to tell these cases apart and anticipate how each fix will affect the rest of the route."
     },
     "tools": [
       "Unity",
@@ -82,14 +82,14 @@
         "Design shortcuts and propose a new ability"
       ],
       [
-        5,
-        "Passer du blockout aux réglages dans Unity",
-        "Go from blockout to tuning in Unity"
-      ],
-      [
         6,
         "Analyser un playtest et choisir quoi modifier",
         "Decide what to change after a playtest"
+      ],
+      [
+        7,
+        "Prévoir les besoins des équipes art et technique",
+        "Plan for art and technical work"
       ]
     ]
   },
@@ -102,12 +102,12 @@
       "en": "QA"
     },
     "title": {
-      "fr": "Dans quelle version est-ce qu’on a vérifié la correction ?",
-      "en": "Which build did we verify the fix in?"
+      "fr": "Jusqu’à quand peut-on intégrer une correction ?",
+      "en": "How late can we take a fix?"
     },
     "description": {
-      "fr": "Je prépare les versions à tester, je coordonne la QA externe et je suis les corrections jusqu’à la livraison. J’écris aussi des outils en C# quand une vérification devient répétitive.",
-      "en": "I prepare builds, coordinate external QA and track fixes through release. I also write C# tools when we keep repeating the same checks."
+      "fr": "Je pars de la date de soumission pour organiser les tests avec le studio et la QA externe. Sur Dordogne, mes outils en C# ont libéré, selon mon estimation, une dizaine d’heures par semaine pour creuser les cas difficiles.",
+      "en": "I work backwards from the submission date to plan testing with the studio and our external QA partner. On Dordogne, I estimate my C# tools freed up about ten hours a week to investigate the trickier cases."
     },
     "tools": [
       "ClickUp",
@@ -117,6 +117,11 @@
       "Office 365"
     ],
     "points": [
+      [
+        9,
+        "Préparer la certification et les tests en 14 langues",
+        "Plan for certification and testing across 14 languages"
+      ],
       [
         4,
         "Piloter six mois de tests avec Huwiz",
@@ -131,11 +136,6 @@
         8,
         "Automatiser les premiers contrôles en C#",
         "Automate initial checks in C#"
-      ],
-      [
-        9,
-        "Préparer la certification et les tests en 14 langues",
-        "Plan for certification and testing across 14 languages"
       ]
     ]
   }

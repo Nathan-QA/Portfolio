@@ -9,8 +9,8 @@
     "en": "Level Designer & Assistant Game Designer"
   },
   "summary": {
-    "fr": "Chez UMANIMATION, j’ai travaillé sur le rythme des séquences, du premier prototype à l’intégration en jeu.",
-    "en": "At UMANIMATION, I worked on the pacing of gameplay sequences, from early prototypes to implementation."
+    "fr": "J’ai conçu des parcours dans Unity et préparé leur intégration en documentant le rythme et les contraintes de navigation de chaque séquence.",
+    "en": "I designed routes in Unity and documented pacing and navigation constraints to help the team integrate each sequence."
   },
   "tags": {
     "fr": [
@@ -122,7 +122,7 @@
   },
   "links": [],
   "lead": {
-    "fr": "Après Dordogne, je suis passé de la QA au design chez UMANIMATION. Cette fois, quand un déplacement posait problème, c’était à moi de reprendre le parcours et de le faire rejouer.",
-    "en": "After Dordogne I moved from QA to design at UMANIMATION. This time, when a movement problem cropped up, it was my turn to rework the route and get it back in front of players."
+    "fr": "Après Dordogne, je suis passé de la QA au design chez UMANIMATION. J’ai gardé une habitude des plans de test. Quand je dessine un parcours, je me demande quel geste du joueur me dira qu’il a compris où aller. Ça m’aide à choisir le passage à prototyper en premier.",
+    "en": "After Dordogne, I moved from QA to design at UMANIMATION. One habit from writing test plans stuck with me. As I sketch out a route, I ask myself what I’d need to see a player do to know they’ve figured out where to go. That helps me choose which stretch to prototype first."
   }
 }
