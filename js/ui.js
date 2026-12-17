@@ -1,6 +1,6 @@
 // The canopy stays in viewport space while the painting scrolls away.
-// Keep the original spring, sideways drift and gravity, with a smaller
-// particle budget on phones. No animation loop runs on a project page.
+// Phone layouts only render the landscape. Keep the spring, sideways
+// drift and gravity on larger screens, with fewer leaves on tablets.
 import { byId } from './utils.js';
 import { CONFIG } from './config.js';
 
@@ -13,7 +13,7 @@ export function initScene() {
   const { followHz, wobbleGain, wobbleDecay, wobbleFreq, scaleDelta, darkDelta } = CONFIG.CURTAIN;
   const leaves = [];
   let samples = [];
-  let size, height, width, small;
+  let size = 0, height, width, small;
   const touch = matchMedia('(pointer: coarse)');
   const paused = () => !active || document.hidden || byId('detail').open || byId('gallery').open;
   let frame = 0, last = 0, lastY = 0, nextSpawn = 0, budget = 0;
@@ -114,7 +114,7 @@ export function initScene() {
     if (reset) {
       size = tree.offsetWidth;
       width = innerWidth;
-      small = width <= 760 || touch.matches;
+      small = touch.matches;
       height = Math.max(1,banner.offsetHeight);
     }
     const y = Math.max(0, scrollY);
@@ -138,6 +138,10 @@ export function initScene() {
   }
   let sampled = false;
   function refresh() {
+    // Let CSS decide which layouts have a canopy. In particular, do not
+    // fetch a mask or run the particle animation on phones.
+    active = !banner.hidden && getComputedStyle(curtain).display !== 'none';
+    if (!active) size = 0;
     // Layer the moving tree between the bar's background and its controls.
     // In reduced motion mode it stays anchored to the painting.
     const host = motion.matches || !active ? banner : byId('header');
@@ -149,7 +153,8 @@ export function initScene() {
   // The address bar changes the viewport height as the user scrolls.
   // Leave the spring and existing leaves alone when the painting hasn't moved.
   addEventListener('resize', () => {
-    if (active && (innerWidth !== width || tree.offsetWidth !== size || banner.offsetHeight !== height)) refresh();
+    if (banner.hidden) return;
+    if (tree.offsetWidth !== size || (active && (innerWidth !== width || banner.offsetHeight !== height))) refresh();
   }, {passive:true});
   const modals = new MutationObserver(() => {
     if (active) update(true);
@@ -159,7 +164,6 @@ export function initScene() {
   motion.addEventListener('change', refresh);
   return show => {
     banner.hidden = !show;
-    active = show;
     refresh();
   };
 }

@@ -6,7 +6,7 @@ Site statique bilingue en HTML, CSS et JavaScript. Aucune compilation nécessair
 
 Depuis la racine du dépôt, lancer `python -m http.server 8080 --bind 127.0.0.1` avec Python 3, puis ouvrir [l’accueil local](http://127.0.0.1:8080/). Le serveur permet de charger les modules et les fichiers JSON.
 
-- Faites défiler lentement la scène puis remontez sur ordinateur et sur téléphone. Le bouton soleil ou lune change le thème. La préférence système de réduction des animations conserve la scène fixe.
+- Sur ordinateur, faites défiler la scène pour voir l’arbre descendre et disparaître, puis remontez. En mode de réduction des animations, il reste fixe. Sur téléphone, vérifiez en portrait et en paysage que l’aquarelle apparaît sans arbre animé ni feuilles. Le bouton soleil ou lune change le thème sur tous les écrans.
 - Ouvrez [Bretagne](http://127.0.0.1:8080/#project=distant-shore-bretagne) puis le [chapitre sur le guidage](http://127.0.0.1:8080/#case=distant-shore-readability&chapter=3). Vérifiez l’actualisation, le retour arrière et le changement de langue.
 - Testez les flèches et Échap dans la galerie. Sur mobile, balayez une image horizontalement.
 - Survolez la vignette de PYLA et ouvrez sa fiche. La bande-annonce doit démarrer sans son. En mode de réduction des animations, le lecteur est disponible sur la fiche avec démarrage manuel. Les vidéos YouTube nécessitent un serveur HTTP et une connexion.

@@ -4,11 +4,40 @@ const { chromium, webkit } = require('playwright');
 
 const portrait = {width:390, height:844};
 const landscape = {width:844, height:390};
+async function checkTree(browser, url) {
+  const page = await browser.newPage({viewport:{width:1366,height:800},reducedMotion:'no-preference'});
+  page.setDefaultTimeout(7500);
+  await page.goto(url,{waitUntil:'domcontentloaded'});
+  const tree = page.locator('#curtain .right');
+  const leaves = page.locator('#leafLayer i');
+  await leaves.first().waitFor({state:'attached'});
+  const initial = await tree.boundingBox();
+  await page.evaluate(() => scrollTo(0,200));
+  await page.waitForFunction(left => document.querySelector('.right').getBoundingClientRect().x > left+10, initial.x);
+  assert.ok((await tree.boundingBox()).y > initial.y);
+  await page.evaluate(() => scrollTo(0,innerHeight));
+  await page.waitForFunction(() => document.querySelector('.right').getBoundingClientRect().left >= innerWidth);
+  await page.evaluate(() => scrollTo(0,0));
+  await page.setViewportSize(portrait);
+  await tree.waitFor({state:'hidden'});
+  await page.waitForFunction(() => !document.querySelector('#header #curtain, #leafLayer i'));
+  await page.setViewportSize({width:1366,height:800});
+  await leaves.first().waitFor({state:'attached'});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.locator('#hero-banner #curtain').waitFor();
+  assert.equal(await leaves.count(),0);
+  await page.close();
+}
+
 async function check(browser, url) {
   const page = await browser.newPage({
     viewport:portrait, hasTouch:true, isMobile:true, locale:'fr-FR', colorScheme:'light'
   });
   const errors = [];
+  const treeRequests = [];
+  page.on('request', req => {
+    if (new URL(req.url()).pathname.includes('/assets/leaf')) treeRequests.push(req.url());
+  });
   page.on('pageerror', e => errors.push(e.message));
   // Check embed configuration without depending on YouTube or sending analytics.
   await page.route('https://www.youtube-nocookie.com/**', req => req.fulfill({contentType:'text/html',body:''}));
@@ -26,27 +55,28 @@ async function check(browser, url) {
   const load = hash => page.goto(url + hash, {waitUntil:'domcontentloaded'});
   await load('');
   await el('#card-pyla').waitFor();
-  await el('#leafLayer i').first().waitFor({state:'attached'});
-  // A browser toolbar resize leaves the same painting and particles in place.
-  assert.ok(await el('#leafLayer i').first().evaluate(leaf => {
-    window.dispatchEvent(new Event('resize'));
-    return leaf.isConnected;
-  }));
+  const checkPainting = async () => {
+    assert.ok(await el('.landscape').isVisible());
+    assert.ok(await el('#curtain').isHidden());
+    assert.ok(await el('#leafLayer').isHidden());
+    assert.equal(await el('#leafLayer i, #header #curtain').count(),0);
+    assert.deepEqual(treeRequests,[]);
+  };
+  await checkPainting();
   await tap('#theme');
   await el('html[data-theme=dark]').waitFor({state:'attached'});
-  const tree = () => el('.right').boundingBox();
-  const initial = await tree();
   await page.evaluate(() => scrollTo(0,160));
-  await page.waitForFunction(left => document.querySelector('.right').getBoundingClientRect().x > left+10, initial.x);
-  assert.ok((await tree()).y > initial.y);
+  await checkPainting();
   await page.evaluate(() => scrollTo(0,0));
-  for (const viewport of [{width:320,height:568},{width:568,height:320},landscape,portrait]) {
+  for (const viewport of [{width:320,height:568},{width:568,height:320},landscape,{width:932,height:430},portrait]) {
     await page.setViewportSize(viewport);
     await page.waitForFunction(() => document.querySelector('#header').getBoundingClientRect().bottom <= innerHeight+1);
+    await checkPainting();
     assert.ok(await fit());
   }
   await tap('.discover');
-  await page.waitForFunction(() => document.querySelector('.right').getBoundingClientRect().left >= innerWidth);
+  await page.waitForFunction(() => document.querySelector('#header').getBoundingClientRect().top <= 1);
+  await checkPainting();
   await tap('#card-pyla');
   const trailer = el('#detail iframe');
   await trailer.waitFor();
@@ -126,7 +156,7 @@ async function check(browser, url) {
   await close('#detail');
   await tap('.brand');
   assert.equal(await el('#leafLayer i').count(),0);
-  assert.ok(await el('#hero-banner #curtain').count());
+  await checkPainting();
   await load('#project=pyla');
   await el('#main .media').waitFor();
   assert.ok(await el('#main .media img').evaluateAll(async images => {
@@ -148,7 +178,8 @@ async function run(url) {
     const browser = await engine.launch(opts);
     try {
       await check(browser,url);
-      console.log(engine.name(), 'mobile navigation, gallery, rotation, motion and trailers OK');
+      await checkTree(browser,url);
+      console.log(engine.name(), 'phone landscape, desktop tree, navigation, gallery, rotation and trailers OK');
     } finally { await browser.close(); }
   }
 }
