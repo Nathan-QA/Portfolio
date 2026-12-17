@@ -14,24 +14,24 @@ const external = (url, label) =>
   `<a class="out" target="_blank" rel="noopener" href="${esc(url)}">${text(label)} <span aria-hidden="true">↗</span></a>`;
 const href = p => '#project=' + encodeURIComponent(p.id);
 const image = p => highlights[p.id]?.image || p.images.cover;
-const pitch = p => text(highlights[p.id] || p.summary);
+const trailer = p => p.trailer || linkedCase(p)?.media?.trailer;
 const linkedCase = p => state.cases.find(c => c.projects.includes(p.id));
 
 function preview(p, lead) {
   return `<a class="project ${lead ? 'featured' : ''}" href="${href(p)}" id="card-${esc(p.id)}">
-    <div class="art"><img src="${esc(image(p))}" alt="" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
+    <div class="art" ${trailer(p) ? `data-preview="${esc(trailer(p))}"` : ''}><img src="${esc(image(p))}" alt="" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
     <div class="copy">
       <span class="eyebrow">${text(p.role)}${lead ? ' · ' + text(p.projectInfo.engine) : ''}</span>
       <h3>${text(p.title)}</h3>
-      <p>${pitch(p)}</p>
-      <span class="link">${lead && linkedCase(p) ? t('featured') : t('view')} <span>→</span></span>
+      <p>${text(p.summary)}</p>
+      <span class="link">${t('view')} <span>→</span></span>
     </div>
   </a>`;
 }
 
 function timeline() {
   const events = [
-    ['pyla','pyla'], ['bretagne','distant-shore-bretagne'],
+    ['now','pyla'], ['pyla','pyla'], ['bretagne','distant-shore-bretagne'],
     ['ltag','ltag-ltdc'], ['uma','dordogne'], ['education']
   ];
   return `<ol class="timeline">${events.map(([key,id]) => {
@@ -43,36 +43,105 @@ function timeline() {
   }).join('')}</ol>`;
 }
 
-function skill(item) {
-  const links = state.projects.filter(p => item.related?.projects?.includes(p.id));
-  const studies = state.cases.filter(c => item.related?.cases?.includes(c.id));
-  return `<details id="skill-${esc(item.id)}"><summary>${text(item.name)}</summary>
-    <div class="answer">${paragraphs(item.summary)}${bullets(item.bullets)}
+
+function skillPanel(s, selected) {
+  const p = state.projects.find(item => item.id === s.project);
+  const c = p && linkedCase(p);
+  return `<div class="skill-panel" id="panel-${s.id}" ${selected ? '' : 'hidden'}>
+    <div>
+      <h3>${text(s.title)}</h3>
+      <p>${text(s.description)}</p>
+      <ul class="toolkit">${s.tools.map(tool => `<li>${text(tool)}</li>`).join('')}</ul>
+    </div>
+    ${c ? `<div class="examples"><p class="eyebrow">${t('examples')} ${text(p.title)}</p>
+      ${s.points.map(([n,fr,en]) => `<a href="#case=${esc(c.id)}&amp;chapter=${n}">
+        ${text({fr,en})} <span aria-hidden="true">→</span>
+      </a>`).join('')}
+    </div>` : ''}
+  </div>`;
+}
+
+function skills() {
+  if (!state.skills.length) return '';
+  const selected = state.skills.find(s => s.id === state.skill) || state.skills[0];
+  return `<section class="section" id="skills" tabindex="-1">
+    <h2>${t('expertise')}</h2>
+    <div class="disciplines" role="group" aria-label="${t('skills')}">
+      ${state.skills.map(s => `<button type="button" data-skill="${s.id}" aria-controls="panel-${s.id}"
+          aria-pressed="${s === selected}">
+        <img src="${esc(s.image)}" alt="" loading="lazy">
+        <span>${text(s.name)}</span>
+      </button>`).join('')}
+    </div>
+    ${state.skills.map(s => skillPanel(s, s === selected)).join('')}
+  </section>`;
+}
+
+const postHref = item => '#post=' + encodeURIComponent(item.id);
+function readTime(a) {
+  const body = a.sections.flatMap(s => s.paragraphs).join(' ');
+  return Math.ceil(body.split(/\s+/).length / 200) + ' ' + t('readTime');
+}
+function entry(item) {
+  const a = local(item);
+  return `<a class="entry" id="entry-${esc(item.id)}" href="${postHref(item)}">
+    <div class="art"><img src="${esc(item.image)}" loading="lazy" alt=""></div>
+    <div>
+      <span class="eyebrow">${text(a.category)} · ${readTime(a)}</span>
+      <h3>${text(a.title)}</h3>
+      <p>${text(a.excerpt)}</p>
+    </div>
+    <span aria-hidden="true">→</span>
+  </a>`;
+}
+
+export function post(item) {
+  const a = local(item);
+  const p = state.projects.find(p => p.id === item.project);
+  const c = p && linkedCase(p);
+  const next = state.posts[(state.posts.indexOf(item)+1) % state.posts.length];
+  const chapter = c && local(c.article).sections[item.chapter - 2];
+  return `<article id="post">
+    <div class="crumbs">
+      <a href="#journal" data-return>← ${t('morePosts')}</a>
+      <button class="button" data-copy="url" aria-live="polite">${t('share')}</button>
+    </div>
+    <div class="story">
+      <p class="eyebrow">${text(a.category)} · ${readTime(a)}</p>
+      <h1>${text(a.title)}</h1>
+      <p class="byline">${t('by')}${p ? ' · ' + text(p.title) : ''}</p>
+      <div class="illustration">${photos([{src:item.image,alt:a.alt}],a.title)}</div>
+      ${a.sections.map(s=>`${s.heading ? `<h2>${text(s.heading)}</h2>` : ''}${paragraphs(s.paragraphs)}`).join('')}
       <div class="links">
-        ${links.map(p => `<a href="${href(p)}">${text(p.title)} →</a>`).join('')}
-        ${studies.map(c => `<a href="#case=${esc(c.id)}">${t('toStudy')} →</a>`).join('')}
+        ${p ? `<a class="button primary" href="${href(p)}">${text(p.title)} →</a>` : ''}
+        ${chapter ? `<a href="#case=${esc(c.id)}&amp;chapter=${item.chapter}">${text(chapter.heading)} →</a>` : ''}
       </div>
     </div>
-  </details>`;
+    <div class="end">
+      <a href="#journal" data-return>← ${t('morePosts')}</a>
+      ${next !== item ? `<a href="${postHref(next)}"><small>${t('nextPost')}</small>${text(local(next).title)} →</a>` : ''}
+    </div>
+  </article>`;
 }
 
 export function home() {
-  const skills = state.skills[state.lang] || [];
   return `<section id="projects" class="section" tabindex="-1">
-    <h2>${t('projects')}</h2>
+    <div class="project-intro"><h2>${t('projects')}</h2><p>${t('roleIntro')}</p></div>
     <div class="projects">${state.projects.map((p,i) => preview(p,i === 0)).join('')}</div>
   </section>
+  ${state.posts.length ? `<section id="journal" class="section" tabindex="-1">
+    <h2>${t('notes')}</h2>
+    ${state.posts.map(entry).join('')}
+  </section>` : ''}
+  ${skills()}
   <section id="about" class="section" tabindex="-1">
     <h2>${t('about')}</h2>
     <div class="profile"><div class="bio">
       <p>${t('bio')}</p>
+      <p>${t('bio2')}</p>
       <div class="links">${external(CONFIG.SOCIAL.linkedin,'LinkedIn')} ${external(CONFIG.SOCIAL.mobygames,'MobyGames')}</div>
-      <div id="skills">
-        <h3>${t('skills')}</h3>
-        ${skills.map((group,i) => `<details id="group-${i}"><summary>${text(group.cat)}</summary>
-          <div class="group">${group.items.map(skill).join('')}</div>
-        </details>`).join('')}
-      </div>
+      <small>${t('language')}</small>
+      <blockquote>“${t('quote')}”<cite>${t('quoteAuthor')}</cite></blockquote>
     </div>${timeline()}</div>
   </section>
   <section id="contact" class="section contact" tabindex="-1">
@@ -158,6 +227,8 @@ function study(c) {
 export function project(p) {
   const c = linkedCase(p);
   const highlight = highlights[p.id];
+  const note = state.posts.find(item => item.project === p.id);
+  const video = trailer(p);
   const shortcuts = c && highlight?.topics ? highlight.topics.map(([n,fr,en]) =>
     `<a href="#case=${esc(c.id)}&amp;chapter=${n}">${state.lang === 'fr' ? fr : en} ↓</a>`
   ).join('') : '';
@@ -173,14 +244,16 @@ export function project(p) {
       <div>
         <p class="eyebrow">${text(p.role)}${p.caseStudy ? ' · '+ text(p.projectInfo.engine) : ''}</p>
         <h1>${text(p.title)}</h1>
-        <p>${text(highlight?.lead || p.summary)}</p>
-        <div class="links">${studyLink}${p.trailer ? external(p.trailer,t('trailer')) : ''}</div>
+        <p>${text(p.lead || p.summary)}</p>
+        <div class="links">${studyLink}${video ? external(video,t('outside')) : ''}</div>
       </div>
-      ${photos([image(p)],p.title)}
+      ${video ? `<div class="movie" data-trailer="${esc(video)}" data-title="${t('trailer')} · ${text(p.title)}">
+        <img src="${esc(image(p))}" alt="${text(p.title)}">
+      </div>` : photos([image(p)],p.title)}
     </div>
     <div class="project-body">
       <section>
-        <h2>${t('work')}</h2>
+        <h2>${p.id === 'pyla' ? t('firstMission') : t('work')}</h2>
         ${bullets(p.contribution)}
         ${shortcuts ? `<div class="links shortcuts">${shortcuts}</div>` : ''}
         ${sheet(p)}
@@ -191,6 +264,8 @@ export function project(p) {
         <div class="links">${p.links.map(l => external(l.url,l.label)).join('')}</div>
       </section>
     </div>
+    ${note ? `<a class="note-link" href="${postHref(note)}"><span class="eyebrow">${t('fromJournal')}</span>
+      <strong>${text(local(note).title)} →</strong></a>` : ''}
     ${c ? study(c) : ''}
     <div class="end">
       <a data-return href="#projects">← ${t('all')}</a>

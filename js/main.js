@@ -3,8 +3,8 @@ import { byId, safeGet, safeSet } from './utils.js';
 import { state } from './state.js';
 import { loadContent } from './data.js';
 import { initHeader } from './header.js';
-import { initScene, initGallery } from './ui.js';
-import { t, local, home, footer, project } from './render.js';
+import { initScene, initGallery, initTrailers } from './ui.js';
+import { t, local, home, footer, project, post } from './render.js';
 import { route, startRouter } from './router.js';
 
 const root = document.documentElement;
@@ -12,6 +12,7 @@ state.lang = root.lang;
 const main = byId('main');
 const updateHeader = initHeader();
 const scene = initScene();
+const trailers = initTrailers(main);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let current, refresh;
 let language;
@@ -41,8 +42,8 @@ function warning() {
   return `<p role="alert">${t('error')} <button class="button" data-retry>${t('retry')}</button></p>`;
 }
 function render(hash, restore, clicked) {
-  const r = route(hash,state.projects,state.cases);
-  const view = r.project?.id || (r.missing ? 'missing' : 'home');
+  const r = route(hash,state.projects,state.cases,state.posts);
+  const view = r.post?.id || r.project?.id || (r.missing ? 'missing' : 'home');
   const changed = current !== view;
   if (byId('gallery').open) byId('gallery').close();
   if (changed || language !== state.lang) {
@@ -50,12 +51,16 @@ function render(hash, restore, clicked) {
     language = state.lang;
     const content = r.missing
       ? `<section class="section"><h1>${t('notFound')}</h1><a href="#projects">← ${t('all')}</a></section>`
-      : r.project ? project(r.project) : home();
+      : r.post ? post(r.post) : r.project ? project(r.project) : home();
     main.innerHTML = (state.incomplete ? warning() : '') + content;
     byId('footer').innerHTML = footer();
     delete root.dataset.detail;
     scene(view === 'home');
-    document.title = (r.project ? local(r.project.title) + ' · ' : '') + 'Nathan Tandille - Level Designer';
+    const title = r.post ? local(r.post).title : r.project ? local(r.project.title) : '';
+    document.title = (title ? title + ' · ' : '') + 'Nathan Tandille · Associate Producer | Game Design & QA';
+    document.querySelector('meta[name=description]').content = r.post ? local(r.post).excerpt :
+      r.project ? local(r.project.summary) : t('roleIntro');
+    trailers();
   }
   if (restore?.opened) {
     for (const el of main.querySelectorAll('details')) el.open = restore.opened.includes(el.id);
@@ -96,6 +101,13 @@ main.addEventListener('toggle', expansionLabel, true);
 main.addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
+  if (button.dataset.skill) {
+    state.skill = button.dataset.skill;
+    for (const control of main.querySelectorAll('[data-skill]')) {
+      control.setAttribute('aria-pressed',control === button);
+      byId(control.getAttribute('aria-controls')).hidden = control !== button;
+    }
+  }
   if (button.hasAttribute('data-expand')) {
     const expand = !!main.querySelector('.chapter:not([open])');
     main.querySelectorAll('.chapter').forEach(node => node.open = expand);

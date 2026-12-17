@@ -9,8 +9,8 @@
     "en": "Level Designer"
   },
   "summary": {
-    "fr": "Level Designer sur la démo Steam : reprise et revamp de 4 zones majeures sous Unity, avec un focus sur la lisibilité du parkour magnétique, les routes alternatives, le rythme, l’intégration et les itérations après tests.",
-    "en": "Level Designer on the Steam demo: takeover and revamp of 4 major areas in Unity, focused on magnetic parkour readability, alternative routes, pacing, integration and test-driven iterations."
+    "fr": "J’ai repris quatre zones de la démo Steam dans Unity. Comment guider un joueur qui peut plier le décor pour s’inventer un raccourci ?",
+    "en": "I reworked four areas of the Steam demo in Unity. How do you guide someone who can bend the scenery to make a shortcut?"
   },
   "tags": {
     "fr": [
@@ -91,31 +91,21 @@
     }
   },
   "overview": {
-    "fr": [
-      "Distant Shore : Bretagne est aujourd’hui le projet qui représente le mieux mon travail de Level Designer. J’ai repris une base LD existante sur la démo Steam, puis revampé 4 zones majeures pour rendre le parkour magnétique plus clair, plus expressif et plus robuste.",
-      "Mon travail portait autant sur la route critique que sur l’expérimentation : repères, lignes de vue, objets manipulables, routes alternatives, checkpoints, timings, densité d’interactions, intégration Unity et retours de test."
-    ],
-    "en": [
-      "Distant Shore: Bretagne is currently the project that best represents my Level Design work. I took over an existing LD base on the Steam demo, then revamped 4 major areas to make magnetic parkour clearer, more expressive and more robust.",
-      "My work covered both the critical path and player experimentation: landmarks, sightlines, manipulable objects, alternative routes, checkpoints, timings, interaction density, Unity integration and test feedback."
-    ]
+    "fr": "Jeu à la première personne mêlant parkour, exploration et manipulation physique grâce à des gantelets magnétiques. Le joueur peut suivre le parcours prévu, manipuler l’environnement métallique ou chercher ses propres trajectoires.",
+    "en": "First-person game mixing parkour, exploration and physics manipulation through magnetic gauntlets. Players can follow the intended path, manipulate the metal environment or find their own routes."
   },
   "contribution": {
     "fr": [
-      "Reprise et revamp de 4 zones majeures de la démo Steam.",
-      "Clarification de la route critique, des repères, des objectifs courts et des angles d’arrivée joueur.",
-      "Travail des routes alternatives, trajectoires optimisables et situations d’expérimentation systémique.",
-      "Intégration Unity : blockout, assets, colliders, triggers, checkpoints, timings et réglages gameplay.",
-      "Analyse des playtests pour corriger les frictions de lisibilité, de rythme, d’onboarding et de densité.",
-      "Proposition d’une upgrade majeure côté game design à partir de besoins observés en level design."
+      "J’ai rejoué les niveaux existants et repris les volumes, les lignes de vue et les points de repère dans Unity.",
+      "J’ai réglé les collisions, les déclencheurs et les checkpoints en testant plusieurs vitesses et angles d’arrivée.",
+      "Les playtests m’ont aidé à distinguer un raccourci volontaire d’un passage raté par manque de repères.",
+      "À partir de ces observations, j’ai proposé une nouvelle capacité et documenté la façon de l’introduire dans le parcours."
     ],
     "en": [
-      "Takeover and revamp of 4 major areas from the Steam demo.",
-      "Clarification of the critical path, landmarks, short-term goals and player arrival angles.",
-      "Work on alternative routes, optimizable trajectories and systemic experimentation situations.",
-      "Unity integration: blockout, assets, colliders, triggers, checkpoints, timings and gameplay tuning.",
-      "Playtest analysis to fix readability, pacing, onboarding and density frictions.",
-      "Major game design upgrade proposal based on needs observed through level design."
+      "I played through the existing levels and reworked geometry, sightlines and landmarks in Unity.",
+      "I adjusted collisions, triggers and checkpoints at different approach angles and speeds.",
+      "I used playtests to distinguish deliberate shortcuts from detours caused by unclear landmarks.",
+      "I proposed a new ability based on those observations and documented how the level could introduce it."
     ]
   },
   "caseStudy": "distant-shore-readability",
@@ -147,5 +137,9 @@
       },
       "url": "https://store.steampowered.com/app/4300600/Distant_Shore_BRETAGNE_Demo/"
     }
-  ]
+  ],
+  "lead": {
+    "fr": "Dans Bretagne, on peut plier du métal avec des gantelets magnétiques. Le parcours que j’ai prévu peut donc changer de forme en pleine partie. J’ai repris quatre zones de la démo pour que les joueurs trouvent leur chemin et aient envie d’en essayer d’autres.",
+    "en": "In Bretagne, players use magnetic gauntlets to bend metal. That means the route I designed can change shape mid-run. I reworked four areas of the demo so players could find their way and feel curious enough to try a different one."
+  }
 }

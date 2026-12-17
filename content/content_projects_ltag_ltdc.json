@@ -5,12 +5,12 @@
     "en": "Long Time A Girl"
   },
   "role": {
-    "fr": "Game & Level Design",
-    "en": "Game & Level Design"
+    "fr": "Level Designer et Assistant Game Designer",
+    "en": "Level Designer & Assistant Game Designer"
   },
   "summary": {
-    "fr": "Travaux confidentiels de game design, level design, documentation et prototypage sur des projets non publics ou interrompus, présentés de façon synthétique pour respecter le cadre de confidentialité.",
-    "en": "Confidential game design, level design, documentation and prototyping work on non-public or interrupted projects, presented in a concise format to respect confidentiality."
+    "fr": "Chez UMANIMATION, j’ai travaillé sur le rythme des séquences, du premier prototype à l’intégration en jeu.",
+    "en": "At UMANIMATION, I worked on the pacing of gameplay sequences, from early prototypes to implementation."
   },
   "tags": {
     "fr": [
@@ -30,7 +30,7 @@
     "fr": [
       {
         "label": "Rôle",
-        "value": "Game & Level Design"
+        "value": "Level Designer et Assistant Game Designer"
       },
       {
         "label": "Type",
@@ -48,7 +48,7 @@
     "en": [
       {
         "label": "Role",
-        "value": "Game & Level Design"
+        "value": "Level Designer & Assistant Game Designer"
       },
       {
         "label": "Type",
@@ -65,10 +65,7 @@
     ]
   },
   "projectInfo": {
-    "developer": {
-      "fr": "UMANIMATION / projets non publics",
-      "en": "UMANIMATION / non-public projects"
-    },
+    "developer": "UMANIMATION",
     "publisher": {
       "fr": "Non public / annulé",
       "en": "Non-public / cancelled"
@@ -86,8 +83,8 @@
       "en": "Unreleased"
     },
     "role": {
-      "fr": "Game & Level Design",
-      "en": "Game & Level Design"
+      "fr": "Level Designer et Assistant Game Designer",
+      "en": "Level Designer & Assistant Game Designer"
     },
     "engine": {
       "fr": "Selon projet / prototype",
@@ -98,32 +95,24 @@
       "en": "Prototype, adventure, exploration, design sequences"
     },
     "description": {
-      "fr": "Travaux de game design, level design, documentation et prototypage sur des projets non publics ou interrompus. La présentation publique reste volontairement synthétique, mais certains éléments peuvent être détaillés dans un cadre professionnel.",
-      "en": "Game design, level design, documentation and prototyping work on non-public or interrupted projects. The public presentation remains intentionally concise, but selected elements can be discussed in a professional setting."
+      "fr": "Le projet reste confidentiel. Je peux parler de la manière dont je prépare un prototype et documente les séquences de jeu.",
+      "en": "The project is confidential. I can discuss how I approach prototyping and document gameplay sequences."
     }
   },
   "overview": {
-    "fr": [
-      "Cette section regroupe des travaux que je ne peux pas montrer aussi librement que mes projets publics. L’objectif est de présenter le type de responsabilités que j’ai eues sans exposer d’assets, documents ou détails confidentiels.",
-      "En entretien, je peux détailler certains éléments de méthode lorsque le cadre professionnel le permet : intentions de design, structure de séquences, documentation, rythme, navigation, contraintes de parcours et itérations."
-    ],
-    "en": [
-      "This section gathers work I cannot show as freely as public projects. The goal is to present the type of responsibilities I had without exposing confidential assets, documents or details.",
-      "In interviews, I can discuss selected methods when the professional context allows it: design intentions, sequence structure, documentation, pacing, navigation, pathing constraints and iterations."
-    ]
+    "fr": "Le projet reste confidentiel. Je peux parler de la manière dont je prépare un prototype et documente les séquences de jeu.",
+    "en": "The project is confidential. I can discuss how I approach prototyping and document gameplay sequences."
   },
   "contribution": {
     "fr": [
-      "Game design et level design sur des prototypes ou projets interrompus.",
-      "Documentation de systèmes, intentions, séquences et besoins de production.",
-      "Travail sur le rythme, la navigation, les contraintes de parcours et les boucles d’itération.",
-      "Présentation volontairement synthétique en public, détaillable en entretien si le cadre de confidentialité le permet."
+      "J’ai conçu des zones en partant de ce que le joueur devait comprendre à chaque étape.",
+      "J’ai prototypé les déplacements et ajusté le rythme des séquences au fil des essais.",
+      "J’ai documenté les intentions de design et les contraintes de navigation pour l’intégration."
     ],
     "en": [
-      "Game design and level design on prototypes or interrupted projects.",
-      "Documentation of systems, intentions, sequences and production needs.",
-      "Work on pacing, navigation, pathing constraints and iteration loops.",
-      "Intentionally concise public presentation, with more detail possible in interviews when confidentiality allows it."
+      "I designed areas around what players needed to understand at each step.",
+      "I prototyped movement and adjusted the pacing of sequences as we tested them.",
+      "I documented the design intent and navigation constraints for implementation."
     ]
   },
   "images": {
@@ -134,5 +123,9 @@
       "assets/projects/ltag-ltdc-03.png"
     ]
   },
-  "links": []
+  "links": [],
+  "lead": {
+    "fr": "Après Dordogne, je suis passé de la QA au design chez UMANIMATION. Cette fois, quand un déplacement posait problème, c’était à moi de reprendre le parcours et de le faire rejouer.",
+    "en": "After Dordogne I moved from QA to design at UMANIMATION. This time, when a movement problem cropped up, it was my turn to rework the route and get it back in front of players."
+  }
 }

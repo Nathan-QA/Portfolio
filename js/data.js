@@ -11,14 +11,16 @@ export async function loadContent() {
   const results = await Promise.allSettled([
     ...manifest.projects.map(file => read('content/' + file)),
     ...manifest.cases.map(file => read('content/' + file)),
-    read('content/skills.json')
+    read('content/skills.json'),
+    read('content/' + manifest.posts)
   ]);
   const count = manifest.projects.length;
   const values = results.map(result => result.value);
   return {
     projects: values.slice(0, count).filter(Boolean),
-    cases: values.slice(count, -1).filter(Boolean),
-    skills: values.at(-1) || {},
+    cases: values.slice(count, -2).filter(Boolean),
+    skills: values.at(-2) || [],
+    posts: values.at(-1) || [],
     incomplete: results.some(result => result.status === 'rejected')
   };
 }

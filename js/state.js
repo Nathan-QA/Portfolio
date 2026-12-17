@@ -2,6 +2,8 @@ export const state = {
   lang: 'fr',
   projects: [],
   cases: [],
-  skills: {},
+  skills: [],
+  posts: [],
+  skill: 'production',
   incomplete: false
 };

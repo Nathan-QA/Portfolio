@@ -1,7 +1,11 @@
 // Old #project=, #case= and combined links must still resolve on a fresh visit.
-export function route(hash, projects, cases) {
+export function route(hash, projects, cases, posts = []) {
   const key = hash.slice(1);
   const params = new URLSearchParams(key);
+  if (params.has('post')) {
+    const post = posts.find(p => p.id === params.get('post'));
+    return post ? {post, anchor:'top'} : {missing:true, anchor:'main'};
+  }
   const caseId = params.get('case') || params.get('kase');
   const study = cases.find(c => c.id === caseId);
   const id = study?.projects[0] || params.get('project');
@@ -43,9 +47,10 @@ export function startRouter(render) {
     }
     save();
     const hash = link.hash;
+    const card = link.closest('.project, .entry');
     const from = document.getElementById('hero-banner').hidden ? history.state?.from :
-      (link.closest('.project') ? {y:scrollY, card:link.id} : null);
-    const back = link.hasAttribute('data-return') && from;
+      (card ? {y:scrollY, card:card.id, list:card.closest('section').id} : null);
+    const back = link.hasAttribute('data-return') && hash === '#' + from?.list;
     const state = back ? {y:from.y, card:from.card} : {from};
     if (hash !== lastHash) history.pushState(state, '', hash);
     else history.replaceState(state, '');

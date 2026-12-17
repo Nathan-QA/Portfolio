@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Nathan Tandille, Level Designer avec background QA et production. Portfolio de projets, case studies, coordination, outils, playtests et livraison." />
+  <meta name="description" content="Je suis Nathan Tandille, Associate Producer sur PYLA chez Pepin Kojo. Je raconte comment la QA de Dordogne et le level design de Distant Shore ont changé ma façon de produire des jeux." />
   <meta name="theme-color" content="#fff4e5" />
   <link rel="canonical" href="https://www.nathantandille.com/" />
-  <title>Nathan Tandille - Level Designer</title>
+  <title>Nathan Tandille · Associate Producer | Game Design & QA</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Nathan Tandille Portfolio" />
-  <meta property="og:title" content="Nathan Tandille - Level Designer" />
-  <meta property="og:description" content="Portfolio Level Design avec background QA et production : projets, case studies, coordination, outils, playtests et livraison." />
+  <meta property="og:title" content="Nathan Tandille · Associate Producer | Game Design & QA" />
+  <meta property="og:description" content="Je suis Nathan Tandille, Associate Producer sur PYLA chez Pepin Kojo. Je raconte comment la QA de Dordogne et le level design de Distant Shore ont changé ma façon de produire des jeux." />
   <meta property="og:image" content="https://www.nathantandille.com/assets/bannerD.png" />
   <meta property="og:url" content="https://www.nathantandille.com/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Nathan Tandille - Level Designer" />
-  <meta name="twitter:description" content="Level Designer avec background QA et production : projets, outils, playtests et coordination." />
+  <meta name="twitter:title" content="Nathan Tandille · Associate Producer | Game Design & QA" />
+  <meta name="twitter:description" content="Je suis Nathan Tandille, Associate Producer sur PYLA chez Pepin Kojo. Je raconte comment la QA de Dordogne et le level design de Distant Shore ont changé ma façon de produire des jeux." />
   <meta name="twitter:image" content="https://www.nathantandille.com/assets/bannerD.png" />
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -35,7 +35,7 @@
         matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       doc.lang = lang === 'fr' || lang === 'en' ? lang :
         navigator.language?.startsWith('fr') ? 'fr' : 'en';
-      if (/(?:^#|&)(project|case|kase)=/.test(location.hash)) doc.dataset.detail = 'loading';
+      if (/(?:^#|&)(project|case|kase|post)=/.test(location.hash)) doc.dataset.detail = 'loading';
     })();
   </script>
   <link rel="stylesheet" href="style.css">
@@ -49,7 +49,8 @@
     <div id="leafLayer" aria-hidden="true"></div>
     <div class="signature">
       <h1 id="name">Nathan Tandille</h1>
-      <p>Level Designer</p>
+      <p data-text="headline">Associate Producer sur PYLA</p>
+      <span class="background" data-text="background">Game design, level design et QA</span>
       <a class="discover" href="#projects"><span data-text="discover">Voir mes projets</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg>
       </a>
@@ -59,10 +60,12 @@
     <div class="wrap bar">
       <a href="#home" class="brand">
         <img src="assets/PP.webp" width="50" height="50" alt="">
-        <span>Nathan Tandille<small>Level Designer</small></span>
+        <span>Nathan Tandille<small>Associate Producer</small></span>
       </a>
       <nav id="nav">
         <a href="#projects" data-text="projects">Projets</a>
+        <a href="#journal" data-text="journal">Carnet</a>
+        <a href="#skills" data-text="expertise">Compétences</a>
         <a href="#about" data-text="about">Parcours</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -96,7 +99,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Nathan Tandille",
-    "jobTitle": "Level Designer / QA Producer / Producer",
+    "jobTitle": "Associate Producer",
+    "worksFor": {"@type": "Organization", "name": "Pepin Kojo"},
     "url": "https://www.nathantandille.com/",
     "image": "https://www.nathantandille.com/assets/PP.png",
     "email": "mailto:tandille.nathan@gmail.com",
@@ -110,9 +114,12 @@
       "https://www.mobygames.com/person/1375320/nathan-tandille/"
     ],
     "knowsAbout": [
-      "Level Design",
-      "Game QA",
       "Game Production",
+      "Level Design",
+      "Game Design",
+      "Game QA",
+      "ClickUp",
+      "C#",
       "Unity",
       "Playtesting",
       "Narrative games",

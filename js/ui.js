@@ -6,7 +6,8 @@ import { CONFIG } from './config.js';
 
 export function initScene() {
   const banner = byId('hero-banner');
-  const tree = banner.querySelector('.right');
+  const curtain = byId('curtain');
+  const tree = curtain.querySelector('.right');
   const layer = byId('leafLayer');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const { followHz, wobbleGain, wobbleDecay, wobbleFreq, scaleDelta, darkDelta } = CONFIG.CURTAIN;
@@ -135,6 +136,10 @@ export function initScene() {
   }
   let sampled = false;
   function refresh() {
+    // Layer the moving tree between the bar's background and its controls.
+    // In reduced motion mode it stays anchored to the painting.
+    const host = motion.matches || !active ? banner : byId('header');
+    if (curtain.parentNode !== host) host.prepend(curtain);
     if (active && !motion.matches && !sampled) { sampled = true; sampleTree(); }
     update(true);
   }
@@ -187,4 +192,84 @@ export function initGallery(t) {
     if (Math.abs(dx) > 48) show(dx < 0 ? 1 : -1);
   });
   dialog.addEventListener('close', () => { frame.removeAttribute('src'); images = []; });
+}
+
+// Resolve the same formats as the original portfolio, including local trailers.
+export function videoSource(value, autoplay) {
+  if (/\.(mp4|webm|mov)(?:\?|$)/i.test(value)) return {type:'video',src:value};
+  let id = value;
+  if (value.includes('/')) {
+    const url = new URL(value, 'https://www.youtube.com/');
+    if (url.hostname === 'youtu.be') id = url.pathname.slice(1);
+    else if (/(^|\.)youtube(-nocookie)?\.com$/i.test(url.hostname)) {
+      id = url.searchParams.get('v') || url.pathname.split('/').pop();
+    } else return null;
+  }
+  if (!/^[\w-]{11}$/.test(id)) return null;
+  const query = new URLSearchParams({rel:0, playsinline:1, autoplay:+autoplay, mute:+autoplay});
+  return {type:'iframe',src:`https://www.youtube-nocookie.com/embed/${id}?${query}`};
+}
+
+export function initTrailers(main) {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const hover = matchMedia('(hover: hover) and (pointer: fine)');
+  let upcoming, active, timer, observer;
+
+  function mount(box, value, preview) {
+    const source = videoSource(value, !reduced.matches);
+    if (!source || (location.protocol === 'file:' && source.type === 'iframe')) return;
+    const player = document.createElement(source.type);
+    if (source.type === 'iframe') {
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      player.allowFullscreen = true;
+      player.title = box.dataset.title || '';
+    } else {
+      player.playsInline = true;
+      player.autoplay = player.muted = !reduced.matches;
+      player.controls = !preview;
+      player.loop = preview;
+    }
+    if (preview) {
+      player.tabIndex = -1;
+      player.setAttribute('aria-hidden','true');
+    }
+    player.src = source.src;
+    box.append(player);
+    return player;
+  }
+
+  function cancel() {
+    clearTimeout(timer);
+    active?.remove();
+    active = upcoming = null;
+  }
+  main.addEventListener('pointerover', event => {
+    if (!hover.matches || reduced.matches || event.pointerType === 'touch') return;
+    const box = event.target.closest('.project')?.querySelector('[data-preview]');
+    if (!box || box === upcoming) return;
+    cancel();
+    upcoming = box;
+    timer = setTimeout(() => { active = mount(box, box.dataset.preview, true); }, 240);
+  });
+  main.addEventListener('pointerout', event => {
+    const link = event.target.closest('.project');
+    if (link && !link.contains(event.relatedTarget)) cancel();
+  });
+  reduced.addEventListener('change',cancel);
+  document.addEventListener('visibilitychange',cancel);
+
+  // A deep link into a chapter must not start a hidden video.
+  return () => {
+    cancel();
+    observer?.disconnect();
+    const box = main.querySelector('[data-trailer]');
+    if (!box) return;
+    observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting || !box.isConnected) return;
+      observer.disconnect();
+      mount(box,box.dataset.trailer,false);
+    }, {threshold:0.15});
+    observer.observe(box);
+  };
 }

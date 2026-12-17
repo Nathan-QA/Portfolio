@@ -9,12 +9,12 @@ export function initHeader() {
   const items = [...nav.querySelectorAll('a')];
   let selected;
   function activeSection() {
-    const current = ['contact','about','projects'].find(id => {
+    const current = ['contact','about','skills','journal','projects'].find(id => {
       const section = byId(id);
       if (!section) return false;
       if (id === 'contact' && scrollY + innerHeight >= document.documentElement.scrollHeight - 3) return true;
       return section.getBoundingClientRect().top <= bar.offsetHeight + innerHeight * .2;
-    }) || (byId('hero-banner').hidden ? 'projects' : '');
+    }) || (byId('post') ? 'journal' : byId('hero-banner').hidden ? 'projects' : '');
     if (selected === current) return;
     selected = current;
     for (const link of items) {

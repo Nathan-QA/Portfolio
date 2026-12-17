@@ -9,8 +9,8 @@
     "en": "QA Producer"
   },
   "summary": {
-    "fr": "QA Producer sur une production livrée : gestion de la boucle QA complète, de la préparation des builds au pilotage Huwiz, puis du triage des retours au suivi des fixes, régressions, TRC et soumissions plateformes.",
-    "en": "QA Producer on a shipped production: full QA loop management, from build preparation to Huwiz coordination, then from report triage to fix follow-up, regressions, TRC and platform submissions."
+    "fr": "Du stage en QA à la sortie du jeu, j’ai suivi plus de 1 500 retours et développé des outils en C# qui nous ont fait gagner environ dix heures par semaine.",
+    "en": "From QA intern to QA Producer, I tracked over 1,500 reports and wrote C# tools that saved us roughly ten hours a week."
   },
   "tags": {
     "fr": [
@@ -91,31 +91,21 @@
     }
   },
   "overview": {
-    "fr": [
-      "Dordogne m’a donné une expérience complète de production jusqu’à la sortie. Mon rôle était de tenir la boucle QA entre les builds internes, le prestataire Huwiz, les tickets, les priorités, les équipes de développement, les retours constructeurs et la livraison multiplateforme.",
-      "Je ne traitais pas les retours comme une simple liste de bugs. Chaque sujet devait être qualifié, relié à une build, assigné, priorisé, suivi jusqu’au fix, puis vérifié en régression lorsque nécessaire."
-    ],
-    "en": [
-      "Dordogne gave me full production experience through release. My role was to maintain the QA loop between internal builds, the Huwiz provider, tickets, priorities, development teams, first-party feedback and multiplatform shipping.",
-      "I did not treat feedback as a simple bug list. Each issue had to be qualified, tied to a build, assigned, prioritized, followed through fix and regression-checked when needed."
-    ]
+    "fr": "Aventure narrative en aquarelle où Mimi revient dans la maison familiale et explore ses souvenirs d’enfance à travers objets, paysages, sensations et moments de vie.",
+    "en": "Watercolor narrative adventure where Mimi returns to her family home and explores childhood memories through objects, landscapes, sensations and life moments."
   },
   "contribution": {
     "fr": [
-      "Pilotage de la QA interne et externe avec Huwiz pendant environ 6 mois.",
-      "Suivi de plus de 1500 retours et tickets : qualification, priorisation, assignation, deadlines et statuts.",
-      "Préparation des builds QA, plans de test, patch notes, known issues et reporting exploitable par l’équipe.",
-      "Suivi des fixes, régressions, validations et risques critiques jusqu’à la livraison.",
-      "Développement d’outils QA en C# pour automatiser des vérifications et réduire la première analyse.",
-      "Suivi des soumissions constructeurs, TRC, plateformes et support de 14 langues."
+      "Pendant six mois, j’ai organisé les tests externes avec Huwiz, préparé les versions à tester et défini les priorités avec le studio.",
+      "J’ai suivi plus de 1 500 retours, de la reproduction du problème à la vérification de la correction, avec 23 personnes réparties dans cinq pôles.",
+      "J’ai développé des outils en C# pour automatiser des contrôles récurrents. J’estime le gain à dix heures par semaine sur la première analyse.",
+      "J’ai suivi la certification et les retours des constructeurs avec Focus Entertainment, en tenant compte des contraintes de localisation dans 14 langues."
     ],
     "en": [
-      "Internal and external QA coordination with Huwiz over about 6 months.",
-      "Tracking of 1500+ reports and tickets: qualification, prioritization, assignment, deadlines and statuses.",
-      "QA build preparation, test plans, patch notes, known issues and team-readable reporting.",
-      "Fix follow-up, regressions, validation and critical risk tracking through shipping.",
-      "C# QA tools to automate checks and reduce first-analysis time.",
-      "First-party submissions, TRC, platform and 14-language support follow-up."
+      "For six months I coordinated external testing with Huwiz, prepared builds and set test priorities with the studio.",
+      "I tracked over 1,500 reports from reproduction to verification, working with 23 people across five disciplines.",
+      "I wrote C# tools to automate recurring checks. I estimate we saved ten hours a week on initial analysis.",
+      "I worked with Focus Entertainment on certification and platform feedback, factoring in localisation across 14 languages."
     ]
   },
   "caseStudy": "dordogne-feedback-loop",
@@ -158,5 +148,9 @@
       },
       "url": "https://www.mobygames.com/person/1375320/nathan-tandille/"
     }
-  ]
+  ],
+  "lead": {
+    "fr": "J’ai commencé chez UMANIMATION comme stagiaire QA. Je suis ensuite devenu QA Manager, puis QA Producer. Sur Dordogne, je devais pouvoir dire à l’équipe ce qui bloquait la sortie et dans quelle version on pouvait vérifier la correction.",
+    "en": "I joined UMANIMATION as a QA intern, then became QA Manager and eventually QA Producer. On Dordogne, the team needed me to pinpoint what could hold up release and which build we could use to verify a fix."
+  }
 }
