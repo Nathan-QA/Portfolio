@@ -13,7 +13,9 @@ export function initScene() {
   const { followHz, wobbleGain, wobbleDecay, wobbleFreq, scaleDelta, darkDelta } = CONFIG.CURTAIN;
   const leaves = [];
   let samples = [];
-  let size, height, range, small;
+  let size, height, width, small;
+  const touch = matchMedia('(pointer: coarse)');
+  const paused = () => !active || document.hidden || byId('detail').open || byId('gallery').open;
   let frame = 0, last = 0, lastY = 0, nextSpawn = 0, budget = 0;
   let progress = 0, target = 0, wobble = 0, wind = -30, gust = -30;
   let active = false;
@@ -60,7 +62,7 @@ export function initScene() {
 
   function drawTree(t) {
     const x = (size + Math.max(64, innerWidth * .1)) * t;
-    const y = innerHeight * .11 * t;
+    const y = height * (small ? .22 : .15) * t;
     tree.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${1 - t * scaleDelta})`;
     tree.style.setProperty('--brightness', 1 - t * darkDelta);
   }
@@ -108,24 +110,24 @@ export function initScene() {
     layer.replaceChildren();
   }
   function update(reset = false) {
-    if (!active || document.hidden) { stop(); return; }
+    if (paused()) { stop(); return; }
     if (reset) {
       size = tree.offsetWidth;
-      small = innerWidth < 760;
-      height = banner.offsetHeight;
-      range = Math.max(1, height * 1.08);
+      width = innerWidth;
+      small = width <= 760 || touch.matches;
+      height = Math.max(1,banner.offsetHeight);
     }
     const y = Math.max(0, scrollY);
-    if (!reset && (motion.matches || (y >= range && progress === 1 && target === 1))) return;
-    const t = motion.matches ? 0 : clamp(y / range);
+    if (!reset && (motion.matches || (y >= height - 1 && progress === 1 && target === 1))) return;
+    const t = motion.matches ? 0 : y >= height - 1 ? 1 : clamp(y / height);
     const next = t * t * t * (t * (t * 6 - 15) + 10);
-    if (reset || motion.matches || y > range * 1.6) {
+    if (reset || motion.matches || y > height * 1.6) {
       stop();
       progress = next;
       drawTree(progress);
     } else {
       wobble = Math.min(.035, wobble + Math.abs(target - next) * wobbleGain * (1 - next));
-      if (y < range) budget = Math.min(small ? 5 : 20, budget + Math.abs(y - lastY) * (small ? .025 : .1));
+      if (y < height) budget = Math.min(small ? 5 : 20, budget + Math.abs(y - lastY) * (small ? .025 : .1));
     }
     target = next;
     lastY = y;
@@ -144,7 +146,15 @@ export function initScene() {
     update(true);
   }
   addEventListener('scroll', () => { if (active) update(); }, {passive: true});
-  addEventListener('resize', refresh, {passive: true});
+  // The address bar changes the viewport height as the user scrolls.
+  // Leave the spring and existing leaves alone when the painting hasn't moved.
+  addEventListener('resize', () => {
+    if (active && (innerWidth !== width || tree.offsetWidth !== size || banner.offsetHeight !== height)) refresh();
+  }, {passive:true});
+  const modals = new MutationObserver(() => {
+    if (active) update(true);
+  });
+  for (const id of ['detail','gallery']) modals.observe(byId(id), {attributeFilter:['open']});
   document.addEventListener('visibilitychange', refresh);
   motion.addEventListener('change', refresh);
   return show => {
@@ -161,12 +171,15 @@ export function initGallery(t) {
   function show(step) {
     index = (index + step + images.length) % images.length;
     const img = images[index];
-    frame.src = img.src;
+    if (step) {
+      const photo = [...document.querySelectorAll('[data-zoom]')].indexOf(img.closest('button'));
+      history.replaceState({...history.state,photo}, '');
+    }
+    frame.src = img.currentSrc || img.src;
     frame.alt = img.alt;
     byId('counter').textContent = `${index + 1} / ${images.length}`;
   }
-  document.addEventListener('click', event => {
-    const button = event.target.closest('[data-zoom]');
+  function showPhoto(button) {
     if (!button) return;
     const group = button.closest('.lead') ? button.closest('article').querySelector('.media [data-gallery]') : button.closest('[data-gallery]');
     images = [...group.querySelectorAll('[data-zoom] img')];
@@ -178,20 +191,37 @@ export function initGallery(t) {
     dialog.setAttribute('aria-label', t('gallery'));
     show(0);
     dialog.showModal();
-  });
+  }
   byId('prev').onclick = () => show(-1);
   byId('next').onclick = () => show(1);
-  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener('keydown', e => {
     if (e.key === 'ArrowLeft') show(-1);
     if (e.key === 'ArrowRight') show(1);
   });
-  frame.addEventListener('touchstart', e => { start = e.touches[0].clientX; }, {passive:true});
-  frame.addEventListener('touchend', e => {
-    const dx = e.changedTouches[0].clientX - start;
-    if (Math.abs(dx) > 48) show(dx < 0 ? 1 : -1);
+  // Don't turn vertical scrolling or a two-finger pinch into a slide change.
+  const unzoomed = () => !window.visualViewport || visualViewport.scale <= 1.01;
+  dialog.addEventListener('touchstart', event => {
+    const finger = event.touches[0];
+    start = event.touches.length === 1 && event.target === frame && unzoomed()
+      ? {id:finger.identifier, x:finger.clientX, y:finger.clientY} : null;
+  }, {passive:true});
+  dialog.addEventListener('touchcancel', () => { start = null; }, {passive:true});
+  dialog.addEventListener('touchend', event => {
+    const point = start;
+    start = null;
+    const finger = event.changedTouches[0];
+    if (!point || event.touches.length || point.id !== finger.identifier || !unzoomed() || images.length < 2) return;
+    const dx = finger.clientX - point.x;
+    const dy = finger.clientY - point.y;
+    if (Math.abs(dx) > Math.max(48, Math.abs(dy) * 1.3)) show(dx < 0 ? 1 : -1);
+  }, {passive:true});
+  dialog.addEventListener('close', () => {
+    if (dialog.open) return;
+    frame.removeAttribute('src');
+    start = null;
+    images = [];
   });
-  dialog.addEventListener('close', () => { frame.removeAttribute('src'); images = []; });
+  return showPhoto;
 }
 
 // Resolve the same formats as the original portfolio, including local trailers.
@@ -266,7 +296,7 @@ export function initTrailers(main) {
     const box = main.querySelector('[data-trailer]');
     if (!box) return;
     observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting || !box.isConnected) return;
+      if (!entry.isIntersecting || entry.intersectionRatio < .15 || !box.isConnected) return;
       observer.disconnect();
       mount(box,box.dataset.trailer,false);
     }, {threshold:0.15});

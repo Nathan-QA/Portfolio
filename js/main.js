@@ -5,7 +5,7 @@ import { loadContent } from './data.js';
 import { initHeader } from './header.js';
 import { initScene, initGallery, initTrailers } from './ui.js';
 import { t, local, home, footer, project, post } from './render.js';
-import { route, startRouter } from './router.js';
+import { route, startRouter, restorePosition } from './router.js';
 
 const root = document.documentElement;
 state.lang = root.lang;
@@ -33,29 +33,11 @@ byId('theme').onclick = () => {
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
   if (!safeGet(THEME_KEY)) setTheme(event.matches ? 'dark' : 'light');
 });
-// Paragraphs and figures are paired across translations. A pixel offset alone
-// drifts over the length of an article, especially on narrow screens.
-function readingAnchor() {
-  const blocks = () => [...document.querySelectorAll('.story section > *')];
-  const top = () => dialog.open ? pane.getBoundingClientRect().top : byId('header').offsetHeight;
-  const before = blocks();
-  const edge = top();
-  const index = before.findIndex(el => el.getBoundingClientRect().bottom > edge);
-  if (index < 0) return;
-  const offset = before[index].getBoundingClientRect().top - edge;
-  if (offset > 90) return;
-  return () => {
-    const item = blocks()[index];
-    if (item) (dialog.open ? pane : window).scrollBy(0,item.getBoundingClientRect().top - top() - offset);
-  };
-}
 byId('lang').onclick = () => {
-  const resumeReading = readingAnchor();
   state.lang = root.lang = state.lang === 'fr' ? 'en' : 'fr';
   safeSet(LANG_KEY,state.lang);
   updateHeader();
   refresh?.();
-  resumeReading?.();
 };
 
 function warning() {
@@ -80,7 +62,6 @@ function render(hash, restore, clicked) {
   const changed = current !== view || overlay !== dialog.open;
   const translated = language !== state.lang;
   const underlying = overlay ? 'home' : view;
-  if (byId('gallery').open) byId('gallery').close();
   if (!overlay && dialog.open) {
     dialog.close();
     pane.replaceChildren();
@@ -120,8 +101,7 @@ function render(hash, restore, clicked) {
   if (target?.classList.contains('chapter') && !restore?.opened) target.open = true;
   const surface = overlay ? pane : window;
   if (restore && Number.isFinite(restore.y)) {
-    surface.scrollTo(0,restore.y);
-    if (restore.card && !overlay) byId(restore.card)?.focus({preventScroll:true});
+    restorePosition(restore,host);
   } else {
     const behavior = clicked && !changed && !reduced.matches ? 'smooth' : 'instant';
     if (r.anchor === 'top' || !target) surface.scrollTo({top:0,behavior});
@@ -171,7 +151,7 @@ document.addEventListener('click', event => {
   if (button.hasAttribute('data-retry')) location.reload();
 });
 
-initGallery(t);
+const showPhoto = initGallery(t);
 async function boot() {
   try {
     Object.assign(state, await loadContent());
@@ -179,6 +159,6 @@ async function boot() {
     console.error(error);
     state.incomplete = true;
   }
-  refresh = startRouter(render);
+  refresh = startRouter(render, showPhoto);
 }
 boot();

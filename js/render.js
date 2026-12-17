@@ -17,6 +17,17 @@ const image = p => highlights[p.id]?.image || p.images.cover;
 const trailer = p => p.trailer || linkedCase(p)?.media?.trailer;
 const linkedCase = p => state.cases.find(c => c.projects.includes(p.id));
 
+// Use compact derivatives on phones and as a fallback without AVIF support.
+function artwork(path, alt = '') {
+  const img = src => `<img src="${esc(src)}" alt="${alt}" loading="lazy" decoding="async">`;
+  if (!/^assets\/projects\/(pyla-concept-[\w-]+\.avif|ltag-ltdc-0[123]\.png)$/.test(path)) return img(path);
+  const type = path.endsWith('.avif') ? 'image/avif' : 'image/png';
+  return `<picture>
+    <source media="(min-width:981px)" type="${type}" srcset="${esc(path)}">
+    ${img(path.replace(/\.[^.]+$/,'.webp'))}
+  </picture>`;
+}
+
 function preview(p, lead) {
   return `<a class="project ${lead ? 'featured' : ''}" href="${href(p)}" id="card-${esc(p.id)}">
     <div class="art" ${trailer(p) ? `data-preview="${esc(trailer(p))}"` : ''}><img src="${esc(image(p))}" alt="" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'}></div>
@@ -69,7 +80,7 @@ function skills() {
     <div class="disciplines" role="group" aria-label="${t('skills')}">
       ${state.skills.map(s => `<button type="button" data-skill="${s.id}" aria-controls="panel-${s.id}"
           aria-pressed="${s === selected}">
-        <img src="${esc(s.image)}" alt="" loading="lazy">
+        ${artwork(s.image)}
         <span>${text(s.name)}</span>
       </button>`).join('')}
     </div>
@@ -85,7 +96,7 @@ function readTime(a) {
 function entry(item) {
   const a = local(item);
   return `<a class="entry" id="entry-${esc(item.id)}" href="${postHref(item)}">
-    <div class="art"><img src="${esc(item.image)}" loading="lazy" alt=""></div>
+    <div class="art">${artwork(item.image)}</div>
     <div>
       <span class="eyebrow">${text(a.category)} · ${readTime(a)}</span>
       <h3>${text(a.title)}</h3>
@@ -223,7 +234,7 @@ function photos(items, title, caption = '') {
   return `<figure data-gallery>
     <div class="photos ${images.length > 3 ? 'strip' : ''}">
     ${images.map((img,i) => `<button type="button" data-zoom aria-label="${t('image')} · ${text(title)} · ${i+1}">
-      <img src="${esc(img.src || img)}" alt="${text(img.alt || title)} · ${i+1}" loading="lazy" decoding="async">
+      ${artwork(img.src || img, text(img.alt || title) + ' · ' + (i+1))}
     </button>`).join('')}
     </div>
     ${caption ? `<figcaption>${text(caption)}</figcaption>` : ''}

@@ -41,6 +41,7 @@ ul {padding-left:1.3em; margin:16px 0}
 li+li {margin-top:.5em}
 li::marker {color:var(--accent)}
 img {display:block; max-width:100%}
+picture {display:contents}
 .wrap {width:min(1180px,90%); margin-inline:auto}
 .links, .actions, .address, .end, .crumbs, .reader-head, #footer {
   display:flex; align-items:center; gap:12px 20px; flex-wrap:wrap;
@@ -288,7 +289,7 @@ dialog {width:fit-content; max-width:96vw; max-height:96svh; border:0; padding:0
   display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line);
   padding:12px clamp(18px,3vw,42px); flex:none;
 }
-.detail-tools .button {gap:6px}
+.detail-tools .button {gap:6px; white-space:nowrap}
 .detail-tools button {flex:none}
 .detail-tools strong {flex:1; white-space:nowrap; text-overflow:ellipsis; overflow:hidden}
 .detail-tools [data-dismiss] span:last-child {font-size:1.35rem; line-height:1}
@@ -349,14 +350,14 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
   .signature p {font-size:1.14rem}
   .discover {font-size:.88rem; padding:10px 14px; gap:8px; margin-top:18px}
   #detail {width:100%; height:100dvh; border-radius:0}
-  .detail-tools {gap:6px; padding:8px 12px}
+  .detail-tools {gap:4px; padding:calc(8px + env(safe-area-inset-top)) 10px 8px}
   .detail-tools strong {display:none}
   .detail-tools .button {padding-inline:10px; font-size:.86rem}
   .detail-tools .actions {display:flex; gap:0; flex-wrap:nowrap; margin-left:auto}
-  .detail-tools .actions button {width:40px}
+  .detail-tools .actions button {width:44px}
   .detail-tools [data-previous] span:nth-child(2) {display:none}
-  .detail-tools [data-previous] {font-size:1.1rem; min-width:40px}
-  #detail-body {scrollbar-gutter:auto}
+  .detail-tools [data-previous] {font-size:1.1rem; min-width:44px}
+  #detail-body {scrollbar-gutter:auto; padding-bottom:env(safe-area-inset-bottom)}
   .bar {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 6px; padding:7px 0 0}
   .brand {font-size:.95rem; letter-spacing:-.025em}
   .brand small {font-size:.77rem}
@@ -393,7 +394,7 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
   #recommendations h2 {font-size:clamp(1.45rem,7.1vw,2.4rem)}
   #recommendations .eyebrow {font-size:.72rem}
   .example dl>div {grid-template-columns:1fr; gap:4px}
-  .contents a {line-height:1.4; padding-block:9px}
+  .contents a {line-height:1.4; padding-block:11px}
   .story .byline {font-size:.86rem}
   .timeline {padding-left:6px}
   .crumbs {padding:14px 0 22px; font-size:.88rem; gap:8px}
@@ -410,7 +411,7 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
 }
 @media (max-width:480px) {
   #hero-banner,#curtain {--tree:57vw}
-  .right {top:4%}
+  .right {top:calc(var(--height) * .08)}
   .landscape {background-position:24% center}
   .signature {align-content:center; padding-top:12%; background-size:169% 100%!important}
   .brand img {width:35px; height:35px}
@@ -421,11 +422,50 @@ dialog::backdrop {background:rgba(13,11,10,.89); backdrop-filter:blur(8px)}
 }
 @media (max-width:375px) {
   .brand img {display:none}
-  .detail-tools [data-dismiss] span:first-child {position:absolute; clip-path:inset(50%); width:1px; height:1px}
-  .detail-tools [data-dismiss] {min-width:42px}
+  .detail-tools [data-dismiss] span:first-child {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  .detail-tools [data-dismiss] {min-width:44px}
   .detail-tools .button {padding-inline:6px; font-size:.81rem}
   .detail-tools {padding-inline:6px; gap:4px}
   .brand {font-size:.86rem}
+}
+/* Leave room for navigation in landscape, even on shorter phones. */
+@media (orientation:landscape) and (max-height:500px) and (max-width:1024px) {
+  #hero-banner,#curtain {
+    --height:clamp(196px,calc(100svh - var(--header)),390px);
+    --tree:min(44vw,var(--height));
+  }
+  .right {top:calc((var(--height) - var(--tree)) / 2)}
+  .signature {padding-top:0}
+  .signature h1 {font-size:clamp(1.7rem,5vw,2.7rem)}
+  .signature p {font-size:1.12rem}
+  .discover {margin-top:12px; padding:9px 16px}
+  #detail {width:100%; height:100dvh; border-radius:0}
+  .detail-tools {padding:4px 12px; gap:6px}
+  .detail-tools .button {padding-inline:10px}
+  #detail-body {scrollbar-gutter:auto}
+  #detail-body>article {padding-top:16px}
+  #gallery[open] {
+    display:grid; place-items:center; width:100%; height:100dvh;
+    max-width:none; max-height:none; padding:0; background:#100e0d; color:#fff; border-radius:0;
+  }
+  #frame {max-height:100dvh}
+  .gallery-bar,.gallery-nav {position:absolute; inset:0 10px auto; pointer-events:none; z-index:1}
+  .gallery-nav {top:50%; transform:translateY(-50%)}
+  #counter,#gallery .button {background:rgba(16,14,13,.83); color:#fff; border-color:#fff4}
+  #counter {border-radius:8px; padding:4px 10px}
+  #gallery .button {pointer-events:auto}
+  .gallery-nav .button {font-size:0; width:44px; padding:0}
+  .gallery-nav .button::before {content:'←'; font-size:1.25rem}
+  .gallery-nav #next::before {content:'→'}
+}
+@media (orientation:landscape) and (max-height:500px) and (min-width:560px) and (max-width:1024px) {
+  .bar {display:flex; align-items:center; padding:5px 0; gap:10px; width:95%}
+  .brand {flex:none}
+  .brand img {display:block; width:36px; height:36px}
+  .brand span {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  #nav {flex:1; justify-content:space-evenly; gap:4px; font-size:clamp(.75rem,2.15vw,.91rem)}
+  .actions {gap:2px}
+  .actions .button {font-size:.84rem; padding-inline:8px}
 }
 @media (prefers-reduced-motion:reduce) {
   *, *::before, *::after {animation:none!important; transition:none!important}
